@@ -10,7 +10,6 @@ usage: python -X utf8 tools/extract.py            write the script files that do
 import argparse
 import collections
 import json
-import re
 import struct
 import sys
 from pathlib import Path
@@ -21,6 +20,7 @@ import recon_check
 import screens
 import spawn
 import textmap
+from story import dumps
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
@@ -447,9 +447,7 @@ def write(force):
                 sys.exit(f"extract.py: {path.name} has English for {', '.join(gone)}, which the disc no longer gives")
             for e in data:
                 e.update({k: old[e["id"]][k] for k in KEPT if old.get(e["id"], {}).get(k)})
-        text = json.dumps(data, ensure_ascii=False, indent=1)
-        text = re.sub(r"\[\n([\d\s,]+)\n\s*\]", lambda m: "[" + " ".join(m[1].split()) + "]", text)  # numbers on one line
-        path.write_text(text + "\n", encoding="utf-8", newline="\n")
+        path.write_text(dumps(data), encoding="utf-8", newline="\n")
         print(f"written {path.name} ({len(data)} entries)")
 
 

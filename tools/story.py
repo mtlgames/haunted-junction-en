@@ -7,6 +7,7 @@ Text that needs more lines than a box has goes on in a further box, and a script
 """
 import collections
 import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -27,6 +28,13 @@ RECORDS = range(0x800646FC, 0x80064A48, 12)  # {u16 category 1, u16 file, addres
 
 def load(name):
     return json.loads((SCRIPT / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def dumps(data):
+    """The text of a script/*.json file, for every tool that writes one."""
+    text = json.dumps(data, ensure_ascii=False, indent=1)
+    text = re.sub(r"\[\n([\d\s,]+)\n\s*\]", lambda m: "[" + " ".join(m[1].split()) + "]", text)  # numbers on one line
+    return text + "\n"
 
 
 def names():

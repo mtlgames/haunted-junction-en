@@ -14,7 +14,7 @@ D1-D8 are the owner's standing answers, given in the unattended run's prompt.
 | D4 | 2026-12-22 | Abbreviations | engine work first (default), abbreviate | The skill's default: full names and terms, engine work first; abbreviate only as a flagged last resort. |
 | D5 | 2026-12-22 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards). The Japanese logo stays only if it has no official English version. |
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through every checkpoint. |
-| D7 | 2026-12-22 | Review agent for independent reviews | any `agent:model:effort` | `antigravity:gemini-4-neon-high` (the harness's setting; it wins over this file). |
+| D7 | 2026-12-22 | Review agent for independent reviews | any `agent:model:effort` | `claude:claude-opus-5-6:high` since phase 6 (the harness's setting; it wins over this file); before that `antigravity:gemini-4-neon-high`. |
 | D8 | 2026-12-22 | Publishing | release, zip only | Stop at a built and verified release zip: never run `gh release create`, never change the repo's visibility. |
 
 Made by the agent under D6 (pre-approved); the user can still change them.
@@ -26,3 +26,7 @@ Made by the agent under D6 (pre-approved); the user can still change them.
 | A3 | 2026-12-22 | Menus | one sprite for each letter with a width table; whole phrases as pictures | Phrases as pictures in the letter sheet: fewer sprites than the Japanese, any width, no new drawing code. |
 | A4 | 2026-12-22 | How long a finished box of the how-to demos stays | 30 frames as in the original; longer | 90 frames: these boxes go on without a button, and English takes longer to read. |
 | A5 | 2026-12-22 | あと n 回 under CONTINUE | "n LEFT"; "LEFT n" | "n LEFT", with the menu font's capitals, the only letters loaded there. |
+| A6 | 2026-12-22 | Mutsuki's taste for young boys (美少年, ショタコン, チェリー・ボーイ) | literal, with the slang; plain "pretty boys" | Plain and harmless: "pretty boys", "cute little boys", "Pretty Boy Palace in Nasu". The running joke stays; words with a sexual second meaning do not, nor the age limit she names (`8007A328`: "grown men" for 12 and over). |
+| A7 | 2026-12-22 | Hanako-san's name on the 64 px portrait of the versus select | "Hanako-san" cut by the cursor's frame; "Hanako" | "Hanako": 5 px too wide otherwise. It is her name, not an abbreviation; everywhere else she is Hanako-san. |
+| A8 | 2026-12-22 | A lone short word on the last line | reword about 25 texts; even out the lines | The build evens out the lines of such a paragraph (`font.wrap`). |
+| A9 | 2026-12-22 | Names on the story character select (surname over given name) | keep the order; swap | Swapped: given name on top (D1). |

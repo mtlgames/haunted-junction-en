@@ -14,6 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
 - Extract:  `python -X utf8 tools/extract.py --check`  (phase-4 check: `script/` gives the original bytes back; without `--check` it writes missing files, `--force` rewrites all but keeps the English)
+- Text:     `python -X utf8 tools/batches.py lint | fix FILE | pairs | chapters` (change English only through `fix`, rows `id<TAB>English` with `\n` for line breaks; then `chapters` and a new story review of what changed: `docs/story-reviewer-brief.md`, verdicts in `work/qa/story/`)
 - Recon:    `python -X utf8 tools/recon_check.py` (phase-1 check). Read the script: `tools/pages.py` (dialogue by page), `tools/spawn.py` (menus); all recon tools are listed in `docs/re/README.md`
 
 ## Paths
@@ -25,7 +26,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
 - Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
-- Independent reviews: `review_agent.py` / `vqa.py` with `antigravity:gemini-4-neon-high` (D7).
+- Independent reviews: `review_agent.py` / `vqa.py` with `claude:claude-opus-5-6:high` (D7).
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
 - Slow commands: split independent parts and run them side by side (`tools/check.py`, the skill's `pool.py`; `emu.py` caps itself at half the cores); never drop a check to save time.

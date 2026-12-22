@@ -14,6 +14,8 @@ ROWS = 12         # rows of a glyph
 TOP = 2           # its first row inside the 15 of a line
 LINE_H = 15
 LEFT = 1
+SHORT = 0.3       # part of the full width below which the last line of a paragraph counts as short
+THIN ="\u2009"   # thin space, 2 px: only for a label that is a few pixels too wide
 SAME = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "…": "...", "　": "  "})
 FILL, EDGE, SHINE = 3, 5, 15  # palette indices of the game's own menu letters: body, outline, light upper part
 
@@ -33,6 +35,7 @@ def glyphs(bold=False):
             char, rows = ln[2:3], []
         else:
             rows.append(ln)
+    out[THIN] = np.zeros((ROWS, 2), bool)
     return out
 
 
@@ -75,18 +78,32 @@ def menu(text, bold=False, shift=0):
     return out
 
 
+def fill(part, w):
+    """One paragraph, each line as full as it gets."""
+    out, line = [], ""
+    for word in part.split(" "):
+        new = f"{line} {word}" if line else word
+        if width(new) > w:
+            if width(word) > w:
+                raise ValueError(f"{word!r} is wider than {w} px")
+            out.append(line)
+            new = word
+        line = new
+    return out + [line]
+
+
 def wrap(text, w):
-    """Break text into lines of at most w pixels at spaces; "\\n" breaks too. A word wider than w is a ValueError."""
+    """Break text into lines of at most w pixels at spaces; "\\n" breaks too. A word wider than w is a ValueError.
+    Where the last line of a paragraph would be short (a lone word), the lines are made as even as they can be."""
     out = []
     for part in text.split("\n"):
-        line = ""
-        for word in part.split(" "):
-            new = f"{line} {word}" if line else word
-            if width(new) > w:
-                if width(word) > w:
-                    raise ValueError(f"{word!r} is wider than {w} px")
-                out.append(line)
-                new = word
-            line = new
-        out.append(line)
+        lines = fill(part, w)
+        if len(lines) > 1 and width(lines[-1]) < w * SHORT:
+            widest = max(map(width, part.split(" ")))
+            for narrow in range(w - 1, widest - 1, -1):
+                even = fill(part, narrow)
+                if len(even) > len(lines):
+                    break
+                lines = even
+        out += lines
     return out

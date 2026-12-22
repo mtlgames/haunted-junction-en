@@ -2,7 +2,7 @@
 
 You review contact sheets from a translated build's QA tour and give each one a verdict. Read-only on everything
 except your one verdict file: no edits to the repo, no git, no subagents. Sheets come from `tools/tour.py`; the original
-disc's sheets with the same ids are in `work/qa/tour_jp/`. How to run the reviews: `tools/vqa.py`.
+disc's sheets with the same ids are in `work/qa/tour_jp/`. How to run the reviews: the skill's `scripts/vqa.py`.
 
 ## Judge
 The game: a ball puzzle with dialogue between the matches. A sheet is one column of shots of one or more scenes, twice

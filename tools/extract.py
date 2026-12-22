@@ -105,6 +105,8 @@ def strip(addr, scene):
         return 224, 3
     a = next(a for a in range((addr - 12) & ~3, addr - 0x60, -4) if spawn.u16(a) in (234, 556) and spawn.u16(a + 10) == 1)
     x, y = spawn.u16(a + 2), spawn.u16(a + 4)
+    if a in textmap.CREDITS_X:
+        return textmap.PORTRAIT_X - textmap.CREDITS_X[a] - 2, (232 - y) // 16
     return min(screens.MARGIN - x, 254) - 2, (232 - y) // 16
 
 

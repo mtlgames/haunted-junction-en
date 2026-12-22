@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (not started).
+- **Phase:** 9. Release (not started).
 - **Done:**
   - Phase 0, setup.
   - Phase 1, recon: `docs/re/` has the disc and EXE map, both text systems, the pointer formats, free space, the graphics survey (15 rows, 13 to redraw) and the English name sources. `tools/recon_check.py` checks the notes against the disc. No earlier patch was found.
@@ -13,15 +13,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6, translation: all 272 entries of `script/` are in English. Five independent batch reviews (no Critical; their findings applied, the batches not reviewed a second time) and a story pass on six chapters, repeated until every chapter was `ok`. All 15 graphics rows are redrawn or kept (`tools/gfx.py`, `gfx/`, `docs/re/graphics.md`), are on the disc and were seen in the game. `tools/translate_check.py` proves it; the review verdicts are in `work/qa/story/`, on this machine only.
   - Phase 7, insert and check: `tools/check.py` (13 s) also builds the English disc, unpacks it and reads it back (`tools/insert_check.py`): only the 69 expected files differ, every changed EXE byte holds what the build logged, in a place that may change, the text code is what `text.asm` assembles to, no pointer is stale, no Shift-JIS text is left in the EXE's code and data, and every page, script, menu phrase and picture leads to the pixels of its English. `tests/test_insert.py` breaks the build or its log in 22 ways and sees each one reported. The cold-boot smoke passes. The check can't see how a scene looks, nor text nobody extracted. The marker disc is still byte-identical to the one phase 5 passed.
   - Phase 7 review (failed once, all four findings fixed): the check now passes on a fresh clone. Tried on two: with the dump, BIOS and disc tools it passes on the first and second run and through the commit hook, without the skill installed; without them it skips what reads the disc and says so. A clone has no proof shots of the boxes, so there `boxes_check.py` compares the measured widths only and says that too. The English disc did not change (sha1 87389ed7...).
-- **Next:** phase 8: tour the English build with the debug tool, sheets to visual-QA reviewers, verdicts for `qa_gate.py`.
+  - Phase 8, QA in the emulator (English disc sha1 d71756b2...): `tools/tour.py` ran 233 cases on it, none failed: every warp, five player routes, three stress saves, what follows game over, clear, save, load and unlock, and the hard-mode ending played through for each lead. 1,111 of the 1,114 texts were found on the screen pixel by pixel; the other 3 are the page nothing uses (`docs/text_unshown.tsv`). An independent reviewer judged the 379 sheets beside the original's: 371 `ok`. The last 8 were looked at zoomed or played normally and ruled no fault of the disc, with reasons (`work/qa/verdicts/recheck_1.tsv`, this machine only). The story pass ran again on the changed lines, all six chapters `ok`, `docs/polish.md` has nothing open. `tools/qa_check.py` proves it.
+  - Phase 8 fixes: a voice actor's name in the credits ran under a portrait, the talk after one win ran into the badge message, one menu heading was off centre and two lost their period, "RedMantle" lacked its space, NEXT/EXIT keep the original's letters (`docs/decisions.md`, A11-A16), and the wording points of the story pass were applied.
+  - The marker disc was checked again with the changed code: every step of `tools/marker_check.py` passed, but the last one (`tools/torture.py`) only after its own list of lines was corrected, so it was run by itself.
+- **Next:** phase 9, release: `tools/release.py` from the skill's `assets/release.py`, agent playtests on the release candidate (`references/emulator-qa.md` §Agent playtest), README with the base ROM hashes, zip. Never publish.
 - **For later phases:**
-  - Phase 8: `build.py --qa ID=TEXT` tries one text. The story pass left 11 Minor wording points in `docs/polish.md`; a changed line needs `batches.py chapters` and `tools/review.py --story` again.
-  - Phase 8: chain, cross and surround labels show only in real matches, "Guarded!" and the Chairman's badge message in no warp; `tools/debug/sprites.lua` puts them on screen.
-  - Phase 8: `tools/debug/same_art.py` now has to expect the redrawn pictures on an English build.
-  - Phase 8: the story differs by difficulty. Easy skips the Treasury Committee and Yamiko, normal skips Yamiko, and each has its own ending.
+  - A changed text needs `batches.py chapters`, `tools/review.py --story`, `tools/build.py` and `tools/tour.py`, then reviews of the sheets that changed (AGENTS.md, QA). `build.py --qa ID=TEXT` tries one text.
+  - The story differs by difficulty. Easy skips the Treasury Committee and Yamiko, normal skips Yamiko, and each has its own ending. The tour played only the hard ending in one go; the playtesters should finish a story on easy and on normal.
+  - No case plays a whole story match by match, practice mode with two characters, or the full-auto demo; their texts are the same as in other scenes.
   - Phase 9: the release must carry the licences of all five fonts, `fonts/*OFL.txt` (`docs/fonts.md`).
-  - Phase 8: no warp for practice mode with two characters or the full-auto demo; their texts are the same as in other scenes.
   - Menu words 1, 3, 19, 38-50 and 65, the menu at 80079A64 and dialogue page 800654BC are in nothing the game draws: not translated, except the page.
   - 260 of the 476 voice clips play outside the dialogue boxes. Nobody has listened to them, so whether any says something that needs text is open.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing that stops work. Open to change at any time: 理事長 is "the Chairman" (some English sources say "principal"); "Blue Hanten Nee-san" is our own name for 青はんてん姐さん; eight staff names in the credits have no source for their reading and are best guesses (list: `glossary.md`, Credits). The agent's own choices are A1-A10 in `docs/decisions.md`.
+- **Waiting on the user:** nothing that stops work. Open to change at any time: 理事長 is "the Chairman" (some English sources say "principal"); "Blue Hanten Nee-san" is our own name for 青はんてん姐さん; eight staff names in the credits have no source for their reading and are best guesses (list: `glossary.md`, Credits). The agent's own choices are A1-A16 in `docs/decisions.md`.

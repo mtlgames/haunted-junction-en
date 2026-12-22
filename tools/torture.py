@@ -21,8 +21,9 @@ import drawn  # noqa: E402
 ASCII = "".join(map(chr, range(33, 127)))
 TALK = "8007849C"                       # four boxes in talk_haruto_nino: the shot shows the first
 HOWTO = [f"8007659C:{k}" for k in (1, 4, 8, 12, 16, 20, 24)]  # plain menu lines on one screen
-BOLD = ["80079980:1", "80079980:3", "80079980:5", "80079980:7", "8007659C:26", "80076464:5"]  # the menus' last lines
-SCREEN = {"8007659C": "howto_menu", "80079980": "menu_main", "80076464": "option_next"}
+BOLD = ["80079980:1", "80079980:3", "80079980:5", "80079980:7",  # the main menu
+        "800799E4:1", "800799E4:3", "80079A24:1", "80079A24:3"]  # the two menus after 2P Mode
+SCREEN = {"8007659C": "howto_menu", "80079980": "menu_main", "800799E4": "menu_versus", "80079A24": "menu_versus_mode"}
 SCENES = "talk_haruto_nino|" + "|".join(SCREEN.values())
 
 

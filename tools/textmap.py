@@ -30,7 +30,11 @@ TYPE_PAGE = 0x80042748                                # F(task, page, script)
 SCRIPT_ARGS = {0xF9: 2, 0xFA: 1, 0xFB: 1}
 CHAIN = 0x800654E4                                    # FB n draws page CHAIN[n]
 # page -> scripts that no pair of pointers gives: one for each lead, or loaded into another register (scenes.md)
-MORE_SCRIPTS = {0x80078D2C: [0x80078D38, 0x80078D40], 0x8007A9C4: [0x8007A9CC, 0x8007A9D8, 0x8007A9E4]}
+# Credits pages of Nino-kun and the Chairman, whose portrait stands at the right, from x 208: "Tomoko Kojima" ran under it.
+# Sprite list record of the page's picture -> its English x (128 in the original)
+CREDITS_X = {0x80078FAC: 112, 0x800790FC: 112}
+PORTRAIT_X = 208
+MORE_SCRIPTS ={0x80078D2C: [0x80078D38, 0x80078D40], 0x8007A9C4: [0x8007A9CC, 0x8007A9D8, 0x8007A9E4]}
 # A page typed line by line beside the opening's portraits: page -> where each line's number of cells is
 LINE_COUNTS = {0x8007975C: (0x8007976C, 0x80079770, 0x80079774, 0x80079778, 0x8007977A, 0x8007977C, 0x8007977E)}
 # Slips of the original: (page, line) whose script stops one cell short, or never types the line.

@@ -58,5 +58,6 @@ def menu_texts():
         text = e["id"][4:] if ":" in e["id"] else e["id"]
         while font.width(text + " |", e["bold"]) <= e["max"]:
             text += " "
-        out[e["id"]] = "TEST" if e["place"] == "letters" else text + "|"
+        out[e["id"]] = ("TEST" if e["place"] == "letters" else menus.latin(e["jp"]) if e["place"] == "original"
+                        else text + "|")
     return out

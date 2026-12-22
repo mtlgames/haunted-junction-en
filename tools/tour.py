@@ -63,6 +63,9 @@ WHOLE = {f"badge_{foe}": f"won_haruto_{foe}" for foe in ("nino", "kagamiko", "gi
 AFTER = {"after_gameover": "match_gameover", "after_continue": "match_tries", "after_clear": "match_clear",
          "after_versus_win": "versus_win_1", "after_again": "versus_again", "after_save": "save_done",
          "after_load": "load_sure", "after_unlock": "unlock_1", "after_credits": "credits_the_end"}
+# The whole hard-mode ending as the player sees it, all its scenes in order (a warp into the middle of it leaves letters
+# of the page before on the screen): case -> lead
+ENDINGS = {"played_ending_haruto": 0, "played_ending_mutsuki": 1, "played_ending_kazumi": 2}
 # Graphics only an event in a match shows (docs/re/graphics.md, rows 9, 10, 13), put on a scene that has them loaded:
 # case -> (scene, frame, {id, x, y, z, flags} ..)
 SPRITES = {"sprite_badge": ("won_haruto_nino", 880, "{914,112,205,0,0x2000},{905,112,4,0,0x2000},{906,212,4,0,0x2000}"),
@@ -92,7 +95,7 @@ def flows():
 
 def paced(case):
     """Shot again and again while the game runs on."""
-    return case in STRESS or case in AFTER or case in flows()
+    return case in STRESS or case in AFTER or case in ENDINGS or case in flows()
 
 
 def command(case, rom, out, state, reads):
@@ -112,6 +115,11 @@ def command(case, rom, out, state, reads):
     if case in AFTER:
         return cmd + ["--script", "tools/debug/flow.lua", "--var", f"SCENE='{AFTER[case]}'", "--var", "STAY=1", "--frames",
                       "6500"]
+    if case in ENDINGS:
+        return cmd + ["--script", "tools/debug/flow.lua", "--var", "SCENE='explore'", "--var",
+                      f"EXPLORE={{15,0,{ENDINGS[case]},33}}", "--var", "XPOKE={[0x801367DC]={2,0}}", "--var", "STAY=1",
+                      "--var", "PRESS='400-20000/150:circle'", "--frames",  # one of them with the cast's portraits
+                      "14200" if ENDINGS[case] == 0 else "11000"]
     cmd += ["--var", f"SCENE='{WHOLE.get(case, case)}'"]
     if not (case in reads or case.startswith(OPENING)):
         return cmd + ["--frames", "9000"]
@@ -144,7 +152,7 @@ def play(case, rom, runs, state, reads):
     log = out / "log.txt"
     text = log.read_text(encoding="utf-8", errors="replace") if log.exists() else ""
     warps = case not in STRESS and case not in flows()
-    if code == 0 and warps and ("WARP " not in text or case not in SPRITES and "GOAL " not in text):
+    if code == 0 and warps and ("WARP " not in text or case not in (*SPRITES, *ENDINGS) and "GOAL " not in text):
         return 3  # the emulator ran but never came to the scene
     return code
 
@@ -152,8 +160,10 @@ def play(case, rom, runs, state, reads):
 def shots(case, folder, reads):
     """The shots of a case for its sheets, in the order they were taken."""
     if case in reads:
-        order = re.findall(r"^BOX (\w+) frame", (folder / "log.txt").read_text(encoding="utf-8"), re.M)
-        return [folder / f"box_{a}.png" for a in order]
+        order = re.findall(r"^BOX (\w+) frame (\d+)", (folder / "log.txt").read_text(encoding="utf-8"), re.M)
+        # a stop a few frames after another, at the next byte: the demo's box is being cleared (F8 F7), it holds no text
+        return [folder / f"box_{a}.png" for k, (a, n) in enumerate(order)
+                if not k or int(a, 16) != int(order[k - 1][0], 16) + 1 or int(n) - int(order[k - 1][1]) > 12]
     if case.startswith(OPENING):
         return sorted(folder.glob("box_*.png"))[::6]
     every = sorted(folder.glob("f[0-9]*.png"))
@@ -161,6 +171,9 @@ def shots(case, folder, reads):
     if case in AFTER:
         first = int(re.search(r"^GOAL \w+ frame (\d+)", (folder / "log.txt").read_text(encoding="utf-8"), re.M)[1])
     every = [f for f in every if int(f.stem[1:]) >= first]
+    if case in ENDINGS:  # every word of it is on the sheets of the warps too: here the order and the changes of scene;
+        # in the credits, from about frame 10600, a page stands for 440 frames
+        every = [f for k, f in enumerate(every) if k % (4 if int(f.stem[1:]) < 10600 else 3) == 0]
     if case in flows():  # the opening and the how-to demos have cases of their own: one shot in ten is enough here
         log = re.findall(r"^SCENE (\w+) \w+ frame (\d+)", (folder / "log.txt").read_text(encoding="utf-8"), re.M)
         at = [[s for s, n in log if int(n) <= int(f.stem[1:])][-1] for f in every]
@@ -306,7 +319,7 @@ def main():
     runs = QA / "run" / ("jp" if a.jp else Path(rom).stem)
     runs.mkdir(parents=True, exist_ok=True)
     reads = typed()
-    every = [*names(), *flows(), *STRESS, *AFTER, *WHOLE, *SPRITES]
+    every = [*names(), *flows(), *STRESS, *AFTER, *ENDINGS, *WHOLE, *SPRITES]
     cases = [c for c in every if re.search(a.only, c)]
     failed = {}
     digest = sha1((ROOT / rom).with_suffix(".bin"))

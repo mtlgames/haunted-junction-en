@@ -91,7 +91,9 @@ def entries(screen):
             if a == STORY_SELECT and y > 100:
                 x = min((64, 160, 256), key=lambda c: abs(c - (x + end) // 2))
                 place, most = "name", 92
-            elif a == END_LIST or slot == -1 and alone and x >= 48 and abs(x + end - 2 * CENTER) <= 48:
+            elif not JAPANESE.search(jp):
+                place, most = "original", end - x - 2  # English already: menus.py keeps its letters
+            elif a == END_LIST or slot == -1 and alone and x >= 40 and abs(x + end - 2 * CENTER) <= 48:
                 place, most = "center", 2 * (MARGIN - CENTER)
             else:
                 place, most = "left", min(MARGIN - x, 16 * slots - 2 if slots else 999)

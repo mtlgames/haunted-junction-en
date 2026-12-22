@@ -31,3 +31,9 @@ Made by the agent under D6 (pre-approved); the user can still change them.
 | A8 | 2026-12-22 | A lone short word on the last line | reword about 25 texts; even out the lines | The build evens out the lines of such a paragraph (`font.wrap`). |
 | A9 | 2026-12-22 | Names on the story character select (surname over given name) | keep the order; swap | Swapped: given name on top (D1). |
 | A10 | 2026-12-22 | How the drawn texts are worded and styled | keep the ghost logo look; plain lettering | Same look as the original in open fonts: "Junction" keeps the ghost and the wisps, the reading plate over HAUNTED is gone, the badge message reads "Nino-kun's / Badge / Won!". The two 聖 emblems stay. |
+| A11 | 2026-12-22 | "NEXT (PUSH START)", "EXIT (PUSH START)", English on the original disc already | redraw in our font; keep the original letters | Kept (`place` = `original`): in our narrow font they looked out of place under the wide "1PLAYER CONTROL". |
+| A12 | 2026-12-22 | "Red Mantle" on the 64 px portrait of the versus select | "Mantle"; a 6 px space (too wide); a 3 px space | 3 px space: the full name is readable and stays clear of the cursor's frame. |
+| A13 | 2026-12-22 | Headings of the versus selects, whose final period was lost on the portraits | shorter text; 5 px higher | 5 px higher (`menus.RAISED`). |
+| A14 | 2026-12-22 | "Hanako" on the match portrait: the yellow ring crosses the H | move the name; leave it | Left: the ring crosses the original 花 in the same place, and the name is as wide as the free part of the portrait. |
+| A15 | 2026-12-22 | The badges' power (望みがかなう) | any wish; every wish | "every wish" for every speaker, because the ending quotes it; only the how-to demo says "any wish at all will come true". |
+| A16 | 2026-12-22 | "Tomoko Kojima" in the credits, whose last letter ran under Nino-kun's portrait | two lines; move the text | The page starts 16 px further left, and so does the Chairman's, for the same layout. |

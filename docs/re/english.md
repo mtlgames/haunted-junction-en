@@ -34,6 +34,12 @@ picture parts as on the original disc in 205 scenes.
 - The options screen loads no sheet. It shows what the main menu left, so a warp straight into scene 0C has no labels.
 - Options, what each button does: slots 19-38, five for each label. The game cleared the last two of each after drawing
   the shorter list (types A and so on). `draw_labels` clears all twenty first instead.
+- "NEXT (PUSH START)" and "EXIT (PUSH START)" (`place` = `original`) keep the original's letters: their KANA cells are
+  copied into the new sheet, and the words point at the new cells.
+- The headings of the versus selects stand 5 px higher (`menus.RAISED`); word 20's y is the immediate at 0x8003CF58.
+- Credits: a page's picture is placed by the last record of the sprite list in front of the page. Nino-kun's and the
+  Chairman's pages, with the portrait at the right (x 208), start at x 112 instead of 128 (`textmap.CREDITS_X`). The
+  portraits load only when the credits follow an ending: a warp to a credits page shows the text alone.
 - Blank cells of a phrase leave the sprite that was in the slot before. This matters only where a list is drawn again
   over another one, as above.
 - Automatic slots (-1) are taken from 255 downwards.

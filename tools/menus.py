@@ -7,16 +7,20 @@ through a texture slot the game left unused. The files of sheets 2 and 3 are on 
 game shows the copies inside the EXE).
 """
 import collections
+import functools
 import json
 import re
 import struct
+import unicodedata
 from pathlib import Path
 
 import numpy as np
 
+import disc
 import font
 import screens
 import spawn
+import tex
 import textmap
 from exe import SHEET3
 
@@ -35,7 +39,10 @@ SHEETS = (("TEX2/KANA.TEX", KANA, KANA, "title, main menu, options, how-to menu"
           ("CHARA3/P_KAO.TEX", SHEET3, 190, "character select, after the credits, last save",
            (0x80079459, 0x80079CA1, 0x80079EC1, 0x8007B49C)))
 STRINGS = range(0x800766F0, 0x80076D78)
-TRIES_X = 0x80065786             # s16 x of the number in the "continues left" list; the next record is the word
+# Lines drawn higher than the original's: their final period was lost on the top edge of the versus portraits.
+RAISED = {"w020": 11, "80079CDC:0": 11}
+HEADING_Y = 0x8003CF58           # ori $a2, $zero, y of word 20
+TRIES_X = 0x80065786            # s16 x of the number in the "continues left" list; the next record is the word
 
 
 def load():
@@ -56,6 +63,8 @@ def text_of(entry):
     """The English, or a short id while there is none."""
     if entry["en"]:
         return entry["en"]
+    if entry["place"] == "original":
+        return latin(entry["jp"])
     if entry["place"] == "letters":
         return "LEFT"
     return entry["id"][4:] if ":" in entry["id"] else entry["id"]
@@ -72,8 +81,29 @@ def place(entry, text):
     return x, 0
 
 
+def row(entry):
+    """y of its sprites."""
+    return RAISED.get(entry["id"], entry["y"])
+
+
+def latin(jp):
+    """Full-width letters as plain ones; a full-width bracket has a gap in front of it."""
+    return unicodedata.normalize("NFKC", jp).replace("(", " (")
+
+
+@functools.cache
+def original_cells():
+    """The original letter sheet as 256 x 256 palette indices."""
+    w, h, _, px = tex.load(disc.pristine() / SHEETS[0][0])
+    return np.frombuffer(px, np.uint8).reshape(h, w)
+
+
 def check(entry, text):
-    w = font.width(text, entry["bold"])
+    if entry["place"] == "original":  # English on the original disc already: its own letters stay
+        if text != latin(entry["jp"]):
+            raise ValueError(f"{entry['id']}: {text!r}, want {latin(entry['jp'])!r} as on the original disc")
+        return
+    w = font.width(text, entry["bold"]) - (entry["place"] == "name")  # the last letter's space is no ink
     if w > entry["max"]:
         raise ValueError(f"{entry['id']}: {text!r} is {w} px, {entry['max']} fit")
 
@@ -86,21 +116,31 @@ class Sheet:
 
     def add(self, text, bold, shift):
         """The animation ids of the phrase, 0 for an empty cell."""
-        pic, out = font.menu(text, bold, shift), []
-        for x in range(0, pic.shape[1], 16):
-            cell = pic[:, x:x + 16]
-            key = cell.tobytes()
-            if not cell.any():
-                out.append(0)
-                continue
-            if key not in self.known:
-                n = len(self.known)
-                if n == CELLS:
-                    raise ValueError(f"{self.name} is full at {text!r}")
-                row, col = divmod(n, COLS)
-                self.known[key] = FIRST + 16 * row + col
-                self.px[16 * row:16 * row + 16, 16 * col:16 * col + 16] = cell
-            out.append(self.known[key])
+        pic = font.menu(text, bold, shift)
+        return tuple(self.cell(pic[:, x:x + 16], text) for x in range(0, pic.shape[1], 16))
+
+    def cell(self, px, what):
+        """The animation id that shows these 16 x 16 pixels."""
+        key = px.tobytes()
+        if not px.any():
+            return 0
+        if key not in self.known:
+            n = len(self.known)
+            if n == CELLS:
+                raise ValueError(f"{self.name} is full at {what!r}")
+            row, col = divmod(n, COLS)
+            self.known[key] = FIRST + 16 * row + col
+            self.px[16 * row:16 * row + 16, 16 * col:16 * col + 16] = px
+        return self.known[key]
+
+    def copy(self, ids):
+        """A word of the original: its cells of the letter sheet move here, letters of other textures stay."""
+        out = []
+        for i in ids:
+            texture, u, v, w, h = spawn.anims()[i] if i else (None, 0, 0, 0, 0)
+            px = np.zeros((16, 16), np.uint8)
+            px[:h, :w] = original_cells()[v:v + h, u:u + w]
+            out.append(self.cell(px, "the original's letters") if texture == KANA else i)
         return tuple(out)
 
     def tex(self):
@@ -136,7 +176,14 @@ def insert(tree, exe, texts=None):
         text = texts[e["id"]]
         if ":" in e["id"]:
             a, first = e["id"].split(":")
-            by_list[int(a, 16)].append((int(first), e))
+            a, first = int(a, 16), int(first)
+            if e["place"] == "original":  # the list keeps its words
+                check(e, text)
+                run = next(r for r in screens.lines(lists[a]) if r[0] == first)
+                for w in {word_of(lists[a][i]) for i in run} - {None}:
+                    new[w] = sheets[sheet_of(e)].copy(spawn.words()[w][1])
+                continue
+            by_list[a].append((first, e))
             continue
         w = int(e["id"][1:])
         if e["place"] == "letters":
@@ -147,6 +194,8 @@ def insert(tree, exe, texts=None):
         check(e, text)
         x, shift = place(e, text)
         new[w] = sheets[sheet_of(e)].add(text, e["bold"], shift)
+        if e["id"] == "w020":
+            exe.write(HEADING_Y, struct.pack("<H", row(e)), "y of the versus heading")
         if e["place"] == "name":
             exe.write(screens.NAMES_X + 2 * (w - 21), struct.pack("<h", x), f"x of {e['id']}")
 
@@ -174,7 +223,7 @@ def insert(tree, exe, texts=None):
                 new[made[ids]] = ids
             for i in runs[a][first]:
                 if i == first:
-                    exe.write(lists[a][i][0], struct.pack("<Hhh", 0x8000 | made[ids], x, e["y"]), e["id"])
+                    exe.write(lists[a][i][0], struct.pack("<Hhh", 0x8000 | made[ids], x, row(e)), e["id"])
                 else:
                     exe.write(lists[a][i][0], struct.pack("<h", -2), f"rest of {e['id']}")
     word_table(exe, {**{w: tuple(spawn.words()[w][1]) for w in kept}, **new})
@@ -198,9 +247,9 @@ def drawn(texts):
     """entry id -> [text, bold, x, y] of the picture on screen, for the QA tools."""
     out = {}
     for e in load():
-        if e["place"] != "letters":
+        if e["place"] not in ("letters", "original"):
             x, shift = place(e, texts[e["id"]])
-            out[e["id"]] = [texts[e["id"]], e["bold"], x + shift, e["y"]]
+            out[e["id"]] = [texts[e["id"]], e["bold"], x + shift, row(e)]
     return out
 
 

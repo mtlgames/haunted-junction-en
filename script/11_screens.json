@@ -10,7 +10,7 @@
   "y": 208,
   "cells": 16,
   "bold": true,
-  "place": "left",
+  "place": "original",
   "max": 254
  },
  {
@@ -192,8 +192,8 @@
   "y": 208,
   "cells": 26,
   "bold": true,
-  "place": "left",
-  "max": 272
+  "place": "original",
+  "max": 254
  },
  {
   "id": "80076F80:0",
@@ -311,7 +311,7 @@
   "id": "80079460:1",
   "where": "after the credits, 1B:31",
   "jp": "さいごまでプレイしてくれて",
-  "en": "Thank you so much",
+  "en": "Thank you so much for",
   "notes": "",
   "hint": "",
   "x": 51,
@@ -325,7 +325,7 @@
   "id": "80079460:2",
   "where": "after the credits, 1B:31",
   "jp": "どうもありがとう。",
-  "en": "for playing to the end.",
+  "en": "playing to the end.",
   "notes": "",
   "hint": "",
   "x": 51,
@@ -514,8 +514,8 @@
   "y": 16,
   "cells": 0,
   "bold": false,
-  "place": "left",
-  "max": 264
+  "place": "center",
+  "max": 288
  },
  {
   "id": "80079ED0:1",
@@ -1039,7 +1039,7 @@
   "id": "8007B4B4:3",
   "where": "last save of a cleared story, 33",
   "jp": "２Ｐモードをプレイするとき",
-  "en": "When you play 2P Mode,",
+  "en": "When you play in 2P Mode,",
   "notes": "",
   "hint": "",
   "x": 96,

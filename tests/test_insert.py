@@ -138,10 +138,15 @@ class InsertTest(unittest.TestCase):
 
     def test_old_menu_line_left_in_place(self):
         import menus
-        e = next(e for e in menus.load() if ":" in e["id"])
+        e = next(e for e in menus.load() if ":" in e["id"] and e["place"] != "original")
         a, first = e["id"].split(":")
         at = int(a, 16) + 12 * int(first)
         self.assertSeen(self.broken(at, self.built.old.at(at, 12)), e["id"])
+
+    def test_kept_menu_word_that_shows_other_letters(self):
+        import spawn
+        a = spawn.WORD_TABLE + 4 * 97  # (PUSH START)
+        self.assertSeen(self.broken(a, self.built.new.at(spawn.WORD_TABLE + 4 * 96, 4)), "word 97: 4 letters")
 
     def test_disc_file_changed_by_mistake(self):
         b, name = self.built, "MSG/HARU0D.KNJ"  # in no table: the build leaves it alone

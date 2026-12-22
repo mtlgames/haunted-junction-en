@@ -26,7 +26,7 @@ Width is counted in pixels; the build wraps lines itself and stops with the entr
 - **Pages shown whole** (no `boxes`: opening, profiles, credits): `lines` lines of `max` pixels. Keep empty lines where the
   original has them; in the credits a logo stands in some of those gaps.
 - **Menus**: one line of `max` pixels. `place` says how it is aligned; the build centres by itself. `letters` (`w103`): four
-  capitals at most.
+  capitals at most. `original`: English on the original disc already, its own letters stay, so `en` has to say the same.
 
 Fields of a dialogue entry (one page):
 

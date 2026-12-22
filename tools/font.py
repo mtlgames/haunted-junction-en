@@ -15,7 +15,7 @@ TOP = 2           # its first row inside the 15 of a line
 LINE_H = 15
 LEFT = 1
 SHORT = 0.3       # part of the full width below which the last line of a paragraph counts as short
-THIN ="\u2009"   # thin space, 2 px: only for a label that is a few pixels too wide
+THIN = "\u2009"  # thin space, 3 px: only for a label that is a few pixels too wide
 SAME = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "…": "...", "　": "  "})
 FILL, EDGE, SHINE = 3, 5, 15  # palette indices of the game's own menu letters: body, outline, light upper part
 
@@ -35,7 +35,7 @@ def glyphs(bold=False):
             char, rows = ln[2:3], []
         else:
             rows.append(ln)
-    out[THIN] = np.zeros((ROWS, 2), bool)
+    out[THIN] = np.zeros((ROWS, 3), bool)
     return out
 
 
@@ -79,9 +79,11 @@ def menu(text, bold=False, shift=0):
 
 
 def fill(part, w):
-    """One paragraph, each line as full as it gets."""
+    """One paragraph, each line as full as it gets. Spaces in front of it stay: they indent its first line."""
     out, line = [], ""
-    for word in part.split(" "):
+    indent = len(part) - len(part.lstrip(" "))
+    words = part[indent:].split(" ")
+    for word in [" " * indent + words[0]] + words[1:]:
         new = f"{line} {word}" if line else word
         if width(new) > w:
             if width(word) > w:

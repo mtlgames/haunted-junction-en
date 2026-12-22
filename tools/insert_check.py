@@ -159,7 +159,8 @@ def permitted():
     out = {a for a, kind in textmap.regions().items() if kind in TEXT_KINDS}
     out |= {a for a in menus.STRINGS if a not in textmap.regions() and not pages.exe()[a - BASE]}  # zeros between strings
     spans = [(exe_.TEXT_CODE + exe_.TEXT_SIZE, exe_.FREE_HI - exe_.TEXT_CODE - exe_.TEXT_SIZE),
-             (screens.NAMES_X, 24), (menus.TRIES_X, 2), (menus.TRIES_X + 12, 2)]
+             (screens.NAMES_X, 24), (menus.TRIES_X, 2), (menus.TRIES_X + 12, 2),
+             (menus.HEADING_Y, 2)]
     spans += [(r + 4, 8) for r in story.RECORDS if textmap.u32(r) & 0xFFFF == 1]
     spans += [(exe_.PALETTES + 32 * k + 4, 2) for k in range(4)]
     spans += [(menus.TEXTURES + 12 * r, 4) for _, r, *_ in menus.SHEETS[1:]]
@@ -392,12 +393,19 @@ def check_menus(old, new):
         for a in loads:
             if new.at(a, 1)[0] != number:
                 yield f"{a:08X}: this screen does not load {name}"
-    replaced = set()
+    replaced, stays = set(), collections.defaultdict(set)
+    w, h, _, px = tex.load(old.tree / menus.SHEETS[0][0])
+    kana = np.frombuffer(px, np.uint8).reshape(h, w)
     for e in menus.load():
         text = e["en"]
         if ":" in e["id"]:
             a, first = e["id"].split(":")
-            todo[int(a, 16)][int(first)] = e
+            if e["place"] == "original":
+                stays[int(a, 16)].add(int(first))
+                if text.replace(" ", "") != unicodedata.normalize("NFKC", e["jp"]).replace(" ", ""):
+                    yield f"{e['id']}: keeps the original's letters, but its English is {text!r}"
+            else:
+                todo[int(a, 16)][int(first)] = e
             continue
         w = int(e["id"][1:])
         replaced.add(w)
@@ -411,32 +419,40 @@ def check_menus(old, new):
             continue
         x, shift = menus.place(e, text)
         yield from phrase(e, new.word(w), sheets, shift)
+        if e["id"] == "w020" and new.at(menus.HEADING_Y, 4) != struct.pack("<HH", menus.row(e), 0x3406):
+            yield "w020: the instruction for its y is not as planned"
         if e["place"] == "name" and new.s16(screens.NAMES_X + 2 * (w - 21)) != x:
             yield f"{e['id']}: not in the middle of its portrait"
     for a, recs in spawn.lists():
         if exe_.PALETTES <= a < exe_.PALETTES + 128:
             continue  # a chance match: the text palettes
-        runs ={r[0]: r for r in screens.lines(recs)}
+        runs = {r[0]: r for r in screens.lines(recs)}
         gone = {i for first in todo[a] for i in runs[first]}
-        if a != screens.UNUSED and set(runs) - set(todo[a]):
-            yield f"list {a:08X}: Japanese lines at records {sorted(set(runs) - set(todo[a]))} have no English"
+        same = {i for first in stays[a] for i in runs[first]}
+        if a != screens.UNUSED and set(runs) - set(todo[a]) - stays[a]:
+            yield f"list {a:08X}: Japanese lines at records {sorted(set(runs) - set(todo[a]) - stays[a])} have no English"
         for i, (at, rid, *_) in enumerate(recs):
             now, was = new.at(at, 12), old.at(at, 12)
             if i in todo[a]:
                 e = todo[a][i]
                 got, x, y = struct.unpack_from("<Hhh", now)
-                if not spawn.is_word(got) or (x, y) != (menus.place(e, e["en"])[0], e["y"]) or now[6:] != was[6:]:
+                if not spawn.is_word(got) or (x, y) != (menus.place(e, e["en"])[0], menus.row(e)) or now[6:] != was[6:]:
                     yield f"{e['id']}: its record is {now.hex()}"
                 else:
                     yield from phrase(e, new.word(got & 0x3FFF), sheets, 0)
             elif i in gone:
                 if struct.unpack_from("<h", now)[0] != -2:
                     yield f"list {a:08X}: record {i} still draws part of a replaced line"
+            elif at in textmap.CREDITS_X:
+                if now != was[:2] + struct.pack("<h", textmap.CREDITS_X[at]) + was[4:]:
+                    yield f"list {a:08X}: the credits page of record {i} is not moved as planned"
             elif now != was and not tries(at):
                 yield f"list {a:08X}: record {i} is no text, but changed"
             elif spawn.is_word(rid) and rid != -2 and a != screens.UNUSED:
                 w = rid & 0x3FFF
-                if w not in replaced and new.word(w) != old.word(w):
+                if i in same:  # other cells of the new sheet, the same pixels
+                    yield from same_letters(f"word {w}", old.word(w), new.word(w), kana, sheets[0])
+                elif w not in replaced and new.word(w) != old.word(w):
                     yield f"word {w}, kept in list {a:08X}, changed"
     for k in range(textmap.SLOT_RECORDS):
         rid = struct.unpack("<h", old.at(textmap.SLOT_ROW + 8 * k, 2))[0]
@@ -456,6 +472,22 @@ def check_menus(old, new):
 def tries(at):
     """The two records under CONTINUE whose x moves (menus.TRIES_X)."""
     return at + 2 in (menus.TRIES_X, menus.TRIES_X + 12)
+
+
+def same_letters(name, was, now, old_sheet, new_sheet):
+    def pixels(i, sheet):
+        texture, u, v, w, h = spawn.anims()[i]
+        px = np.zeros((16, 16), np.uint8)
+        px[:h, :w] = sheet[v:v + h, u:u + w]
+        return px
+    if len(was) != len(now):
+        yield f"{name}: {len(now)} letters, the original has {len(was)}"
+        return
+    for i, j in zip(was, now):
+        kana = i and spawn.anims()[i][0] == menus.KANA
+        if (i != j) if not kana else not j or spawn.anims()[j][0] != menus.KANA or not np.array_equal(
+                pixels(i, old_sheet), pixels(j, new_sheet)):
+            yield f"{name}: letter {i:X} became {j:X}, which looks different"
 
 
 def phrase(e, ids, sheets, shift):

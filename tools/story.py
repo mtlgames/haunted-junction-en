@@ -185,6 +185,9 @@ def insert(tree, exe, texts=None):
         else:
             (Path(tree) / pages.files()[f][1].relative_to(pages.TREE)).write_bytes(data)
 
+    for a, x in textmap.CREDITS_X.items():
+        exe.write(a + 2, x.to_bytes(2, "little"), "x of a credits page beside a portrait")
+
     for _, e in entries:
         a, page = int(e["id"], 16), by_id[e["id"]]
         room = 4 * len(e["records"].split())

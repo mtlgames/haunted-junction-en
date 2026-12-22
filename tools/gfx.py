@@ -470,7 +470,7 @@ def gao():
     white, blue, magenta, dark = 15, 2, 4, 3
     c, top = pixels("Monthly Dengeki Comic", True, 5)
     c = pixels("Monthly Dengeki Comic")[0] if c.shape[1] > 136 else c
-    px[place(px.shape, c, (136 - c.shape[1]) // 2, 2 + top) > 0] = white
+    px[place(px.shape, c, 1, 2 + top) > 0] = white  # in line with the names above and below it
     # GAO!: the old fill row by row (its dither needs even and odd columns apart)
     even, odd = (gradient(old[:, k::2], (0, 17, 68, 47), (0, 1, blue, magenta, dark, 11)) for k in (0, 1))
     c = letters("GAO!", "TitanOne-Regular", 38, 126, gap=3)

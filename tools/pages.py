@@ -2,7 +2,7 @@
 
 A page is 4-byte records {file, first line, line count, destination line}, ended by a file byte of 0xFF:
   file < 0x59  index into the .KNJ table at 800794B8; copies `count` 256x15 lines to the strip at 16*dest
-  file FC, FD  draws a prompt glyph (8007961C / 8007963C) in one cell: line byte unused, count = column, dest = row
+  file FD, FC  draws one glyph over a cell, 遥 (8007961C) or a heart (8007963C): line byte unused, count = column, dest = row
   file FE      clears `count` lines from `dest`
 usage: python -X utf8 tools/pages.py              every page with its text
        python -X utf8 tools/pages.py --coverage   non-blank .KNJ lines no page shows; exit 1 if any

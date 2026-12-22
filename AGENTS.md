@@ -6,7 +6,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/haunted_en.bin + .cue (checks the dump against `rom.sha1` first; written in phase 3)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, run in parallel; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; original disc: `rom/Haunted Junction - Seitokai Badge o Oe! (Japan).cue`)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 900 --sheet` (written in phase 2; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 6500 --sheet` (ends by itself at the scene, `--var STAY=1` plays on; 195 scenes: `tools/debug/scenes.tsv`, how they work: `docs/re/scenes.md`; never ask the user to play to a scene)
+- Viewer:   `python -X utf8 tools/debug/viewer.py 8007A20C w115` (any dialogue page or menu word in the game's own box -> `work/qa/viewer/`; `--all`; `--rom build/haunted_en.cue --no-check`)
+- Debug:    `python -X utf8 tools/debug/check_debug.py` (phase-2 check, 2 min: every scene, edited saves, viewer; `--only REGEX` reruns some scenes). Edit a memory card: `tools/debug/save.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9: xdelta patch against the .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)

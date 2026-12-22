@@ -14,6 +14,7 @@ main claims against the disc.
 |---|---|---|
 | `disc.md` | files, file tables, embedded copies, free space, voices | verified, free space partly guessed |
 | `text.md` | both text systems, page lists, spawn lists, text ranges | verified, except the use of a few words and lines |
+| `scenes.md` | scene numbers, variables, typing scripts, saves, the debug tool | verified |
 | `graphics.md` | .TEX format, palettes, survey of Japanese in textures | verified |
 | `sources.md` | earlier patches, official English names | from the web, 2026-12-22 |
 
@@ -24,4 +25,7 @@ main claims against the disc.
 | `tools/spawn.py` | every menu and system screen's words with positions |
 | `tools/tex.py` | textures: list, PNG, sheet, the copies in the EXE |
 | `tools/mdis.py` | annotated disassembly -> `work/re/exe.asm` |
+| `tools/scenes.py` | every scene's steps with their pages and word lists (it follows tables for 16 entries, so "reached by no scene" is not proof) |
+| `tools/xref.py` | callers, variable uses, pointers and functions in `work/re/exe.asm` |
+| `tools/lua/trace.lua` | scene and step changes during a run, plus chosen variables |
 | `tools/prims.py` | GPU packets in a RAM dump made with `tools/lua/dumpram.lua` |

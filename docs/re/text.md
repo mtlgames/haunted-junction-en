@@ -30,8 +30,12 @@ A page is a list of 4-byte records ended by 0xFF: `{file, first line, line count
 | file byte | Meaning |
 |---|---|
 | 00-58 | copy lines of .KNJ number n (table 0x800794B8) |
-| FC, FD | draw the prompt mark at 0x8007961C / 0x8007963C (count = column, dest = row) |
+| FD, FC | draw one glyph of the EXE over a cell: 遥 (0x8007961C) / a heart (0x8007963C); count = column, dest = row |
 | FE | clear `count` lines from `dest` |
+
+The files spell Haruto's name 北城晴都 and FD corrects it to 遥 at run time, in the four pages that show it; hearts sit on
+blank cells. **An English page must leave FC and FD out**, or they stamp a glyph over the English line (then draw hearts
+in the English bitmap itself).
 
 **verified**: `tools/pages.py` finds 173 pages through real references (pointer words and code) in 0x800654xx-0x8007C8xx,
 and they show 1,087 of the 1,195 lines.
@@ -63,9 +67,9 @@ menu, 1P/2P, character, level and option screens match what the emulator shows. 
 matches in front of a real list.)
 
 Words drawn from code instead of a list: 0x800335D4 (word 108), 0x8003CF5C (word 20), 0x8003DBB8 (words 21-32, the 2P
-character names, x table 0x80079D20), 0x80045128 (word 127), 0x80045214 (word 110). Words 38-50 (place names), 65 (ＤＡＴＡ) and
-117-120 (two more "you can now pick me" messages, beside 115-116) are in no list found yet; words 1, 3 and 19 look like
-parts of others. Look for their use in phase 4.
+character names, x table 0x80079D20), 0x80045128 (word 127), 0x80045214 (word 110). Words 38-50 (place names), and 65 (ＤＡＴＡ)
+are in no list found yet; words 1, 3 and 19 look like parts of others. Words 115-120 are the three "you can now pick me"
+messages of scene 33, two words each, picked by difficulty (`scenes.md`). Look for their use in phase 4.
 
 **Consequence:** the 16 px pitch makes English twice as wide as it needs to be. Options for phase 5: a per-letter width
 table inside F_80032954, or whole English words drawn as sprites in the KANA texture space.

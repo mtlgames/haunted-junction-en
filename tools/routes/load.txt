@@ -1,0 +1,22 @@
+# Cold boot -> title -> 1P mode -> load save slot 1 -> the talk before that slot's match (needs a card: --sav).
+# Up to the title as boot.txt, then Start, Down to the 1P row, circle; circle for load / slot / sure (one is spent
+# while the slots still slide in).
+2300 -
+6 start
+1300 -
+6 start
+500 -
+6 start
+200 -
+6 down
+60 -
+6 circle
+500 -
+6 circle
+500 -
+6 circle
+500 -
+6 circle
+500 -
+6 circle
+900 -

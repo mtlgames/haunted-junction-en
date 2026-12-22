@@ -54,5 +54,6 @@ OPPR07 801000F0, OPPR08 801013B0, OPPR09 80101EF0, OPPR0D 80102DF0, OPPR0E 80104
 
 F_80015B08(group, channel) plays a clip; 25 callers, most reading (group, channel) byte pairs from a scene table.
 A sound test left in the code prints `voice on grp=%d channel=%d` (0x800111E0, inside F_80031B5C), `se test`, `bgm test`.
-Open: whether a story clip is ever heard without its text on screen. The clips have not been listened to; pair clips
-with pages in phase 4 through the scene tables and check them then. There is no movie to subtitle.
+The typing scripts play the story clips (F9 group channel, `scenes.md`; 210 calls), each while its own box types: pair
+clips and text from there in phase 4. Open: whether the other clips (matches, menus) say anything that needs text. No
+clip has been listened to. There is no movie to subtitle.

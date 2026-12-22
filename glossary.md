@@ -16,7 +16,7 @@ Sources for the English spellings: `docs/re/sources.md`. "Provisional" = no sour
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 北城遥都 | Haruto Hojo | | council president; CAST01 misspells it 北城晴都 | Houjo, Houjou |
+| 北城遥都 | Haruto Hojo | | council president; the files spell it 北城晴都, corrected on screen | Houjo, Houjou |
 | 朝比奈睦月 | Mutsuki Asahina | | | |
 | 龍堂和御 | Kazumi Ryudo | | | Ryuudou |
 | にの君 | Nino-kun | | Ninomiya Kinjiro statue | |

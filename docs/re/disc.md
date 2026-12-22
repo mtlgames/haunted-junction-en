@@ -47,10 +47,9 @@ OPPR07 801000F0, OPPR08 801013B0, OPPR09 80101EF0, OPPR0D 80102DF0, OPPR0E 80104
   same row in many of its own talk scenes. **verified** (cold boots of 5 scenes).
 - **.KNJ files on disc:** a page record's line number is one byte and the load buffer is 0x8000 bytes (0x801D33F8, the
   converted pixels start right after it), so a file can grow from 16 lines to 68. The buffer size is read from the code
-  and loading 0x8000-byte files works (**verified**); showing a line above 16 is **untested**.
-- **EXE:** no run of zeros is proven free; the long ones lie inside textures. The way to get space is the 126,720 bytes
-  of embedded .KNJ (0x800E8270-0x80107170): point an entry of the name table at its disc path instead of 1 and its copy
-  is unused. **guess**: needs a test that those scenes may read the CD at that moment.
+  and loading 0x8000-byte files works and showing lines above 16 works (**verified**: the marker build does both).
+- **EXE:** no run of zeros is proven free; the long ones lie inside textures. The space comes from the 126,720 bytes of
+  embedded .KNJ (0x800E8270-0x80107170), which the English build packs anew (`english.md`). **verified**
 - **RAM:** 0x801E7A8C-0x801FFAF8 (96 KB) stayed zero in four dumps (prologue/story intro, options, 2P character select,
   title). **guess**: the stack grows down from the top, and stages were not dumped.
 

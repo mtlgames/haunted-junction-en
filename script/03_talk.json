@@ -11,6 +11,8 @@
   "voice": [
    "03-1 09-A 0D-0 0D-1"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800784A8": "f903010efe0dfe0efefdfcf9090a08fe0efe0dfefdfcf90d000afe0dfefdfcf90d010efe0cfefdff"
   },
@@ -31,6 +33,8 @@
   "voice": [
    "03-7 0A-4 03-8"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800784DC": "f903070efe0dfe0efefdfcf90a0408fe0efe0dfefdfcf903080efe0efe0cfefdff"
   },
@@ -51,6 +55,8 @@
   "voice": [
    "03-9 0A-5 0C-0"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078508": "f903090efe0dfe0efefdfcf90a0508fe0efe0dfefdfcf90c000bfe0bfe06fefdff"
   },
@@ -71,6 +77,8 @@
   "voice": [
    "0B-1 0A-6 05-E 0A-1 0B-2"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007853C": "f90b010efe03fefdfcf90a060dfe0dfefdfcf9050e0efe0cfe0efefdfcf90a010cfe0dfefdfcf90b020efe0cfefdff"
   },
@@ -91,6 +99,8 @@
   "voice": [
    "0C-4 06-B 0C-9 0D-4 0D-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078580": "f90c040efe03fefdfcf9060b0dfe0dfe0afefdfcf90c090afe0cfe05fefdfcf90d040dfe06fefdfcf90d0f0cfe07fefdff"
   },
@@ -111,6 +121,8 @@
   "voice": [
    "0C-2 08-9 0E-0 0A-A 0E-8"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800785BC": "f90c020efe03fefdfcf908090cfe0dfe0bfefdfcf90e000cfe09fefdfcf90a0a0dfe0dfe06fefdfcf90e0807fe0afefdff"
   },
@@ -129,6 +141,8 @@
   "hint": "he never speaks; the lines in brackets are Haruto's thoughts",
   "boxes": [1, 1, 2],
   "voice": [],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078600": "0efefdfc0efefdfc0cfe07fefdff"
   },
@@ -147,6 +161,8 @@
   "hint": "he never speaks; the lines in brackets are Mutsuki's thoughts",
   "boxes": [1, 1, 3],
   "voice": [],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078620": "0efefdfc0efefdfc0dfe09fe09fefdff"
   },
@@ -165,6 +181,8 @@
   "hint": "he never speaks; the lines in brackets are Kazumi's thoughts",
   "boxes": [1, 1, 2],
   "voice": [],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007863C": "0efefdfc0efefdfc09fe09fefdff"
   },
@@ -185,6 +203,8 @@
   "voice": [
    "02-B 0E-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078658": "f9020b0efe06fe0efefdfcf90e0f03fe0cfefdff"
   },
@@ -205,6 +225,8 @@
   "voice": [
    "03-F 0C-1"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078674": "f9030f0efe0efe0efefdfcf90c010efe0afefdff"
   },
@@ -225,6 +247,8 @@
   "voice": [
    "03-4 0E-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078690": "f903040efe06fe0efefdfcf90e0f03fe0cfefdff"
   },
@@ -247,6 +271,8 @@
    "10-1",
    "08-2"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078D38": "f910010dfefdff",
    "80078D40": "f908020dfe0afefdff"
@@ -268,6 +294,8 @@
   "voice": [
    "02-9 05-D 0C-6"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800786AC": "f902090cfe0efe0cfefdfcf9050d0dfe0efe0cfefdfcf90c060bfe0afefdff"
   },
@@ -288,6 +316,8 @@
   "voice": [
    "06-9 09-F 09-6 0A-D"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800786D8": "f906090cfe0efe07fefdfcf9090f0cfe0efefdfcf909060dfe0cfefdfcf90a0d0efe0bfefdff"
   },
@@ -308,6 +338,8 @@
   "voice": [
    "02-2 01-C 06-A"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078708": "f902020cfe0efe0cfefdfcf9010c0cfe0dfe0dfefdfcf9060a0efe0dfe0dfefdff"
   },
@@ -328,6 +360,8 @@
   "voice": [
    "0B-9 0E-7 0A-0 0D-7"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078734": "f90b090dfe0dfefdfcf90e070cfe09fefdfcf90a000cfe0efefdfcf90d070bfe08fefdff"
   },
@@ -348,6 +382,8 @@
   "voice": [
    "07-5 0D-9 09-7 02-A"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007876C": "f907050dfe05fe0dfefdfcf90d090cfe09fefdfcf909070bfe0afe09fefdfcf9020a0afe0dfe0dfefdff"
   },
@@ -368,6 +404,8 @@
   "voice": [
    "0B-E 04-D 0E-E 0C-3"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800787A8": "f90b0e0dfe0dfefdfcf9040d0dfe0efe0dfefdfcf90e0e0efefdfcf90c030dfe0dfefdff"
   },
@@ -388,6 +426,8 @@
   "voice": [
    "02-7 07-1 0A-2"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007889C": "f902070efe0efe0efefdfcf907010efe0efe0dfefdfcf90a020efe06fe06fefdff"
   },
@@ -408,6 +448,8 @@
   "voice": [
    "02-C 09-8 0D-6 08-1"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800788D0": "f9020c0efe0cfe0efefdfcf909080efe0efe06fefdfcf90d060dfe09fefdfcf908010cfe0afe06fefdff"
   },
@@ -428,6 +470,8 @@
   "voice": [
    "04-F 0A-9 0A-F 03-B"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078800": "f9040f0afe0efe0cfefdfcf90a090dfe0dfe03fefdfcf90a0f0cfe0efe03fefdfcf9030b0afe0bfe09fefdff"
   },
@@ -448,6 +492,8 @@
   "voice": [
    "07-A 0E-3 05-7 05-C"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078834": "f9070a08fe0cfefdfcf90e030efe09fefdfcf905070efe0efe0efefdfcf9050cfa010efe0cfe0efefdff"
   },
@@ -468,6 +514,8 @@
   "voice": [
    "07-6 09-0 04-8"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800787D4": "f907060dfe0efefdfcf909000efe0dfe08fefdfcf904080bfe0efe0afefdff"
   },
@@ -488,6 +536,8 @@
   "voice": [
    "01-8 09-3 09-D 0C-C"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078868": "f901080efe0efe0bfefdfcf909030dfe0cfe0dfefdfcf9090d0cfe0cfe09fefdfcf90c0cfa010afe0dfefdff"
   },
@@ -508,6 +558,8 @@
   "voice": [
    "0F-1 1D-6 1D-5 05-9"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007890C": "f90f010dfe03fefdfcf91d060efe08fe07fefdfcf91d050efe0dfefdfcf905090efe0dfe0efefdff"
   },
@@ -528,6 +580,8 @@
   "voice": [
    "0F-3 1D-2 1D-1 06-3"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078944": "f90f030dfe03fefdfcf91d020efe08fe07fefdfcf91d010dfe0cfefdfcf906030efe0dfe0efefdff"
   },
@@ -548,6 +602,8 @@
   "voice": [
    "0F-2 1D-4 1D-3 06-2"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007897C": "f90f020dfe03fefdfcf91d040efe08fe07fefdfcf91d030dfe0cfefdfcf906020efe0dfe0efefdff"
   },
@@ -568,6 +624,8 @@
   "voice": [
    "06-6 09-E 07-4"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800789AC": "f9060609fe0dfe0dfefdfcf9090e0cfe0dfe08fefdfcf907040efe0dfe07fefdff"
   },
@@ -588,6 +646,8 @@
   "voice": [
    "03-E 0B-8 04-0"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "800789DC": "f9030e0efe0efe0efefdfcf90b080dfe0bfe0afefdfcf904000efe0cfe0efefdff"
   },
@@ -608,6 +668,8 @@
   "voice": [
    "01-B 06-7 04-1"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078A08": "f9010b0efe0efe0efefdfcf906070cfe0efe0efefdfcf904010efe0efe0efefdff"
   },
@@ -628,6 +690,8 @@
   "voice": [
    "03-A 02-E 0C-5"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078A34": "f9030a0efe0dfe0bfefdfcf9020e0efe0afe0efefdfcfa00f90c050efefdff"
   },
@@ -649,6 +713,8 @@
   "voice": [
    "01-7 02-4 09-B"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078A60": "f901070efe0cfe0efefdfcf902040efe0efe0efefdfcfa00f9090b0dfe0dfefdff"
   },
@@ -669,6 +735,8 @@
   "voice": [
    "02-5 01-F 0A-8 08-E"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078A8C": "f902050efe0dfe0dfefdfcf9010f0afe0efe0dfefdfcf90a080bfe0cfefdfcfa00f9080e0dfe0efefdff"
   },

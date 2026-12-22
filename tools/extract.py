@@ -18,6 +18,7 @@ from pathlib import Path
 import krom
 import pages
 import recon_check
+import screens
 import spawn
 import textmap
 
@@ -39,7 +40,7 @@ SCREENS = [(0x80065784, "match: tries left"), (0x80076464, "options, 0C"), (0x80
            (0x80076F80, "options: what each button does, 0C"), (0x80077990, "match start, 0E"),
            (0x800783F4, "loading, 1C"), (0x80079460, "after the credits, 1B:31"), (0x80079980, "main menu, 1E:5"),
            (0x800799E4, "main menu: the two 2P screen layouts, 1E:A"), (0x80079A24, "main menu: 2P mode, 1E:F"),
-           (0x80079A64, "main menu: 1P mode"), (0x80079B54, "main menu: heading, 1E:4"),
+           (0x80079A64, "unused menu: story mode or practice"), (0x80079B54, "main menu: heading, 1E:4"),
            (0x80079B9C, "versus: ready? 20:D"), (0x80079BEC, "versus: level, 20:9"), (0x80079CDC, "versus: heading, 20:8"),
            (0x80079D40, "versus: heading, 20:C"), (0x80079E18, "story: level, 24:9"),
            (0x80079E4C, "story: ready? 24:F, and TRY AGAIN? 27:3"), (0x80079ED0, "story: character select, 24:1"),
@@ -84,10 +85,27 @@ def dialogue(addr, scene, speaker, hint=""):
         entry["boxes"] = max(([len(b["lines"]) for b in boxes] for _, boxes in shown), key=sum)
         voices = [" ".join(f"{g:02X}-{c:X}" for b in boxes for g, c in b["voice"]) for _, boxes in shown]
         entry["voice"] = voices if any(voices) else []
+    entry["max"], entry["lines"] = (224, 3) if shown else strip(addr, scene)
     entry["scripts"] = {f"{s:08X}": textmap.script(s).hex() for s in textmap.page_scripts().get(addr, [])}
     entry["records"] = " ".join(bytes(r).hex() for r in recs)
     entry["refs"] = ref_list(addr)
     return entry
+
+
+def strip(addr, scene):
+    """(pixels in a line, lines) of a page shown whole, as one picture. Measured with the marker build (docs/boxes.tsv);
+    in the credits the picture's place is in the sprite list just before the page: sprite 234 or 556, x, y."""
+    if addr in textmap.LINE_COUNTS:
+        return 238, len(textmap.LINE_COUNTS[addr])
+    if scene.startswith("opening"):
+        return 240, 16
+    if "profile" in scene:
+        return 174, 13
+    if scene != "credits":
+        return 224, 3
+    a = next(a for a in range((addr - 12) & ~3, addr - 0x60, -4) if spawn.u16(a) in (234, 556) and spawn.u16(a + 10) == 1)
+    x, y = spawn.u16(a + 2), spawn.u16(a + 4)
+    return min(screens.MARGIN - x, 254) - 2, (232 - y) // 16
 
 
 def typings():
@@ -121,7 +139,8 @@ def story():
             out[name].append(dialogue(p, scene, speaker, hint if not k else f"goes on from {addr:08X}"))
 
     for k, a in enumerate((0x80079798, 0x8007975C, 0x80079928, 0x8007994C)):
-        add("01_opening", a, f"opening crawl, part {k + 1}", "narrator")
+        add("01_opening", a, f"opening crawl, part {k + 1}", "narrator", "" if a not in textmap.LINE_COUNTS else
+            "no crawl: lines 1-3 appear one by one with the portraits of Haruto, Mutsuki and Kazumi, then lines 4-7 below")
     for n, lead in enumerate(LEADS):
         add("02_intro", pair(0x80078CA8, n), f"{lead}'s story begins", lead)
     for foe in range(11):
@@ -209,8 +228,8 @@ def menu():
         if not p:
             continue
         hint = "" if where[w] else "in no list and drawn by no code found: probably unused"
-        e = {"id": f"w{w:03d}", "address": f"{p:08X}", "where": where[w], "jp": spawn.word_text(ids), "en": "",
-             "notes": "", "hint": hint, "sheet": word_sheet(ids)}
+        e = {"id": f"w{w:03d}", "address": f"{p:08X}", "where": where[w], "jp": spawn.word_text(ids), "hint": hint,
+             "sheet": word_sheet(ids)}
         if w in PICTURE_WORDS:
             e.update(jp="", sheet="picture", ids=ids, hint="a ready-made English picture: " +
                      {67: "EASY", 68: "NORMAL", 69: "HARD"}[w] + " CLEAR")
@@ -220,8 +239,8 @@ def menu():
     for a, run in loose:
         text = "".join(spawn.letters()[i] for i, _, _ in run)
         out.append({"id": f"s{a:08X}_{run[0][1]}_{run[0][2]}", "address": f"{a:08X}",
-                    "where": [f"{screen(a)} ({a:08X}) at {run[0][1]},{run[0][2]}"], "jp": text, "en": "",
-                    "notes": "", "hint": "single sprites of the list, not a word"})
+                    "where": [f"{screen(a)} ({a:08X}) at {run[0][1]},{run[0][2]}"], "jp": text,
+                    "hint": "single sprites of the list, not a word"})
     o = textmap.CARD_TITLE - pages.BASE
     out.append({"id": "card_title", "address": f"{textmap.CARD_TITLE:08X}", "where": ["the console's memory card screen"],
                 "jp": pages.exe()[o:o + 2 * textmap.CARD_CHARS].decode("cp932").rstrip("　"), "en": "",
@@ -276,6 +295,7 @@ def build():
     """file name -> JSON content of script/."""
     files = dict(story())
     files["10_menu"] = menu()
+    files["11_screens"] = screens.entries(screen)
     files["lists"] = word_lists()
     files["knj"] = unused({k: v for k, v in files.items() if k[:2] < "10"})
     return files

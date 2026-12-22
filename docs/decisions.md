@@ -16,3 +16,13 @@ D1-D8 are the owner's standing answers, given in the unattended run's prompt.
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through every checkpoint. |
 | D7 | 2026-12-22 | Review agent for independent reviews | any `agent:model:effort` | `antigravity:gemini-4-neon-high` (the harness's setting; it wins over this file). |
 | D8 | 2026-12-22 | Publishing | release, zip only | Stop at a built and verified release zip: never run `gh release create`, never change the repo's visibility. |
+
+Made by the agent under D6 (pre-approved); the user can still change them.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| A1 | 2026-12-22 | Font | the game's 16 px letters; a pixel font drawn proportionally | Ark Pixel 12 px, proportional, for dialogue and menus: about 36 letters fit where the original has 14, so no text needs abbreviating. OFL, so it may ship. |
+| A2 | 2026-12-22 | Dialogue text over portraits | plain white as in the original; outline | Dark outline: thin white letters were hard to read on hair and white walls. |
+| A3 | 2026-12-22 | Menus | one sprite for each letter with a width table; whole phrases as pictures | Phrases as pictures in the letter sheet: fewer sprites than the Japanese, any width, no new drawing code. |
+| A4 | 2026-12-22 | How long a finished box of the how-to demos stays | 30 frames as in the original; longer | 90 frames: these boxes go on without a button, and English takes longer to read. |
+| A5 | 2026-12-22 | あと n 回 under CONTINUE | "n LEFT"; "LEFT n" | "n LEFT", with the menu font's capitals, the only letters loaded there. |

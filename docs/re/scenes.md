@@ -90,7 +90,7 @@ empty), stage, cleared (1 easy + 2 normal + 4 hard), 1, difficulty, 2}, zeros, a
 
 | File | Use |
 |---|---|
-| `warp.lua`, `scenes.lua` | 195 scenes by name from a cold boot (command in AGENTS.md). scenes.lua defines them; `mktsv.py` writes `scenes.tsv` from it |
+| `warp.lua`, `scenes.lua` | 205 scenes by name from a cold boot (command in AGENTS.md). scenes.lua defines them; `mktsv.py` writes `scenes.tsv` from it |
 | `check_debug.py` | the phase check: all scenes, edited saves, viewer. `--only REGEX` reruns some scenes. States and shots: `work/states/scenes/` |
 | `viewer.py` | any page or word by id in the game's own box; `--all` |
 | `save.py` | edit the card's three slots |

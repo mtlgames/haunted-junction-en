@@ -65,7 +65,10 @@ def main():
     ap.add_argument("--rom", default=ROM)
     ap.add_argument("--jobs", default="10")
     ap.add_argument("--frames", default="6500")
+    ap.add_argument("--out", help="folder for states and shots (default: work/states/scenes, for another ROM "
+                    "work/states/<its name>)")
     a = ap.parse_args()
+    out = a.out or (OUT if a.rom == ROM else f"work/states/{Path(a.rom).stem}")
     ok = run("list", "tools/debug/mktsv.py", "--check")
     if not ok:
         return 1
@@ -76,9 +79,9 @@ def main():
         rows = [ln for ln in TSV.read_text(encoding="utf-8").splitlines() if re.search(a.only, ln.split("\t")[0])]
         tsv.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     ok &= run("warps", Path(SKILL) / "scripts/scene_states.py", "regen", tsv, "--rom", a.rom, "--warp",
-              "tools/debug/warp.lua", "--out", OUT, "--jobs", a.jobs, "--frames", a.frames, keep=r"^MISS|\bok: ")
+              "tools/debug/warp.lua", "--out", out, "--jobs", a.jobs, "--frames", a.frames, keep=r"^MISS|\bok: ")
     if a.rom == ROM:
-        ok &= run("pages", "tools/debug/textproof.py", "--scenes", OUT, "--tsv", tsv)
+        ok &= run("pages", "tools/debug/textproof.py", "--scenes", out, "--tsv", tsv)
     if not a.only:  # side by side, sharing the same number of emulators
         with ThreadPoolExecutor(2) as ex:
             saved, viewed = ex.submit(saves, a.rom), ex.submit(

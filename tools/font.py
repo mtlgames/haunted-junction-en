@@ -1,0 +1,92 @@
+"""The English font (fonts/ark12.txt, docs/fonts.md): measuring, wrapping and drawing.
+
+A dialogue line is a 256 x 15 one-bit picture, a menu phrase a 16 px high picture of palette indices. Text starts one
+pixel in, because the outline (tools/asm/text.asm, menu()) needs that pixel.
+"""
+import functools
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1]
+SHEET = ROOT / "fonts/ark12.txt"
+ROWS = 12         # rows of a glyph
+TOP = 2           # its first row inside the 15 of a line
+LINE_H = 15
+LEFT = 1
+SAME = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "…": "...", "　": "  "})
+FILL, EDGE, SHINE = 3, 5, 15  # palette indices of the game's own menu letters: body, outline, light upper part
+
+
+@functools.cache
+def glyphs(bold=False):
+    """char -> bool array ROWS x advance."""
+    out, char, rows = {}, None, []
+    for ln in SHEET.read_text(encoding="utf-8").splitlines() + ["= "]:
+        if ln.startswith("= "):
+            if char is not None:
+                g = np.array([[c == "#" for c in r] for r in rows], bool)
+                if bold and char != " ":  # two pixels wide strokes
+                    g = np.pad(g, ((0, 0), (0, 1)))
+                    g[:, 1:] |= g[:, :-1].copy()
+                out[char] = g
+            char, rows = ln[2:3], []
+        else:
+            rows.append(ln)
+    return out
+
+
+def width(text, bold=False):
+    """Pixels from the first to past the last glyph (without LEFT). An unknown character is a KeyError."""
+    g = glyphs(bold)
+    return sum(g[c].shape[1] for c in text.translate(SAME))
+
+
+def bits(text, w, h=LINE_H, bold=False):
+    """The text as a bool array h x w; ValueError when it is wider, outline included."""
+    if LEFT + width(text, bold) > w:
+        raise ValueError(f"{text!r} is {width(text, bold)} px wide, {w - LEFT} fit")
+    out, x = np.zeros((h, w), bool), LEFT
+    for c in text.translate(SAME):
+        g = glyphs(bold)[c]
+        out[TOP:TOP + ROWS, x:x + g.shape[1]] |= g
+        x += g.shape[1]
+    return out
+
+
+def outline(b):
+    """The pixels around b, b itself left out."""
+    p = np.pad(b, 1)
+    near = np.zeros_like(p)
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            near |= np.roll(p, (dy, dx), (0, 1))
+    return near[1:-1, 1:-1] & ~b
+
+
+def menu(text, bold=False, shift=0):
+    """A phrase in the game's menu colours: palette indices, 16 rows, a multiple of 16 px wide; shift: px in front."""
+    w = -(-(shift + LEFT + width(text, bold) + 1) // 16) * 16
+    b = np.roll(bits(text, w, 16, bold), shift, 1)
+    out = np.where(b, FILL, 0).astype(np.uint8)
+    if bold:
+        out[:TOP + 4][b[:TOP + 4]] = SHINE
+    out[outline(b)] = EDGE
+    return out
+
+
+def wrap(text, w):
+    """Break text into lines of at most w pixels at spaces; "\\n" breaks too. A word wider than w is a ValueError."""
+    out = []
+    for part in text.split("\n"):
+        line = ""
+        for word in part.split(" "):
+            new = f"{line} {word}" if line else word
+            if width(new) > w:
+                if width(word) > w:
+                    raise ValueError(f"{word!r} is wider than {w} px")
+                out.append(line)
+                new = word
+            line = new
+        out.append(line)
+    return out

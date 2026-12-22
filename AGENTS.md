@@ -3,11 +3,12 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/haunted_en.bin + .cue (checks the dump against `rom.sha1` first; edits go in its `EDITS` list; `--identity`: byte-identical repack)
+- Build:    `python -X utf8 tools/build.py`        -> build/haunted_en.bin + .cue (checks the dump against `rom.sha1` first; edits go in its `EDITS` list; `--identity`: byte-identical repack; `--marker`: every box filled to its limit, with ids -> build/marker.bin; `--qa ID=TEXT`: one text replaced -> build/qa.bin)
+- Marker:   `python -X utf8 tools/marker_check.py` (phase-5 check, 7 min: every text whole in every scene, pictures undamaged, all glyphs). Width gate alone: `tools/boxes_check.py` (measured in `docs/boxes.tsv`). Any English build: `tools/debug/drawn.py`, `walk.py`, `same_art.py`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, run in parallel; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; original disc: `rom/Haunted Junction - Seitokai Badge o Oe! (Japan).cue`)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 6500 --sheet` (ends by itself at the scene, `--var STAY=1` plays on; 195 scenes: `tools/debug/scenes.tsv`, how they work: `docs/re/scenes.md`; never ask the user to play to a scene)
-- Viewer:   `python -X utf8 tools/debug/viewer.py 8007A20C w115` (any dialogue page or menu word in the game's own box -> `work/qa/viewer/`; `--all`; `--rom build/haunted_en.cue --no-check`)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 6500 --sheet` (ends by itself at the scene, `--var STAY=1` plays on; 205 scenes: `tools/debug/scenes.tsv`, how they work: `docs/re/scenes.md`; never ask the user to play to a scene)
+- Viewer:   `python -X utf8 tools/debug/viewer.py 8007A20C w115` (any dialogue page or menu word in the game's own box -> `work/qa/viewer/`; `--all`; `--rom build/haunted_en.cue`)
 - Debug:    `python -X utf8 tools/debug/check_debug.py` (phase-2 check, 2 min: every scene, edited saves, viewer; `--only REGEX` reruns some scenes). Edit a memory card: `tools/debug/save.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9: xdelta patch against the .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

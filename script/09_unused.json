@@ -7,6 +7,8 @@
   "en": "",
   "notes": "page 0 of the FB pages: no typing script asks for it",
   "hint": "page 0 of the FB pages: no typing script asks for it",
+  "max": 224,
+  "lines": 3,
   "scripts": {},
   "records": "2f000300",
   "refs": [

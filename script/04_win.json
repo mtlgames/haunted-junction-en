@@ -11,6 +11,8 @@
   "voice": [
    "04-7"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A214": "f904070efe0dfe0cfefdff"
   },
@@ -31,6 +33,8 @@
   "voice": [
    "06-8"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A228": "f906080efe0efe0bfefdff"
   },
@@ -51,6 +55,8 @@
   "voice": [
    "06-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A23C": "f9060f0afe0cfe0cfefdff"
   },
@@ -71,6 +77,8 @@
   "voice": [
    "07-B"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A250": "f9070b0efe0cfe0cfefdff"
   },
@@ -91,6 +99,8 @@
   "voice": [
    "02-6"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A264": "f902060dfe0efe0dfefdff"
   },
@@ -111,6 +121,8 @@
   "voice": [
    "08-7"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A278": "f908070afe0efe0afefdff"
   },
@@ -131,6 +143,8 @@
   "voice": [
    "04-E"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A28C": "f9040e0dfe0cfe0dfefdff"
   },
@@ -151,6 +165,8 @@
   "voice": [
    "08-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A2A0": "f9080f0cfe0bfe0efefdff"
   },
@@ -171,6 +187,8 @@
   "voice": [
    "05-6"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A2B4": "f905060dfe0efe0efefdff"
   },
@@ -191,6 +209,8 @@
   "voice": [
    "01-D"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A2C8": "f9010d0efe0cfe0dfefdff"
   },
@@ -212,6 +232,8 @@
   "voice": [
    "03-6"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A2E0": "f903060dfe0efe0dfefdff"
   },
@@ -232,6 +254,8 @@
   "voice": [
    "02-D"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A2F4": "f9020d0efe0efe0efefdff"
   },
@@ -252,6 +276,8 @@
   "voice": [
    "0B-7"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A308": "f90b070efe0bfe06fefdff"
   },
@@ -272,6 +298,8 @@
   "voice": [
    "07-9"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A31C": "f907090dfe0afe0efefdff"
   },
@@ -292,6 +320,8 @@
   "voice": [
    "07-E"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A330": "f9070e0efe0bfe0efefdff"
   },
@@ -312,6 +342,8 @@
   "voice": [
    "08-B"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A344": "f9080b0bfe0cfe0bfefdff"
   },
@@ -332,6 +364,8 @@
   "voice": [
    "09-2"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A358": "f909020efe0efe06fefdff"
   },
@@ -352,6 +386,8 @@
   "voice": [
    "05-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A36C": "f9050f09fe09fe0efefdff"
   },
@@ -372,6 +408,8 @@
   "voice": [
    "0A-3"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A380": "f90a030efe0efe05fefdff"
   },
@@ -392,6 +430,8 @@
   "voice": [
    "06-D"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A394": "f9060d0cfe0bfe0bfefdff"
   },
@@ -412,6 +452,8 @@
   "voice": [
    "02-F"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A3A8": "f9020f0efe0dfe0bfefdff"
   },
@@ -432,6 +474,8 @@
   "voice": [
    "04-3"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A3BC": "f904030efe0efe0bfefdff"
   },
@@ -452,6 +496,8 @@
   "voice": [
    "05-4"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A3D0": "f905040dfe0cfe0bfefdff"
   },
@@ -472,6 +518,8 @@
   "voice": [
    "0D-5"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A3E4": "f90d0508fe08fefdff"
   },
@@ -493,6 +541,8 @@
   "voice": [
    "04-4"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A3FC": "f904040efe0efe0bfefdff"
   },
@@ -513,6 +563,8 @@
   "voice": [
    "06-C"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A410": "f9060c0dfe0dfe0afefdff"
   },
@@ -533,6 +585,8 @@
   "voice": [
    "03-5"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A424": "f903050efe0efe0efefdff"
   },
@@ -553,6 +607,8 @@
   "voice": [
    "07-8"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A438": "f907080bfe0dfe09fefdff"
   },
@@ -573,6 +629,8 @@
   "voice": [
    "04-9"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A44C": "f904090efe0dfe0dfefdff"
   },
@@ -593,6 +651,8 @@
   "voice": [
    "04-A"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "8007A460": "f9040a0efe0dfe07fefdff"
   },

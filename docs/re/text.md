@@ -85,8 +85,8 @@ Japanese letters (`script/10_menu.json`, ids `s…`), such as the を after メ�
 - Strings overlap: a word can be the tail of another one (18 モード is the end of 14 Ｐモード). Give each its own string
   when they move.
 
-**Consequence:** the 16 px pitch makes English twice as wide as it needs to be. Options for phase 5: a per-letter width
-table inside F_80032954, or whole English words drawn as sprites in the KANA texture space.
+**Consequence:** the 16 px pitch makes English twice as wide as it needs to be, so the English build draws whole phrases
+as pictures in the letter sheet: `english.md`. List 0x80079A64 (story mode / practice) has no pointer: unused.
 
 ## Text ranges
 

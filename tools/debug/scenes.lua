@@ -12,6 +12,7 @@ local FOES = { "nino", "kagamiko", "giant", "hanako", "redmantle", "bluehanten",
 local CHAR, RIVAL, STAGE, LEVEL = 0x80136940, 0x80136941, 0x801367D8, 0x801367DC
 local MODE, PLAYERS, COMPUTER = 0x80136A04, 0x80136AC8, 0x801367E6
 local WINS1, DEMO, CARD_STATUS, CARD_FULL = 0x80136AD4, 0x80136A24, 0x800137E8, 0x80013DDC
+local CARD_WRITE, HIDDEN = 0x80013A80, 0x801367EE -- HIDDEN: a bit for each hidden opponent of versus mode
 
 -- What picking the story mode writes (F_8003CD14), plus the lead and the stage counter
 local function story(c, stage, more)
@@ -46,10 +47,16 @@ add("menu_versus", { scene = 0x1E, step = 0, poke = {}, press = "500:start 800:d
 add("menu_versus_mode", { scene = 0x1E, step = 0, poke = {}, press = "500:start 800:down 830:down 860:circle 1200:down 1250:circle",
   goal = { 0x1E, 0x10 }, settle = 60 })
 -- (scene 1E's title and menus start at 500 frames whatever is pressed, so these runs cannot be shorter)
-add("option_type_a", { scene = 0x0C, step = 0, poke = {}, goal = { 0x0C, 2 }, settle = 60 })
-add("option_player2", { scene = 0x0C, step = 0, poke = {}, press = "400:select", goal = { 0x0C, 3 }, settle = 60 })
-add("option_next", { scene = 0x0C, step = 0, poke = {}, press = "400:select 700:select", goal = { 0x0C, 4 }, settle = 60 })
-add("option_type_b", { scene = 0x0C, step = 0, poke = {}, press = "400:right", goal = { 0x0C, 2 }, settle = 300, keep = true })
+-- (the options show part of their text with the letters the main menu loaded, so they are entered from there)
+local OPTIONS = "500:start 800:up 860:circle"
+add("option_type_a", { scene = 0x1E, step = 0, poke = {}, press = OPTIONS, goal = { 0x0C, 2 }, settle = 60 })
+add("option_player2", { scene = 0x1E, step = 0, poke = {}, press = OPTIONS .. " 1300:select", goal = { 0x0C, 3 }, settle = 60 })
+add("option_next", { scene = 0x1E, step = 0, poke = {}, press = OPTIONS .. " 1300:select 1600:select", goal = { 0x0C, 4 }, settle = 60 })
+for k, t in ipairs({ "b", "c", "d", "e" }) do -- START changes the type
+  local presses = OPTIONS
+  for i = 1, k do presses = presses .. " " .. (1200 + 100 * i) .. ":start" end
+  add("option_type_" .. t, { scene = 0x1E, step = 0, poke = {}, press = presses, goal = { 0x0C, 2 }, settle = 900, keep = true })
+end
 local HOWTO = "500:start 800:up 860:circle 1300:select 1600:select 1900:start"
 add("howto_menu", { scene = 0x1E, step = 0, poke = {}, press = HOWTO, goal = { 0x1F, 1 }, settle = 120 })
 
@@ -88,6 +95,8 @@ add("match_pause", { scene = 0x1A, step = 0, poke = story(1, 2), press = SKIP ..
   keep = true, flag = { STAGE, 2 } })
 add("match_clear", { scene = 0x1A, step = 0, poke = story(1, 2), press = SKIP, when = { { 0, -1, {}, 4, 0, IN_MATCH } },
   goal = { 4, 2 }, settle = 60 })
+add("match_tries", { scene = 0x1A, step = 0, poke = story(1, 2), press = SKIP, when = { { 0, -1, {}, 0x11, 0, IN_MATCH } },
+  goal = { 0x11, 1 }, settle = 40 }) -- "tries left"
 add("match_gameover", { scene = 0x1A, step = 0, poke = story(1, 2), press = SKIP, when = { { 0, -1, {}, 3, 0, IN_MATCH } },
   goal = { 3, 1 }, settle = 120 })
 local VS_MATCH = 1700
@@ -186,6 +195,18 @@ add("save_gameover", { scene = 0x30, step = 0, poke = story(1, 2), goal = { 0x30
 for r = 0, 2 do
   add("unlock_" .. r + 1, { scene = 0x33, step = 0, poke = story(1, 33, { [LEVEL] = { r, 0 } }), goal = { 0x33, 7 }, settle = 60 })
 end
+add("save_over", { scene = 0x2B, step = 0, poke = story(1, 3), press = YES, when = { { 0x1A, -1, {}, 0x2B, 0 } },
+  goal = { 0x2B, 0x14 }, settle = 60 }) -- the second save meets the first one in the slot
+add("save_failed", { scene = 0x2B, step = 0, poke = story(1, 3, { [CARD_WRITE] = returns(1) }), press = YES,
+  goal = { 0x2B, 0x18 }, settle = 30 })
+-- (these three stay up while the card works; without a save, versus mode does not load)
+add("save_last", { scene = 0x33, step = 0, poke = story(1, 33), goal = { 0x33, 6 }, settle = 12 })
+local TO_VERSUS = { { 0x1A, -1, versus(1), 0x2F, 0 } }
+add("versus_loading", { scene = 0x2B, step = 0, poke = story(1, 3), press = YES, when = TO_VERSUS, goal = { 0x2F, 2 }, settle = 12 })
+add("versus_loaded", { scene = 0x2B, step = 0, poke = story(1, 3), press = YES, when = TO_VERSUS, goal = { 0x2F, 3 }, settle = 4,
+  flag = { PLAYERS, 2 } })
+add("select_versus_hidden", { scene = 0x2B, step = 0, poke = story(1, 3), press = YES .. " 2600-3400/100:right", goal = { 0x20, 5 },
+  when = { TO_VERSUS[1], { 0x2F, 3, { [HIDDEN] = 7 } } }, settle = 120 })
 local function card(...) return { scene = 0x2B, step = 0, poke = story(1, 3, ...), press = YES, goal = { 0x2D, 3 }, settle = 60 } end
 add("card_missing", card({ [CARD_STATUS] = returns(1) }))
 add("card_unformatted", card({ [CARD_STATUS] = returns(3) }))

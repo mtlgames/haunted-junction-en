@@ -3,12 +3,15 @@
 usage: python -X utf8 tools/debug/viewer.py 8007A20C w115 ..   pages by address (tools/pages.py lists them), words by
                                                                number (wN, 0-129); shots in work/qa/viewer/
        python -X utf8 tools/debug/viewer.py --all              every page and word; exit 1 when one does not show right
-       --rom CUE (default: the original disc)  --jobs N  --no-check (an English build: its glyphs differ, look at them)
+       --rom CUE (default: the original disc)  --jobs N  --no-check
 A page of more than three lines gives one shot for each box: page_<address>_<box>.png. Words are packed onto screens,
 words_<n>.png; the list printed says where each one is. Pages: every line's full bitmap must be in the shot of its box.
 Words: every letter must change its 16x16 cell against the empty screen.
+An English build (build.py leaves <name>.json beside it): shots go to work/qa/viewer_<name>/, lines are checked by
+tools/debug/drawn.py, and --all shows the pages only, because most menu text is no longer made of words.
 """
 import argparse
+import json
 import os
 import re
 import shutil
@@ -24,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
 import pages  # noqa: E402
 import spawn  # noqa: E402
+import story  # noqa: E402
 import textproof  # noqa: E402  (tools/debug, this script's folder)
 from skill import SKILL  # noqa: E402
 
@@ -38,12 +42,16 @@ MAX_SLOT, MAX_WORDS = 110, 27  # sprite slots and list records the how-to menu l
 TOP, BOTTOM, LEFT, RIGHT, STEP = 40, 208, 32, 316, 24
 
 
-def script(recs):
+def original(recs):
+    """{row: cells to type} of a page on the original disc."""
+    return {r: max(1, min(16, len(t))) for r, (t, _) in textproof.page_rows(recs).items()}
+
+
+def script(rows):
     """The typing script that shows a page box by box: line lengths, FE after each line, F8 F7 = pause and clear."""
-    rows = textproof.page_rows(recs)
     out = []
     for r in range(max(rows) // BOX * BOX + BOX):
-        out += [max(1, min(16, len(rows[r][0]))) if r in rows else 1, 0xFE]
+        out += [rows.get(r, 1), 0xFE]
         if r % BOX == BOX - 1:
             out += [0xF8, 0xF7]
     return bytes(out + [0xFF])
@@ -119,8 +127,17 @@ def main():
     ap.add_argument("--jobs", type=int, default=max(1, min(10, (os.cpu_count() or 2) // 2)))
     ap.add_argument("--no-check", action="store_true")
     a = ap.parse_args()
+    global OUT
     known = dict(pages.pages())
-    if a.all:
+    drawn = (ROOT / a.rom).with_suffix(".json")
+    english = {}
+    if drawn.exists():
+        OUT = OUT.with_name(f"viewer_{drawn.stem}")
+        english = {int(i, 16): {r: story.cells(t) for r, t in enumerate(rows)}
+                   for i, rows in json.loads(drawn.read_text(encoding="utf-8"))["pages"].items()}
+    if a.all and english:
+        want, words = list(english), []
+    elif a.all:
         want, words = list(known), [w for w, (p, ids) in enumerate(spawn.words()) if p and any(ids)]
     else:
         words = [int(i[1:]) for i in a.ids if re.fullmatch(r"w\d+", i)]
@@ -134,14 +151,15 @@ def main():
     OUT.mkdir(parents=True)
 
     jobs = {}
-    size = {p: len(script(known[p])) for p in want}
+    typing = {p: script(english.get(p) or original(known[p])) for p in want}
+    size = {p: len(s) for p, s in typing.items()}
     n = min(a.jobs - bool(words), len(want)) or 1
     blocks = [[] for _ in range(n)]
     for p in sorted(want, key=lambda p: -size[p]):  # longest first, each to the shortest block
         min(blocks, key=lambda b: sum(size[q] + 20 for q in b)).append(p)
     for i, b in enumerate(b for b in blocks if b):
         f = OUT / f"pages_{i}.txt"
-        f.write_text("".join(f"{p:08X} {script(known[p]).hex()}\n" for p in b), encoding="utf-8", newline="\n")
+        f.write_text("".join(f"{p:08X} {typing[p].hex()}\n" for p in b), encoding="utf-8", newline="\n")
         jobs[f"pages_{i}"] = (f"pages_{i}", a.rom, ["--var", "SCENE='viewer'", "--var", f"PAGES='{f.as_posix()}'"],
                               3000 + 400 * sum(size[p] // 8 + 1 for p in b))
     layout = screens(words)
@@ -161,13 +179,13 @@ def main():
             for w, x, y, _ in s:
                 print(f"words_{k:02d}.png x {x} y {y}: w{w} {spawn.word_text(spawn.words()[w][1])}")
     bad = []
-    if not a.no_check:
+    if not a.no_check and not english:
         with ProcessPoolExecutor(min(6, len(want) // 8 + 1)) as ex:
             bad = [b for bs in ex.map(check_page, [(p, known[p]) for p in want], chunksize=4) for b in bs]
         bad += check_words(layout)
     shots = len(list(OUT.glob("page_*.png"))), len(list(OUT.glob("words_*.png")))
     print(f"viewer: {len(want)} pages in {shots[0]} boxes, {len(words)} words on {shots[1]} screens, "
-          f"{len(bad)} not shown right{' (not checked)' if a.no_check else ''}")
+          f"{len(bad)} not shown right{' (check them with drawn.py)' if english else ' (not checked)' if a.no_check else ''}")
     for b in failed + bad:
         print("MISS", b)
     return 1 if failed or bad else 0

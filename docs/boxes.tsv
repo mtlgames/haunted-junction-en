@@ -1,0 +1,36 @@
+# group	wrap	pixels	shot	note. Measured with build.py --marker; checked by tools/boxes_check.py, which also copies the shots (--shots).
+opening	px	240	work/qa/shots/boxes/opening_1.png	text x 48, 16 lines scroll by; part 2 is typed beside the portraits, 7 lines
+intro	px	224	work/qa/shots/boxes/intro_haruto.png	box x 80, 3 lines
+talk	px	224	work/qa/shots/boxes/talk_haruto_nino.png	box x 80, 3 lines
+win	px	224	work/qa/shots/boxes/won_haruto_nino.png	box x 80, 3 lines
+ending	px	224	work/qa/shots/boxes/ending_badges_haruto.png	box x 80, 3 lines
+howto	px	224	work/qa/shots/boxes/howto_demo_a.png	framed box, 3 lines, goes on by itself
+profiles	px	174	work/qa/shots/boxes/profile_haruto_1.png	text x 128, 13 lines, frame at the right
+credits 142	px	142	work/qa/shots/boxes/credits_12.png	text x 160, 9 lines
+credits 158	px	158	work/qa/shots/boxes/credits_13.png	text x 144, 11 or 13 lines
+credits 174	px	174	work/qa/shots/boxes/credits_01.png	text x 128, 9 or 11 lines
+credits 222	px	222	work/qa/shots/boxes/credits_19.png	text x 80, 10 lines
+credits 252	px	252	work/qa/shots/boxes/credits_20.png	text x 16, 11 or 13 lines
+unused	px	224	work/qa/shots/boxes/page_800654BC_1.png	no scene shows it; seen in the viewer
+options	px	254	work/qa/shots/boxes/option_type_a.png	each line up to x 304
+options: what each button does	px	78	work/qa/shots/boxes/option_type_b.png	5 sprites; the next symbol follows
+how-to menu	px	288	work/qa/shots/boxes/howto_menu.png	each line up to x 304
+main menu: heading	px	288	work/qa/shots/boxes/menu_main.png	centred
+main menu	px	110	work/qa/shots/boxes/menu_main.png	bold, 7 sprites
+main menu: the two 2P screen layouts	px	78	work/qa/shots/boxes/menu_versus.png	bold, 5 sprites
+main menu: 2P mode	px	142	work/qa/shots/boxes/menu_versus_mode.png	bold, 9 sprites
+versus: heading	px	288	work/qa/shots/boxes/select_versus_level.png	centred
+versus character select, heading	px	238	work/qa/shots/boxes/select_versus.png	centred, 15 sprites
+versus character select, name on the portrait	px	56	work/qa/shots/boxes/select_versus_hidden.png	the cursor's frame covers 4 px on each side
+story: heading	px	288	work/qa/shots/boxes/select_story_level.png	centred
+story: character select	px	264	work/qa/shots/boxes/select_story.png	the names in the portraits: 92 each
+after the credits	px	288	work/qa/shots/boxes/credits_the_end.png	centred lines
+save	px	288	work/qa/shots/boxes/save_ask.png	centred
+save: done	px	94	work/qa/shots/boxes/save_done.png	centred from x 112, where the code puts it
+save: failed	px	158	work/qa/shots/boxes/save_failed.png	centred from x 80, where the code puts it
+load	px	288	work/qa/shots/boxes/load_ask.png	centred
+memory card message	px	288	work/qa/shots/boxes/card_missing.png	each line up to x 304
+loading before versus	px	288	work/qa/shots/boxes/versus_loading.png	centred
+last save of a cleared story	px	288	work/qa/shots/boxes/save_last.png	centred
+the 2P-mode message after a cleared story	px	208	work/qa/shots/boxes/unlock_1.png	from x 96, beside the portrait
+under CONTINUE: how many are left	px	64	work/qa/shots/boxes/match_tries.png	4 capitals of the menu font behind the number

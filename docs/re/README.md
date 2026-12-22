@@ -16,6 +16,7 @@ main claims against the disc.
 | `text.md` | both text systems, page lists, spawn lists, text ranges | verified, except the use of a few words |
 | `scenes.md` | scene numbers, variables, typing scripts, saves, the debug tool | verified |
 | `graphics.md` | .TEX format, palettes, survey of Japanese in textures | verified |
+| `english.md` | how the English build draws both text systems, letter sheets, EXE space | verified |
 | `sources.md` | earlier patches, official English names | from the web, 2026-12-22 |
 
 | Tool | Prints |

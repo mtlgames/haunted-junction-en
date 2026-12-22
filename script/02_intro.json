@@ -11,6 +11,8 @@
   "voice": [
    "1D-B 0B-A 10-D 08-3"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078C08": "f91d0b0efe0dfe0cfefdfcf90b0a0efe0bfe05fefdfcf9100d09fe07fefdfcf908030cfe0efe0afefdff"
   },
@@ -31,6 +33,8 @@
   "voice": [
    "05-3 04-6 08-C 0E-C"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078C40": "f905030efe0efe0dfefdfcf904060efe0efe0dfefdfcf9080c0efe0dfe09fefdfcf90e0c0afe08fefdff"
   },
@@ -51,6 +55,8 @@
   "voice": [
    "0B-F 0A-7 0B-6 01-5 0D-8"
   ],
+  "max": 224,
+  "lines": 3,
   "scripts": {
    "80078C78": "f90b0f0afe0cfefdfcf90a070efe0efefdfcf90b060cfe0efefdfcf901050dfe0efe0efefdfcf90d0809fe0cfefdff"
   },

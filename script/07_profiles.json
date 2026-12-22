@@ -8,6 +8,8 @@
   "notes": "",
   "hint": "",
   "under": "晴",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 32000900 3209030a fd000200",
   "refs": [
@@ -22,6 +24,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 38000400 38040605",
   "refs": [
@@ -36,6 +40,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 3e000100 3e010b02",
   "refs": [
@@ -50,6 +56,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 33000d00",
   "refs": [
@@ -64,6 +72,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 39000600",
   "refs": [
@@ -78,6 +88,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 3f000100 3f010b02",
   "refs": [
@@ -92,6 +104,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 34000700 34070508",
   "refs": [
@@ -106,6 +120,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 3a000800",
   "refs": [
@@ -120,6 +136,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 174,
+  "lines": 13,
   "scripts": {},
   "records": "fe001000 40000100 40010b02",
   "refs": [

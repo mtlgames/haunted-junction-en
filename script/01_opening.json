@@ -7,6 +7,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 240,
+  "lines": 16,
   "scripts": {},
   "records": "03000200 fe000102 03020203 fe000105 03040306 fe000109 0307010a fe00010b 0308030c fe00010f",
   "refs": [
@@ -20,8 +22,10 @@
   "jp": "会長である北城遥都。\n副会長、朝比奈睦月。\nそして龍堂和御。\n彼らは校内の怪奇現象に貢献\nする学校霊たちのよりよい学園\n生活を支援するという任務を\nもった驚異の集団だった。",
   "en": "",
   "notes": "",
-  "hint": "",
+  "hint": "no crawl: lines 1-3 appear one by one with the portraits of Haruto, Mutsuki and Kazumi, then lines 4-7 below",
   "under": "晴",
+  "max": 238,
+  "lines": 7,
   "scripts": {},
   "records": "030b0300 fd000700 04000403",
   "refs": [
@@ -36,6 +40,8 @@
   "en": "",
   "notes": "",
   "hint": "",
+  "max": 240,
+  "lines": 16,
   "scripts": {},
   "records": "04040400 fe000104 04080305 fe000108 040b0209 fe00010b 040d030c fe00010f",
   "refs": [
@@ -51,6 +57,8 @@
   "notes": "",
   "hint": "",
   "under": "晴",
+  "max": 240,
+  "lines": 16,
   "scripts": {},
   "records": "030e0200 fd000000 fe000102 05000303 fe000106 05030207 fe000709",
   "refs": [

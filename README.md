@@ -1,7 +1,7 @@
 # Haunted Junction: Seitokai Badge o Oe! English translation
 
-Unofficial English fan translation of **Haunted Junction: Seitokai Badge o Oe!** (PlayStation, MediaWorks, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Haunted Junction: Seitokai Badge o Oe!** (PlayStation, MediaWorks, 1997), a puzzle game
+with a story from the school comedy *Haunted Junction*: the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +13,28 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story and dialogue, all three leads and all levels | Translated |
+| How-to-play demos, character profiles | Translated |
+| Menus, options, save and memory card messages | Translated |
+| Title screen, logos, badge messages, combo labels | Redrawn in English; the emblem 聖 stays |
+| Credits | Translated |
+| Voices | Japanese; the dialogue boxes carry their text |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues:
+- Short voice clips outside the dialogue boxes, such as calls during a match, have no subtitles.
+- The readings of eight staff names in the credits are best guesses (`glossary.md`, Credits).
+
+The patch is for this disc (Haunted Junction - Seitokai Badge o Oe! (Japan), SLPS-00668, one track, MODE2/2352):
+
+| | |
+|---|---|
+| Size | 206,218,656 bytes |
+| CRC32 | `273DAA38` |
+| MD5 | `9e3ea685378fd585f110b8f44345ed47` |
+| SHA-1 | `18b3f1a41ccbee199234e3d9d4a0aa5bb98a22c2` |
+
+Tested in PCSX-Redux with a Japanese BIOS, not on a real console. Start from the beginning, not from a savestate made
+with the Japanese disc or an older patch; memory card saves of the Japanese version keep working.
 
 ## What's here
 
@@ -52,7 +67,11 @@ cd haunted-junction-en
 #   (206218656 bytes, SHA-1 18b3f1a41ccbee199234e3d9d4a0aa5bb98a22c2; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/haunted_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint; says so when it could not read the disc
+python -X utf8 tools/release.py --version X.Y          # checks everything, then the patch and its zip in release/
 ```
+
+The release script also needs [xdelta3 3.1.0](https://github.com/jmacd/xdelta-gpl/releases/tag/v3.1.0) in `tools/xdelta3/`,
+the translate-retro-game skill, and the QA records of `tools/tour.py`, which are not in the repo.
 
 ## Support
 

@@ -1,6 +1,7 @@
 """insert_check.py: what the English build really put on the disc, read back from the finished image.
 
     python -X utf8 tools/insert_check.py        # builds into work/tmp/, unpacks, checks; exit 1 on any problem
+        --image build/haunted_en.bin            # that disc must be the one checked (tools/release.py)
 
 tests/test_insert.py runs the same checks (so tools/check.py and the pre-commit hook do) and breaks a copy of the build
 in many places to see that they notice. Nothing here trusts the build's own bookkeeping:
@@ -13,6 +14,7 @@ in many places to see that they notice. Nothing here trusts the build's own book
 - pages, scripts, menus, pictures: every text is followed from its record to its pixels and compared with script/ and gfx/.
 What it can't see: how a scene looks (phase 8, tools/marker_check.py) and text nobody extracted (tools/textmap.py).
 """
+import argparse
 import collections
 import functools
 import json
@@ -20,6 +22,7 @@ import struct
 import sys
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 import numpy as np
 
@@ -557,10 +560,15 @@ class Built:
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--image", type=Path, help="a disc built before: a problem unless it is the very disc checked here")
+    image = ap.parse_args().image
     build.check_rom.check()
     with build.workdir() as folder:
         b = Built(folder)
         bad = list(b.problems())
+        if image and (not image.exists() or build.sha1(image) != b.sha1):
+            bad.append(f"{image} is not the disc this repo builds now ({b.sha1})")
         for p in bad[:60]:
             print("PROBLEM", p)
         moved = sum(a != s for s, a in scripts_now(b.new).items())

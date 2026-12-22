@@ -26,6 +26,7 @@ suggestion must keep the boxes and be no longer than about 100 letters for each.
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor (deferred to the polish pass)
-Each: `id - JP gist - problem - suggested EN`.
+Each: `id - JP gist - problem - suggested EN`. A level with no issue holds exactly the line `None.` and nothing else;
+remarks on what is fine go after the assessment (a script reads these sections, and counts any other line as an issue).
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why.

@@ -21,6 +21,7 @@ import tempfile
 from pathlib import Path
 
 import check_rom
+import gfx
 import marker as marker_
 import menus
 import recon_check
@@ -52,6 +53,8 @@ def english(tree, marker=False, override=None):
     try:
         rows = story.insert(tree, exe, texts[0])
         used = menus.insert(tree, exe, texts[1])
+        if not marker:  # the marker check compares the pictures with the original's
+            gfx.insert(tree, exe)
     except ValueError as e:
         sys.exit(f"build: {e}")
     exe.save()

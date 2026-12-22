@@ -26,5 +26,6 @@ were not available, so the spellings come from reviews of that release and from 
 | Holy Student Council | The Anime Review, AnimeWorld |
 | Saito High | psxdatacenter's plot text, Wikipedia (Saitō) |
 | Giant, The Chairman, Nino, Kagamiko ("Mirror Girl") | Wikipedia only; ANN and AnimeWorld say "principal" for 理事長 |
+| Akara Arisato (有里紅良, credits) | reading: https://pedia.3rd-in.co.jp/wiki/%E6%9C%89%E9%87%8C%E7%B4%85%E8%89%AF |
 
 Not found in any source: 青はんてん姐さん, 宝物庫管理委員 / 委員会.

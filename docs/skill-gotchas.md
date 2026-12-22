@@ -26,3 +26,8 @@ One line each: the skill reference file it belongs in, then the fact. A retro gr
 - `references/pipeline.md` §Marker: a string viewer types pages with its own scripts, so it proves the glyphs, not the game's scripts. Play every scene to its end too (`tools/debug/walk.py`).
 - `references/pipeline.md` §Marker: blank sprite cells do not erase the sprite of the list drawn before; redraws in place need the slots cleared first.
 - `references/emulator-qa.md`: a warp can skip a screen that loads what the next one shows (the options use the main menu's letters). Enter such screens the way a player does.
+- `assets/story-reviewer-brief` / `scripts/qa_gate.py verdict`: a report that writes "None. Nothing gives the secret away." under Critical or Important counts as an issue, though its assessment says ok. Tell the reviewer that an empty level holds exactly the line `None.`
+- `references/translation.md` §Story pass: Minor findings never run out (each round finds about ten new ones). Fix Critical/Important plus the cheap Minors, rerun until ok, leave the rest to the polish pass.
+- `references/graphics.md`: outline fonts scaled below about 11 px caps break up; use the bitmap game font there, and keep .ttf faces for larger lettering.
+- `references/graphics.md`: store redraws as "changed pixels only" pictures (index + alpha): the repo then holds no original art, and a check can fail on any pixel changed outside the text.
+- `references/emulator-qa.md`: graphics that only a rare event shows can be put on screen by filling a free sprite slot from Lua in a running match (`tools/debug/sprites.lua`). Take the savestate from the same build: it carries the old textures.

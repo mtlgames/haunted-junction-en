@@ -15,6 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
 - Extract:  `python -X utf8 tools/extract.py --check`  (phase-4 check: `script/` gives the original bytes back; without `--check` it writes missing files, `--force` rewrites all but keeps the English)
 - Text:     `python -X utf8 tools/batches.py lint | fix FILE | pairs | chapters` (change English only through `fix`, rows `id<TAB>English` with `\n` for line breaks; then `chapters` and a new story review of what changed: `docs/story-reviewer-brief.md`, verdicts in `work/qa/story/`)
+- Graphics: `python -X utf8 tools/gfx.py make [NAME..] | view | check` (drawn texts -> `gfx/*.png`, inserted by the build). Phase-6 check of script, story pass and graphics: `tools/translate_check.py`
 - Recon:    `python -X utf8 tools/recon_check.py` (phase-1 check). Read the script: `tools/pages.py` (dialogue by page), `tools/spawn.py` (menus); all recon tools are listed in `docs/re/README.md`
 
 ## Paths

@@ -30,3 +30,4 @@ Made by the agent under D6 (pre-approved); the user can still change them.
 | A7 | 2026-12-22 | Hanako-san's name on the 64 px portrait of the versus select | "Hanako-san" cut by the cursor's frame; "Hanako" | "Hanako": 5 px too wide otherwise. It is her name, not an abbreviation; everywhere else she is Hanako-san. |
 | A8 | 2026-12-22 | A lone short word on the last line | reword about 25 texts; even out the lines | The build evens out the lines of such a paragraph (`font.wrap`). |
 | A9 | 2026-12-22 | Names on the story character select (surname over given name) | keep the order; swap | Swapped: given name on top (D1). |
+| A10 | 2026-12-22 | How the drawn texts are worded and styled | keep the ghost logo look; plain lettering | Same look as the original in open fonts: "Junction" keeps the ghost and the wisps, the reading plate over HAUNTED is gone, the badge message reads "Nino-kun's / Badge / Won!". The two 聖 emblems stay. |

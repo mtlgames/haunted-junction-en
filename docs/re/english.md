@@ -10,6 +10,8 @@ picture parts as on the original disc in 205 scenes.
   first, so its record is just `{file, first line, lines, 0}`; the kanji and heart stamps (FD, FC) are gone.
 - The typing scripts get the English cell counts. Voices, waits and calls stay. A script that grows moves to the free
   area and its pointers follow. Extra boxes: `FD FC`, or `F8 F7` where the script goes on by itself (demos).
+- Lines break as late as they can, unless the last one would be shorter than 0.3 of the box: then the lines are evened
+  out (`font.wrap`, ruling A8). A `\n` in the script always breaks.
 - 0x8007975C (opening, the three portraits) has no such script: one count byte for each line, `LINE_COUNTS` in
   `tools/textmap.py`.
 - The outline: F_80039F0C calls `expand_cell` instead of F_8003A110. It writes colour 2 around the white pixels, and

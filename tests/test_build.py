@@ -8,11 +8,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
+import disc  # noqa: E402
 
 GROWN = "MSG4/ASDM01.KNJ"  # the first file after the EXE, so every later file moves
 
 
-@unittest.skipUnless(build.ROM.is_file() and (ROOT / "tools/mkpsxiso").is_dir(), "no dump in rom/ or no mkpsxiso")
+@unittest.skipIf(disc.missing(), f"missing: {disc.missing()}")
 class BuildTest(unittest.TestCase):
     def test_identity(self):
         want, got = build.identity()

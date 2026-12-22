@@ -15,7 +15,6 @@ import contextlib
 import hashlib
 import json
 import shutil
-import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -24,12 +23,10 @@ import check_rom
 import gfx
 import marker as marker_
 import menus
-import recon_check
 import story
+from disc import ROM, ROOT, pristine, run, tool, unpack
 from exe import FREE_HI, Exe
 
-ROOT = Path(__file__).resolve().parents[1]
-ROM = ROOT / "rom/Haunted Junction - Seitokai Badge o Oe! (Japan).bin"
 OUT = ROOT / "build/haunted_en.bin"
 TMP = ROOT / "work/tmp"
 
@@ -40,7 +37,7 @@ DRAWN = "drawn.json"  # what an English build shows, line by line: copied beside
 def english(tree, marker=False, override=None):
     """Put the text of script/ on the disc; the Exe with its write log. marker: ids and filler instead
     (tools/marker.py); override: id -> text."""
-    recon_check.unpack()  # the pristine tree the tools read
+    pristine()  # the original texts and pictures are read from it
     override = dict(override or {})
     texts = [marker_.story_texts(), marker_.menu_texts()] if marker else [
         {e["id"]: story.text_of(e) for n in story.names() for e in story.load(n)},
@@ -69,26 +66,6 @@ def english(tree, marker=False, override=None):
 EDITS = [english]
 
 
-def disc_tool(name):
-    for p in sorted((ROOT / "tools/mkpsxiso").rglob(name + "*")):
-        if p.is_file() and p.stem == name:
-            return p
-    sys.exit(f"{name} not found in tools/mkpsxiso: run the skill's fetch_emu.py mkpsxiso")
-
-
-def run(cmd, cwd):
-    r = subprocess.run([str(c) for c in cmd], cwd=cwd, capture_output=True, text=True, encoding="utf-8",
-                       errors="replace")
-    if r.returncode:
-        sys.exit(f"{Path(cmd[0]).name} failed ({r.returncode}):\n{(r.stdout + r.stderr)[-2000:]}")
-
-
-def unpack(image, folder):
-    """Unpack image into folder/tree and folder/layout.xml (which names the tree by relative path)."""
-    run([disc_tool("dumpsxiso"), "-x", "tree", "-s", "layout.xml", Path(image).resolve()], folder)
-    return folder / "tree"
-
-
 def files(tree):
     return {p.relative_to(tree).as_posix() for p in tree.rglob("*") if p.is_file()}
 
@@ -104,7 +81,7 @@ def make(out, edits):
             edit(tree)
         if files(tree) != before:
             sys.exit(f"edits added or removed disc files: {sorted(files(tree) ^ before)}")
-        run([disc_tool("mkpsxiso"), "-y", "-q", "-o", out, "-c", out.with_suffix(".cue"), "layout.xml"], folder)
+        run([tool("mkpsxiso"), "-y", "-q", "-o", out, "-c", out.with_suffix(".cue"), "layout.xml"], folder)
         if (folder / DRAWN).exists():
             shutil.copyfile(folder / DRAWN, out.with_suffix(".json"))
     return out

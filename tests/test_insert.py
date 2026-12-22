@@ -8,12 +8,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
-
-READY = (any((ROOT / "rom").glob("*.bin")) and (ROOT / "tools/bios/scph5500.bin").is_file()
-         and (ROOT / "tools/armips").is_dir() and (ROOT / "tools/mkpsxiso").is_dir())
+import disc  # noqa: E402
 
 
-@unittest.skipUnless(READY, "no dump in rom/, no BIOS or no disc tools")
+@unittest.skipIf(disc.missing(), f"missing: {disc.missing()}")
 class InsertTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -45,12 +43,41 @@ class InsertTest(unittest.TestCase):
 
     def test_write_to_a_wrong_place(self):
         b = self.built
-        writes = [*b.writes, (0x80077300, 0x80077304, "test")]
+        same = b.old.at(0x80077300, 4)
+        writes = [*b.writes, b.writes[0]._replace(lo=0x80077300, hi=0x80077304, what="test", old=same, new=same)]
         self.assertSeen(list(self.check.check_exe(b.old, b.new, writes, b.asm)), "test: 80077300 is no place for it")
+
+    def logged(self, **change):
+        """Problems when the build's log says something else about its first write."""
+        b = self.built
+        return list(self.check.check_exe(b.old, b.new, [b.writes[0]._replace(**change), *b.writes[1:]], b.asm))
+
+    def test_write_over_other_bytes_than_the_original(self):
+        self.assertSeen(self.logged(old=bytes(b ^ 1 for b in self.built.writes[0].old)), "expects orig")
+
+    def test_write_that_did_not_last(self):
+        self.assertSeen(self.logged(new=bytes(b ^ 1 for b in self.built.writes[0].new)), "overwritten later")
 
     def test_code_outside_the_hooks(self):
         b = self.built
-        self.assertSeen(list(self.check.check_exe(b.old, b.new, b.writes, b.asm | {0x80020000})), "outside its hooks")
+        self.assertSeen(list(self.check.check_exe(b.old, b.new, b.writes, b.asm | {0x80020000: 0})), "outside its hooks")
+
+    def test_hook_that_is_gone(self):
+        self.assertSeen(self.broken(0x8003A064, bytes(4)), "not what text.asm assembles to, first at 8003A064")
+
+    def test_broken_text_code(self):
+        a = self.check.exe_.TEXT_CODE + 8
+        self.assertSeen(self.broken(a, bytes(x ^ 0xFF for x in self.built.new.at(a, 4))), f"first at {a:08X}")
+
+    def test_wrong_outline_colour(self):
+        self.assertSeen(self.broken(self.check.exe_.PALETTES + 4, b"\xff\x7f"), "text palette 0: the outline is 7FFF")
+
+    def test_number_of_continues_in_a_wrong_place(self):
+        import menus
+        self.assertSeen(self.broken(menus.TRIES_X, struct.pack("<h", 300)), "the number and the word are at x [300, ")
+
+    def test_japanese_left_in_the_data(self):
+        self.assertSeen(self.broken(0x80077300, "たすけて".encode("cp932")), "80077300: Shift-JIS text 'たすけて'")
 
     def test_page_that_shows_other_lines(self):
         a = int(self.check.entries()[0]["id"], 16)

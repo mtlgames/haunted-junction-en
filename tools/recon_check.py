@@ -11,12 +11,9 @@ Reads work/disc/tree; unpacks the disc there first if it is missing.
 """
 import re
 import struct
-import subprocess
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-TREE = ROOT / "work/disc/tree"
-CUE = "rom/Haunted Junction - Seitokai Badge o Oe! (Japan).cue"
+from disc import ROOT, TREE, pristine
+
 DOCS = {
     "disc.md": ["## File tables", "## Embedded copies", "## Free space", "## Voices"],
     "text.md": ["## Encoding A", "## Pointer format A", "## Encoding B", "## Pointer format B", "## Text ranges"],
@@ -26,15 +23,6 @@ DOCS = {
 ROWS = 15
 KNJ_FILES, TEX_FILES, EMBEDDED_TEX = 93, 186, 51
 CLEAR_WORDS = {67, 68, 69}  # EASY / NORMAL / HARD CLEAR pictures, not letters
-
-
-def unpack():
-    if (TREE / "SLPS_006.68").is_file():
-        return
-    exe = next((ROOT / "tools/mkpsxiso").rglob("dumpsxiso.exe"))
-    TREE.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run([str(exe), "-x", "work/disc/tree", "-s", "work/disc/layout.xml", CUE], cwd=ROOT, check=True,
-                   stdout=subprocess.DEVNULL)
 
 
 def doc(name):
@@ -130,7 +118,7 @@ def embedded_headers(exe):
 
 
 def problems():
-    unpack()
+    pristine()
     return [*check_docs(), *check_text(), *check_graphics()]
 
 

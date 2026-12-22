@@ -10,14 +10,14 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import disc  # noqa: E402
 
 
-@unittest.skipUnless(any((ROOT / "rom").glob("*.bin")), "no dump in rom/")
+@unittest.skipIf(disc.missing(), f"missing: {disc.missing()}")
 class GfxTest(unittest.TestCase):
     def setUp(self):
         import gfx
-        import recon_check
-        recon_check.unpack()
+        disc.pristine()
         self.gfx = gfx
 
     def test_every_row_is_redrawn_and_only_there(self):

@@ -5,8 +5,10 @@
 tests/test_insert.py runs the same checks (so tools/check.py and the pre-commit hook do) and breaks a copy of the build
 in many places to see that they notice. Nothing here trusts the build's own bookkeeping:
 - files: only the files named in changing() differ from the original disc, and all of those do;
-- exe: every changed byte was written on purpose (tools/romdiff.py with the build's write log) and lies in a structure that
-  may change (permitted()); code changes only at HOOKS, over the expected instructions, and nothing jumps into a hook;
+- exe: every changed byte was written on purpose, over the original's bytes, and still holds what was written
+  (tools/romdiff.py with the build's write log), in a structure that may change (permitted()); the text code is what
+  text.asm assembles to, only at HOOKS and in its own space, over the expected instructions, and nothing jumps into a hook;
+- japanese: no Shift-JIS text is left in the code and data;
 - pointers: everything that pointed at a typing script points at its new place, nothing at a place it left;
 - pages, scripts, menus, pictures: every text is followed from its record to its pixels and compared with script/ and gfx/.
 What it can't see: how a scene looks (phase 8, tools/marker_check.py) and text nobody extracted (tools/textmap.py).
@@ -171,34 +173,40 @@ def permitted():
 
 
 def asm_bytes(size, folder):
-    """The addresses tools/asm/text.asm writes: assembled over all 00 and all FF, one of the two changes."""
-    out = set()
+    """address -> byte of all that tools/asm/text.asm writes: assembled over 00s and over FFs, those bytes come out equal."""
+    got = []
     for fill in (0, 0xFF):
         path = folder / f"asm{fill:02x}.bin"
         path.write_bytes(bytes([fill]) * size)
         exe_.assemble(path)
-        out |= {int(i) + BASE for i in np.flatnonzero(np.frombuffer(path.read_bytes(), np.uint8) != fill)}
+        got.append(np.frombuffer(path.read_bytes(), np.uint8))
         path.unlink()
-    return out
+    return {int(i) + BASE: int(got[0][i]) for i in np.flatnonzero(got[0] == got[1])}
 
 
 def check_exe(old, new, writes, asm):
-    """writes: the build's log [(start, end, what)]; asm: asm_bytes()."""
+    """writes: the build's log [exe.Write]; asm: asm_bytes()."""
     if new.exe[:0x800] != old.exe[:0x800] or len(new.exe) != len(old.exe):
         yield "the EXE's header or size changed"
         return
     hooks = {a + k for a, ins in HOOKS.items() for k in range(4 * len(ins))}
     code = set(range(exe_.TEXT_CODE, exe_.TEXT_CODE + exe_.TEXT_SIZE))
-    if asm - hooks - code:
-        yield f"text.asm writes outside its hooks, first at {min(asm - hooks - code):08X}"
+    if set(asm) - hooks - code:
+        yield f"text.asm writes outside its hooks, first at {min(set(asm) - hooks - code):08X}"
+    lost = [a for a, byte in asm.items() if new.at(a, 1)[0] != byte]
+    if lost:
+        yield f"{len(lost)} bytes are not what text.asm assembles to, first at {min(lost):08X}"
+    for k, c in enumerate(exe_.DARK):
+        if new.u16(exe_.PALETTES + 32 * k + 4) != c:
+            yield f"text palette {k}: the outline is {new.u16(exe_.PALETTES + 32 * k + 4):04X}, not {c:04X}"
     for a, ins in HOOKS.items():
         if [old.u32(a + 4 * k) for k in range(len(ins))] != list(ins):
             yield f"hook {a:08X}: the original does not hold the expected instructions"
-    log = [(a - BASE, old.at(a, b - a), new.at(a, b - a), what) for a, b, what in writes]
+    log = [(w.lo - BASE, w.old, w.new, w.what) for w in writes]
     errors, _ = romdiff.check(old.exe, new.exe, [a - BASE for a in sorted(asm)], log)
     yield from (f"EXE (file offsets): {e}" for e in errors)
     ok = permitted()
-    for a, b, what in writes:
+    for a, b, what, _, _ in writes:
         stray = [x for x in range(a, b) if x not in ok or x in asm]
         if stray:
             yield f"{what}: {stray[0]:08X} is no place for it"
@@ -397,6 +405,9 @@ def check_menus(old, new):
             got = "".join(" " if i == 0 else spawn.letters().get(i, "?") for i in new.word(w))
             if unicodedata.normalize("NFKC", got) != text:
                 yield f"{e['id']}: shows {got!r}, not {text!r}"
+            xs = [new.s16(menus.TRIES_X), new.s16(menus.TRIES_X + 12)]
+            if xs != [e["x"] - 24, e["x"]]:
+                yield f"{e['id']}: the number and the word are at x {xs}, not {[e['x'] - 24, e['x']]}"
             continue
         x, shift = menus.place(e, text)
         yield from phrase(e, new.word(w), sheets, shift)
@@ -468,6 +479,17 @@ def check_pictures(old, new):
             yield f"picture cell {a:08X} is not moved as planned"
 
 
+def check_japanese(new):
+    """No Shift-JIS is left in the code and data but the card title, which is English in full-width letters (check_menus).
+    Behind textmap.HI are only pictures and the free area, whose pixels the other checks compare."""
+    exe, title = bytearray(new.exe[:textmap.HI - BASE]), textmap.CARD_TITLE - BASE
+    exe[title:title + 2 * textmap.CARD_CHARS] = bytes(2 * textmap.CARD_CHARS)
+    for m in textmap.SJIS.finditer(exe):
+        text = m.group().decode("cp932", "replace").strip("\u3000")  # blanks pad the title far past its field
+        if text:
+            yield f"{m.start() + BASE:08X}: Shift-JIS text {text!r}"
+
+
 # ---- all of it ----
 
 class Built:
@@ -494,6 +516,7 @@ class Built:
         yield from check_pages(new)
         yield from check_scripts(self.old, new)
         yield from check_menus(self.old, new)
+        yield from check_japanese(new)
 
     def problems(self):
         yield from check_files(self.old, self.new)

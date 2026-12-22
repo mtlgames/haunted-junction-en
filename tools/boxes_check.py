@@ -3,10 +3,12 @@
 usage: python -X utf8 tools/boxes_check.py            (part of tools/check.py)
        python -X utf8 tools/boxes_check.py --shots    copy the proof shots of docs/boxes.tsv from a marker run:
                                                       build.py --marker, then check_debug.py and viewer.py for that disc
-1. The skill's boxes.py: a row of docs/boxes.tsv and a shot for each group.
+1. Every group of texts has a row in docs/boxes.tsv, and every row has texts.
 2. No entry allows more pixels than its group's box was measured to show ("max" of script/*.json, docs/boxes.tsv).
 3. The build's own layout of every entry: too long, too many lines or boxes = an error, before any disc is built.
-Proof shots are not in the repo (work/qa/shots/boxes/): without rom/, as in a fresh clone, 1 is skipped.
+4. The skill's boxes.py: a proof shot for each group. The shots are not in the repo: a clone without
+   work/qa/shots/boxes/ says that it did not look at them (marker_check.py makes them again).
+Without the dump, the BIOS or the disc tools nothing is checked.
 """
 import argparse
 import csv
@@ -16,12 +18,13 @@ import subprocess
 import sys
 from pathlib import Path
 
+import disc
 import menus
 import story
-from skill import SKILL
+from disc import ROOT
 
-ROOT = Path(__file__).resolve().parents[1]
 BOXES = ROOT / "docs/boxes.tsv"
+SHOTS = ROOT / "work/qa/shots/boxes"
 TEXT = ROOT / "work/tmp/text.tsv"
 MARKER = ROOT / "work/states/marker"
 
@@ -78,6 +81,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--shots", action="store_true")
     a = ap.parse_args()
+    if disc.missing():
+        print(f"boxes skipped, missing: {', '.join(disc.missing())}")
+        return 0
+    disc.pristine()
     table = boxes()
     if a.shots:
         copy_shots(table)
@@ -85,7 +92,9 @@ def main():
     bad = fits(table)
     unused = set(table) - {g for g, _, _ in all_}
     bad += [f"docs/boxes.tsv: no text is in group {g!r}" for g in sorted(unused)]
-    if (ROOT / "rom").exists():
+    bad += [f"docs/boxes.tsv: no row for group {g!r}" for g in sorted({g for g, _, _ in all_} - set(table))]
+    if SHOTS.is_dir():
+        from skill import SKILL  # only here: a clone's check runs without the skill
         TEXT.parent.mkdir(parents=True, exist_ok=True)
         line = lambda s: s.replace("\t", " ").replace("\n", "\\n")  # noqa: E731
         TEXT.write_text("".join(f"{e['id']}\t{g}\t{line(e['jp'])}\t{line(t)}\n" for g, e, t in all_), encoding="utf-8",
@@ -96,7 +105,7 @@ def main():
         if r.returncode:
             bad.append("boxes.py failed")
     else:
-        print("no rom/: the shots of docs/boxes.tsv are not checked")
+        print(f"no {SHOTS.relative_to(ROOT).as_posix()}/: the proof shots of docs/boxes.tsv were not checked")
     for b in bad:
         print("BAD", b)
     print(f"boxes: {len(all_)} texts in {len(table)} groups, {len(bad)} errors")

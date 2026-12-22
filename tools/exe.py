@@ -3,6 +3,7 @@
 The free area is the 126,720 bytes of the 20 embedded .KNJ files (docs/re/disc.md): their English versions, the text
 code, longer typing scripts and menu strings share it.
 """
+import collections
 import struct
 import subprocess
 import sys
@@ -21,12 +22,15 @@ SHEET3 = 26  # texture record whose name (a file that is not on the disc) finds 
 PALETTES, DARK = 0x80075484, (0x0421, 0x0421, 0x8421, 0x8421)  # the white text palettes; colour 2 was unused
 
 
+Write = collections.namedtuple("Write", "lo hi what old new")  # old: the bytes the writer found there
+
+
 class Exe:
     def __init__(self, tree):
         self.path = Path(tree) / NAME
         self.old = self.path.read_bytes()
         self.data = bytearray(self.old)
-        self.writes = []  # (start, end, what)
+        self.writes = []
         self.free = FREE_LO
 
     def u32(self, a):
@@ -34,11 +38,11 @@ class Exe:
 
     def write(self, a, data, what):
         b = a + len(data)
-        for lo, hi, other in self.writes:
-            if a < hi and lo < b:
-                raise ValueError(f"{what} at {a:08X} overwrites {other} at {lo:08X}")
+        for w in self.writes:
+            if a < w.hi and w.lo < b:
+                raise ValueError(f"{what} at {a:08X} overwrites {w.what} at {w.lo:08X}")
         if data:
-            self.writes.append((a, b, what))
+            self.writes.append(Write(a, b, what, bytes(self.data[a - BASE:b - BASE]), bytes(data)))
             self.data[a - BASE:b - BASE] = data
 
     def add(self, data, what, align=4):

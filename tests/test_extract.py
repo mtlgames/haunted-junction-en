@@ -13,15 +13,14 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import disc  # noqa: E402
 
 
-@unittest.skipUnless(any((ROOT / "rom").glob("*.bin")) and (ROOT / "tools/bios/scph5500.bin").is_file(),
-                     "no dump in rom/ or no BIOS")
+@unittest.skipIf(disc.missing(), f"missing: {disc.missing()}")
 class ExtractTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        import recon_check
-        recon_check.unpack()
+        disc.pristine()
 
     def test_roundtrip_and_coverage(self):
         import extract

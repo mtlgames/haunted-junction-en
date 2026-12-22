@@ -20,9 +20,9 @@ import recon_check
 import screens
 import spawn
 import textmap
+from disc import ROOT, pristine
 from story import dumps
 
-ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
 LEADS = ["Haruto", "Mutsuki", "Kazumi"]
 FOES = ["Nino-kun", "Kagamiko", "Giant-kun", "Hanako-san", "Red Mantle", "Blue Hanten Nee-san"]
@@ -395,7 +395,7 @@ def encode_knj():
 
 def problems():
     """What keeps script/ from giving the original text back."""
-    recon_check.unpack()
+    pristine()
     missing = [n for n in build() if not (SCRIPT / f"{n}.json").is_file()]
     if missing:
         yield f"script/ lacks {', '.join(missing)}: run tools/extract.py"
@@ -433,7 +433,7 @@ def problems():
 
 
 def write(force):
-    recon_check.unpack()
+    pristine()
     SCRIPT.mkdir(exist_ok=True)
     for name, data in build().items():
         path = SCRIPT / f"{name}.json"

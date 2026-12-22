@@ -34,6 +34,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import disc
 import font
 import menus
 import story as story_
@@ -656,6 +657,9 @@ def main(argv):
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")
     names = [a for a in args if a != "--overwrite"]
+    if cmd == "lint" and disc.missing():  # the limits come from the original's fonts and menus
+        print(f"lint skipped, missing: {', '.join(disc.missing())}")
+        return 0
     entries, terms_ = index(), glossary()
     if over:
         overflow(ROOT / over, [r for b in names for r in read_out(b)] if names else

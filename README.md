@@ -37,7 +37,13 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs:
+
+- Python 3.12+ with `numpy` and `pillow` (`pip install numpy pillow`)
+- your own dump of the Japanese game
+- a Japanese PS1 BIOS, `scph5500.bin`, in `tools/bios/` (the tools read the Japanese text by comparing it with the BIOS font)
+- [mkpsxiso 2.30](https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30), unpacked in `tools/mkpsxiso/`
+- [armips 0.11.0](https://github.com/Kingcom/armips/releases/tag/v0.11.0), unpacked in `tools/armips/`
 
 ```sh
 git clone https://github.com/mtlgames/haunted-junction-en
@@ -45,7 +51,7 @@ cd haunted-junction-en
 # copy your dump to: rom/Haunted Junction - Seitokai Badge o Oe! (Japan).bin (and its .cue)
 #   (206218656 bytes, SHA-1 18b3f1a41ccbee199234e3d9d4a0aa5bb98a22c2; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/haunted_en.bin + .cue
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # tests + text lint; says so when it could not read the disc
 ```
 
 ## Support

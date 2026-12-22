@@ -5,12 +5,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import disc  # noqa: E402
 
 
 class ReconTest(unittest.TestCase):
+    @unittest.skipIf(disc.missing(), f"missing: {disc.missing()}")
     def test_notes_match_disc(self):
-        if not any((ROOT / "rom").glob("*.bin")) or not (ROOT / "tools/bios/scph5500.bin").is_file():
-            self.skipTest("no dump in rom/ or no BIOS")
         import recon_check
         self.assertEqual(recon_check.problems(), [])
 

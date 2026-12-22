@@ -13,14 +13,13 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import disc  # noqa: E402
 
-READY = (any((ROOT / "rom").glob("*.bin")) and (ROOT / "tools/bios/scph5500.bin").is_file()
-         and (ROOT / "tools/armips").is_dir())
 # tools/asm/text.asm: the instructions it replaces outside its own space
 HOOKS = {0x8003A064: 1, 0x800239FC: 1, 0x800360D8: 1, 0x80032AC0: 1, 0x80032B70: 8}
 
 
-@unittest.skipUnless(READY, "no dump in rom/, no BIOS or no armips")
+@unittest.skipIf(disc.missing(), f"missing: {disc.missing()}")
 class EnglishTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -28,9 +27,8 @@ class EnglishTest(unittest.TestCase):
         import marker
         import menus
         import pages
-        import recon_check
         import story
-        recon_check.unpack()
+        disc.pristine()
         cls.tmp = tempfile.TemporaryDirectory()
         cls.addClassCleanup(cls.tmp.cleanup)
         tree = Path(cls.tmp.name) / "tree"
@@ -57,17 +55,16 @@ class EnglishTest(unittest.TestCase):
         allowed = {a + k for a, n in HOOKS.items() for k in range(4 * n)}
         allowed |= set(range(exe.TEXT_CODE, exe.TEXT_CODE + exe.TEXT_SIZE))
         self.assertLessEqual(self.changed(self.before_asm, self.after), allowed)
-        for lo, hi, what in self.exe.writes:
-            self.assertFalse(allowed & set(range(lo, hi)), what)
+        for w in self.exe.writes:
+            self.assertFalse(allowed & set(range(w.lo, w.hi)), w.what)
 
     def test_other_changes_are_declared_text_writes(self):
-        declared = {a for lo, hi, _ in self.exe.writes for a in range(lo, hi)}
+        declared = {a for w in self.exe.writes for a in range(w.lo, w.hi)}
         self.assertLessEqual(self.changed(self.exe.old, self.before_asm), declared)
 
     def test_overlapping_writes_are_refused(self):
-        lo, _, _ = self.exe.writes[0]
         with self.assertRaises(ValueError):
-            self.exe.write(lo, b"x", "test")
+            self.exe.write(self.exe.writes[0].lo, b"x", "test")
 
     def test_scripts_keep_voices_waits_and_calls(self):
         """A rewritten script types every line of its pages; all its other tokens stay, in order."""

@@ -1,7 +1,7 @@
 # Cold boot -> title screen (original disc). MediaWorks logo ~f1000, NOW LOADING, prologue crawl from ~f2000;
-# Start skips it to the how-to-play demo, Start again goes to the title (PUSH START).
+# Start skips it to the how-to-play demo (loads until ~f3500: a press before that is lost), Start again -> title.
 2300 -
 6 start
-900 -
+1300 -
 6 start
-700 -
+500 -

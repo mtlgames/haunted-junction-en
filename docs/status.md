@@ -2,12 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (not started). No build yet (`tools/build.py` comes in phase 3).
-- **Done:** phase 0, setup: emulator, BIOS and disc tools fetched, selfcheck ok (input reaches the game, Lua runs), guard and pre-commit hooks proven, boot route to the title screen.
-- **Next:** phase 1. Leads from unpacking the disc into `work/disc/tree/` (`dumpsxiso`, see AGENTS.md); none verified beyond the listing:
-  - Text is probably in `MSG/ MSG2/ MSG3/ MSG4/*.KNJ` (93 files, ~730 KB) plus strings in the EXE `SLPS_006.68` (1,210,368 bytes; the disc has no overlay files).
-  - Graphics: `*.TEX` in `BG CHARA CHARA2 CHARA3 CNFG DE END TEX2`. Music `SEQ/` and `SND/`; voices or streams `XA/*.XAS` (30 files, 146 MB); `DMY/*.XAS` is probably padding. No `.STR` movie on the disc.
-  - Japanese seen on a cold boot: prologue crawl, how-to-play demo with a text box, title logo and its subtitle banner (聖徒会バッジを追え!), the copyright line. "NOW LOADING" and "PUSH START" are already English.
-  - Sibling repo `../bakumatsu-roman-gekka-no-kenshi-en` is a finished PS1 project to borrow tools from.
+- **Phase:** 2. Debug tool (not started). No build yet (`tools/build.py` comes in phase 3).
+- **Done:**
+  - Phase 0, setup.
+  - Phase 1, recon: `docs/re/` has the disc and EXE map, both text systems, the pointer formats, free space, the graphics survey (15 rows, 13 to redraw) and the English name sources. `tools/recon_check.py` checks the notes against the disc. No earlier patch was found.
+- **Next:** phase 2, `tools/debug/warp.lua` + `scenes.tsv`. Leads:
+  - All text is found through `tools/pages.py` (173 dialogue pages) and `tools/spawn.py` (menus); the scene list should reach each page once.
+  - F_80039E84(page address, side) draws any page, so the string viewer can call it with a chosen page.
+  - 0x80136940 (byte) = chosen character, the index into most page tables. Scene steps are counters at 0x80136A44 (u16 each) that handlers add 1 to; what sets the scene itself is not found yet.
+  - A leftover sound test (F_80031B5C, strings at 0x800111E0) plays any voice by group and channel.
+  - Savestates of the original in `work/states/`: `title_jp`, `mainmenu_jp`, `option_jp`, `vs_charselect_jp`, `story_first_box_jp`. Main menu: down moves, circle picks.
+- **For later phases:**
+  - Dialogue is 256 px wide bitmaps, so English can be drawn proportionally without an engine hack (phase 5).
+  - Menus are one 16 px sprite per letter; they need the engine work (phase 5).
+  - 20 dialogue files are used from inside the EXE, not from the disc (`docs/re/disc.md`).
+  - 108 dialogue lines look unused; confirm with the marker build.
+  - The 476 voice clips have not been listened to or paired with their text.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing that stops work. Two spellings can still be changed before phase 6: 理事長 is "the Chairman" (some English sources say "principal"), and 青はんてん姐さん has no English source, so "Blue Hanten Nee-san" is our own.

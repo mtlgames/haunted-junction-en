@@ -1,15 +1,27 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
 - **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
   before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` unless a note says otherwise. `python -X utf8 tools/recon_check.py` checks the
+main claims against the disc.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `disc.md` | files, file tables, embedded copies, free space, voices | verified, free space partly guessed |
+| `text.md` | both text systems, page lists, spawn lists, text ranges | verified, except the use of a few words and lines |
+| `graphics.md` | .TEX format, palettes, survey of Japanese in textures | verified |
+| `sources.md` | earlier patches, official English names | from the web, 2026-12-22 |
+
+| Tool | Prints |
+|---|---|
+| `tools/krom.py` | the text of .KNJ files; `tools/knj_view.py` renders them |
+| `tools/pages.py` | every message page with its text; `--coverage`: lines no page shows |
+| `tools/spawn.py` | every menu and system screen's words with positions |
+| `tools/tex.py` | textures: list, PNG, sheet, the copies in the EXE |
+| `tools/mdis.py` | annotated disassembly -> `work/re/exe.asm` |
+| `tools/prims.py` | GPU packets in a RAM dump made with `tools/lua/dumpram.lua` |

@@ -10,6 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9: xdelta patch against the .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
+- Recon:    `python -X utf8 tools/recon_check.py` (phase-1 check). Read the script: `tools/pages.py` (dialogue by page), `tools/spawn.py` (menus); all recon tools are listed in `docs/re/README.md`
 
 ## Paths
 - Original disc: `rom/Haunted Junction - Seitokai Badge o Oe! (Japan).cue` + `.bin` (one MODE2/2352 track; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked copy: `work/disc/tree/` + `work/disc/layout.xml` (`dumpsxiso -x work/disc/tree -s work/disc/layout.xml <cue>`).

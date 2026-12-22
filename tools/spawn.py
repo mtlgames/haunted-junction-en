@@ -123,13 +123,32 @@ def records(a):
 
 
 def lists():
-    """(address, records) of every list something in the EXE points at (a blind scan finds chance matches)."""
-    seen = set()
-    for a in sorted(pages.refs()):
-        r = records(a) if not a & 1 and a not in seen else None
-        if r:
-            seen.update(x[0] for x in r)
-            yield a, r
+    """(address, records) of every list something in the EXE points at (a blind scan finds chance matches).
+
+    Three ways in: a reference to the list; one to its first record's x or y (the cursor that the code moves), so also
+    look 2 and 4 bytes earlier; and a list with words straight after another one, reached through a base register."""
+    strings = range(min(a for a, _ in words() if a), WORD_TABLE + 4 * WORDS)  # letter ids there are words, not records
+    found, todo = {}, [a for r in pages.refs() if not r & 1 and r not in strings for a in (r, r - 2, r - 4)]
+    while todo:
+        a = todo.pop()
+        r = records(a) if a not in found and DATA_LO <= a else None
+        if r and plausible(r):
+            found[a] = r
+            end = r[-1][0] + 12 + 2
+            follow = end + 3 & ~3
+            if any(is_word(x[1]) and x[1] != -2 for x in records(follow) or []):
+                todo.append(follow)
+    inner = {x[0] for r in found.values() for x in r[1:]}  # a reference into the middle of a longer list
+    for a in sorted(set(found) - inner):
+        yield a, found[a]
+
+
+def plausible(recs):
+    """A match that starts on another field reads the next record's id and x as depth and attr, or an id as x.
+    Such a match must not hide the real list: drop a letter at y 0-1 and a depth no list uses."""
+    return not any(rid != -2 and (not -1 <= depth <= 255 or
+                                  not is_word(rid) and rid & 0x3FFF in letters() and y in (0, 1))
+                   for _, rid, _, y, _, depth, _ in recs)
 
 
 def text(recs):
@@ -161,8 +180,9 @@ def main():
     if a.addr:
         for r in records(a.addr) or []:
             i = r[1] & 0x3FFF
+            what = f"word {word_text(words()[i][1])}" if is_word(r[1]) else f"{anims().get(i)} {letters().get(i, '')}"
             print(f"{r[0]:08x} id {i:3d} flags {r[1] >> 14 & 3} x {r[2]:4d} y {r[3]:4d} slot {r[4]:3d} depth {r[5]:3d} "
-                  f"attr {r[6] & 0xFFFF:04x}  {anims().get(i)} {letters().get(i, '')}")
+                  f"attr {r[6] & 0xFFFF:04x}  {what}")
         return
     n = 0
     for addr, recs in lists():

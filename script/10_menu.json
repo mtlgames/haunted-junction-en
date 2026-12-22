@@ -1,0 +1,1784 @@
+[
+ {
+  "id": "w000",
+  "address": "800766F0",
+  "where": [
+   "options, 0C (800764E0) at 208,16"
+  ],
+  "jp": "ＳＥＬＥＣＴ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w001",
+  "address": "8007670A",
+  "where": [],
+  "jp": "ＳＴＡＲＴ",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "menu"
+ },
+ {
+  "id": "w002",
+  "address": "80076718",
+  "where": [
+   "options: what each button does, 0C (80076F80) at 48,120",
+   "options: what each button does, 0C (80076F80) at 48,136",
+   "options: what each button does, 0C (80076F80) at 144,120",
+   "options: what each button does, 0C (80076F80) at 144,136"
+  ],
+  "jp": "移動",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad"
+ },
+ {
+  "id": "w003",
+  "address": "80076720",
+  "where": [],
+  "jp": "決定ー",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w004",
+  "address": "80076728",
+  "where": [
+   "options: what each button does, 0C (80076FE4) at 32,120",
+   "options: what each button does, 0C (80076FE4) at 32,136",
+   "options: what each button does, 0C (80076FE4) at 128,120",
+   "options: what each button does, 0C (80076FE4) at 128,136"
+  ],
+  "jp": "公転",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad"
+ },
+ {
+  "id": "w005",
+  "address": "80076730",
+  "where": [
+   "options, 0C (800764E0) at 224,120",
+   "options, 0C (800764E0) at 224,136"
+  ],
+  "jp": "自転",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad",
+  "ids": [132, 133]
+ },
+ {
+  "id": "w006",
+  "address": "80076738",
+  "where": [
+   "options: what each button does, 0C (80076FE4) at 64,120"
+  ],
+  "jp": "円拡大",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad"
+ },
+ {
+  "id": "w007",
+  "address": "80076740",
+  "where": [
+   "options: what each button does, 0C (80076FE4) at 64,136"
+  ],
+  "jp": "円縮小",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad"
+ },
+ {
+  "id": "w008",
+  "address": "80076748",
+  "where": [
+   "options, 0C (800764E0) at 256,120",
+   "options: what each button does, 0C (80076FE4) at 160,120"
+  ],
+  "jp": "右回り",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad"
+ },
+ {
+  "id": "w009",
+  "address": "80076750",
+  "where": [
+   "options, 0C (800764E0) at 256,136",
+   "options: what each button does, 0C (80076FE4) at 160,136"
+  ],
+  "jp": "左回り",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "pad"
+ },
+ {
+  "id": "w010",
+  "address": "80076758",
+  "where": [
+   "options, 0C (80076464) at 32,160",
+   "match start, 0E (80077990) at 40,96",
+   "versus: heading, 20:8 (80079CDC) at 24,96",
+   "versus: heading, 20:C (80079D40) at 24,96"
+  ],
+  "jp": "１ＰＬＡＹＥＲ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w011",
+  "address": "80076768",
+  "where": [
+   "options, 0C (80076464) at 160,160",
+   "options, 0C (80076464) at 160,184"
+  ],
+  "jp": "ＣＯＮＴＲＯＬ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w012",
+  "address": "80076778",
+  "where": [
+   "options, 0C (80076464) at 32,208"
+  ],
+  "jp": "ＮＥＸＴ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w013",
+  "address": "80076700",
+  "where": [
+   "title (8007A080) at 88,216"
+  ],
+  "jp": "ＰＵＳＨ　ＳＴＡＲＴ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w014",
+  "address": "80076784",
+  "where": [
+   "main menu, 1E:5 (80079980) at 136,120",
+   "main menu, 1E:5 (80079980) at 136,144"
+  ],
+  "jp": "Ｐモード",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w015",
+  "address": "80076790",
+  "where": [
+   "main menu, 1E:5 (80079980) at 120,168"
+  ],
+  "jp": "オプション",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w016",
+  "address": "8007679C",
+  "where": [
+   "main menu: the two 2P screen layouts, 1E:A (800799E4) at 136,144"
+  ],
+  "jp": "タテ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w017",
+  "address": "800767A4",
+  "where": [
+   "main menu: the two 2P screen layouts, 1E:A (800799E4) at 136,168"
+  ],
+  "jp": "ヨコ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w018",
+  "address": "80076786",
+  "where": [
+   "main menu, 1E:5 (80079980) at 184,96",
+   "main menu: the two 2P screen layouts, 1E:A (800799E4) at 168,144",
+   "main menu: the two 2P screen layouts, 1E:A (800799E4) at 168,168"
+  ],
+  "jp": "モード",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w019",
+  "address": "800767AC",
+  "where": [],
+  "jp": "ボール",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w020",
+  "address": "800767B4",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 40,16",
+   "versus character select (drawn by code)"
+  ],
+  "jp": "キャラクターを選択して下さい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w021",
+  "address": "800767D4",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 48,160",
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "遥都",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w022",
+  "address": "800767DC",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 144,160",
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "睦月",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w023",
+  "address": "800767E4",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 240,160",
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "和御",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w024",
+  "address": "800767EC",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "にの君",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w025",
+  "address": "800767F4",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "鏡子",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w026",
+  "address": "800767FC",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "巨人君",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w027",
+  "address": "80076804",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "花子さん",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w028",
+  "address": "80076810",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "赤マント",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w029",
+  "address": "8007681C",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "姐さん",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w030",
+  "address": "80076824",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "委員会",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w031",
+  "address": "8007682C",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "やみ子",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w032",
+  "address": "80076834",
+  "where": [
+   "versus character select, names (drawn by code)"
+  ],
+  "jp": "理事長",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w033",
+  "address": "8007683C",
+  "where": [
+   "versus: heading, 20:8 (80079CDC) at 64,16",
+   "story: heading, 24:7 (80079FD0) at 64,16"
+  ],
+  "jp": "レベル",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w034",
+  "address": "800767C0",
+  "where": [
+   "main menu: heading, 1E:4 (80079B54) at 128,16",
+   "versus: heading, 20:8 (80079CDC) at 112,16",
+   "story: heading, 24:7 (80079FD0) at 112,16",
+   "save, 2B and 30 (8007B048) at 104,16",
+   "load, 2C (8007B258) at 104,16"
+  ],
+  "jp": "を選択して下さい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w035",
+  "address": "80076844",
+  "where": [
+   "versus: level, 20:9 (80079BEC) at 40,128",
+   "versus: level, 20:9 (80079C20) at 200,128",
+   "story: level, 24:9 (80079E18) at 184,80",
+   "save, 2B and 30 (8007B0FC) at 24,48",
+   "save and load: a save slot (8007B084) at 48"
+  ],
+  "jp": "ＥＡＳＹ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w036",
+  "address": "80076850",
+  "where": [
+   "versus: level, 20:9 (80079BEC) at 40,152",
+   "versus: level, 20:9 (80079C20) at 200,152",
+   "story: level, 24:9 (80079E18) at 184,104",
+   "save and load: a save slot, by difficulty"
+  ],
+  "jp": "ＮＯＲＭＡＬ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w037",
+  "address": "80076860",
+  "where": [
+   "versus: level, 20:9 (80079BEC) at 40,176",
+   "versus: level, 20:9 (80079C20) at 200,176",
+   "story: level, 24:9 (80079E18) at 184,128",
+   "save and load: a save slot, by difficulty"
+  ],
+  "jp": "ＨＡＲＤ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w038",
+  "address": "8007686C",
+  "where": [],
+  "jp": "ステージ",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w039",
+  "address": "80076878",
+  "where": [],
+  "jp": "校庭",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w040",
+  "address": "80076880",
+  "where": [],
+  "jp": "保健室",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w041",
+  "address": "80076888",
+  "where": [],
+  "jp": "体育館",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w042",
+  "address": "80076890",
+  "where": [],
+  "jp": "トイレ",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w043",
+  "address": "80076898",
+  "where": [],
+  "jp": "音楽室",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w044",
+  "address": "800768A0",
+  "where": [],
+  "jp": "廊下",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w045",
+  "address": "800768A8",
+  "where": [],
+  "jp": "教室",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w046",
+  "address": "800768B0",
+  "where": [],
+  "jp": "図書館",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w047",
+  "address": "800768B8",
+  "where": [],
+  "jp": "理科室",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w048",
+  "address": "800768C0",
+  "where": [],
+  "jp": "プール",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w049",
+  "address": "800768C8",
+  "where": [],
+  "jp": "理事長室",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w050",
+  "address": "800768D4",
+  "where": [],
+  "jp": "教室Ｂ",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "kana"
+ },
+ {
+  "id": "w051",
+  "address": "800768DC",
+  "where": [
+   "versus: heading, 20:C (80079D40) at 88,16",
+   "story: heading, 24:D (80079FEC) at 88,16",
+   "memory card message, 2D (8007B290) at 16,128",
+   "memory card message, 2D (8007B2E8) at 16,144"
+  ],
+  "jp": "用意はいいですか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w052",
+  "address": "800768F0",
+  "where": [
+   "versus: ready? 20:D (80079B9C) at 40,152",
+   "versus: ready? 20:D (80079BC4) at 200,152",
+   "story: ready? 24:F, and TRY AGAIN? 27:3 (80079E4C) at 184,160"
+  ],
+  "jp": "ＹＥＳ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w053",
+  "address": "800768F8",
+  "where": [
+   "versus: ready? 20:D (80079B9C) at 40,176",
+   "versus: ready? 20:D (80079BC4) at 200,176",
+   "story: ready? 24:F, and TRY AGAIN? 27:3 (80079E4C) at 184,184"
+  ],
+  "jp": "ＮＯ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w054",
+  "address": "80076900",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 48,144"
+  ],
+  "jp": "北城",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w055",
+  "address": "80076908",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 136,144"
+  ],
+  "jp": "朝比奈",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w056",
+  "address": "80076910",
+  "where": [
+   "story: character select, 24:1 (80079ED0) at 240,144"
+  ],
+  "jp": "龍堂",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w057",
+  "address": "80076918",
+  "where": [
+   "options, 0C (80076464) at 32,184",
+   "versus: heading, 20:8 (80079CDC) at 184,96",
+   "versus: heading, 20:C (80079D40) at 184,96"
+  ],
+  "jp": "２ＰＬＡＹＥＲ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w058",
+  "address": "80076928",
+  "where": [
+   "main menu: 2P mode, 1E:F (80079A24) at 120,144",
+   "main menu: 2P mode, 1E:F (80079A24) at 120,168"
+  ],
+  "jp": "ＶＳ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w059",
+  "address": "80076930",
+  "where": [
+   "main menu: 2P mode, 1E:F (80079A24) at 168,168"
+  ],
+  "jp": "コンピュータ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w060",
+  "address": "80076940",
+  "where": [
+   "after a lost match (8007AEBC) at 120,160",
+   "after a lost match (8007AEE4) at 120,136"
+  ],
+  "jp": "ＣＯＮＴＩＮＵＥ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w061",
+  "address": "80076954",
+  "where": [
+   "after a lost match (8007AEE4) at 120,160"
+  ],
+  "jp": "ＲＥＴＲＹ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w062",
+  "address": "80076960",
+  "where": [
+   "after a lost match (8007AEBC) at 120,184",
+   "after a lost match (8007AEE4) at 120,184"
+  ],
+  "jp": "ＧＩＶＥ　ＵＰ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w063",
+  "address": "80076970",
+  "where": [
+   "save, 2B and 30 (8007B024) at 88,16"
+  ],
+  "jp": "セーブしますか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w064",
+  "address": "80076984",
+  "where": [
+   "save, 2B and 30 (8007B048) at 56,16",
+   "load, 2C (8007B258) at 56,16"
+  ],
+  "jp": "データ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w065",
+  "address": "8007698C",
+  "where": [],
+  "jp": "ＤＡＴＡ",
+  "en": "",
+  "notes": "in no list and drawn by no code found: probably unused",
+  "hint": "in no list and drawn by no code found: probably unused",
+  "sheet": "menu"
+ },
+ {
+  "id": "w066",
+  "address": "80076998",
+  "where": [
+   "save, 2B and 30 (8007B0FC) at 24,32",
+   "save and load: a save slot (8007B084) at 32"
+  ],
+  "jp": "ＳＴＡＧＥ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w067",
+  "address": "800769A4",
+  "where": [
+   "save, 2B and 30 (8007B0FC) at 24,64",
+   "save and load: a save slot (8007B084) at 64"
+  ],
+  "jp": "",
+  "en": "",
+  "notes": "a ready-made English picture: EASY CLEAR",
+  "hint": "a ready-made English picture: EASY CLEAR",
+  "sheet": "picture",
+  "ids": [153]
+ },
+ {
+  "id": "w068",
+  "address": "800769A8",
+  "where": [
+   "save, 2B and 30 (8007B0FC) at 56,64",
+   "save and load: a save slot (8007B084) at 64"
+  ],
+  "jp": "",
+  "en": "",
+  "notes": "a ready-made English picture: NORMAL CLEAR",
+  "hint": "a ready-made English picture: NORMAL CLEAR",
+  "sheet": "picture",
+  "ids": [154]
+ },
+ {
+  "id": "w069",
+  "address": "800769AC",
+  "where": [
+   "save, 2B and 30 (8007B0FC) at 88,64",
+   "save and load: a save slot (8007B084) at 64"
+  ],
+  "jp": "",
+  "en": "",
+  "notes": "a ready-made English picture: HARD CLEAR",
+  "hint": "a ready-made English picture: HARD CLEAR",
+  "sheet": "picture",
+  "ids": [155]
+ },
+ {
+  "id": "w070",
+  "address": "800769B0",
+  "where": [
+   "save, 2B and 30 (8007B074) at 56,16"
+  ],
+  "jp": "以前のデータを消しますか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w071",
+  "address": "800769CC",
+  "where": [
+   "load, 2C (8007B22C) at 88,16"
+  ],
+  "jp": "ロード",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w072",
+  "address": "80076976",
+  "where": [
+   "load, 2C (8007B22C) at 136,16"
+  ],
+  "jp": "しますか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w073",
+  "address": "800769D4",
+  "where": [
+   "load, 2C (8007B248) at 64,16"
+  ],
+  "jp": "データをロードしますか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w074",
+  "address": "800769F0",
+  "where": [
+   "memory card message, 2D (8007B290) at 16,16",
+   "memory card message, 2D (8007B290) at 16,96",
+   "memory card message, 2D (8007B2E8) at 16,16",
+   "memory card message, 2D (8007B2E8) at 96,96",
+   "memory card message, 2D (8007B358) at 16,16"
+  ],
+  "jp": "メモリーカード",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w075",
+  "address": "80076A00",
+  "where": [
+   "memory card message, 2D (8007B290) at 128,16"
+  ],
+  "jp": "がありません。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w076",
+  "address": "80076A10",
+  "where": [
+   "memory card message, 2D (8007B290) at 16,48",
+   "memory card message, 2D (8007B2E8) at 16,48",
+   "memory card message, 2D (8007B358) at 16,64"
+  ],
+  "jp": "このままではデータをセーブ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w077",
+  "address": "80076A2C",
+  "where": [
+   "memory card message, 2D (8007B290) at 16,64",
+   "memory card message, 2D (8007B2E8) at 16,64",
+   "memory card message, 2D (8007B358) at 16,80"
+  ],
+  "jp": "することができません。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w078",
+  "address": "80076A44",
+  "where": [
+   "memory card message, 2D (8007B290) at 128,96"
+  ],
+  "jp": "をさしこんで下さい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w079",
+  "address": "80076A5C",
+  "where": [
+   "memory card message, 2D (8007B2E8) at 128,16"
+  ],
+  "jp": "がいっぱいです。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w080",
+  "address": "80076A70",
+  "where": [
+   "memory card message, 2D (8007B2E8) at 16,96"
+  ],
+  "jp": "あたらしい",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w081",
+  "address": "80076A46",
+  "where": [
+   "memory card message, 2D (8007B2E8) at 16,112"
+  ],
+  "jp": "さしこんで下さい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w082",
+  "address": "80076A7C",
+  "where": [
+   "memory card message, 2D (8007B358) at 128,16"
+  ],
+  "jp": "がフォーマット",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w083",
+  "address": "80076A8C",
+  "where": [
+   "memory card message, 2D (8007B358) at 16,32"
+  ],
+  "jp": "されていません。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w084",
+  "address": "80076A7E",
+  "where": [
+   "memory card message, 2D (8007B358) at 16,112",
+   "memory card message, 2D (8007B3B0) at 96,112",
+   "memory card message, 2D (8007B3CC) at 80,112",
+   "memory card message, 2D (8007B3E8) at 64,112"
+  ],
+  "jp": "フォーマット",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w085",
+  "address": "80076AA0",
+  "where": [
+   "memory card message, 2D (8007B358) at 112,112"
+  ],
+  "jp": "しますか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w086",
+  "address": "80076AAC",
+  "where": [
+   "memory card message, 2D (8007B3B0) at 192,112"
+  ],
+  "jp": "中です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w087",
+  "address": "80076AB8",
+  "where": [
+   "how-to menu, 1F (8007659C) at 32,40",
+   "how-to menu, 1F (8007659C) at 32,64",
+   "how-to menu, 1F (8007659C) at 32,88",
+   "how-to menu, 1F (8007659C) at 32,112",
+   "how-to menu, 1F (8007659C) at 32,136",
+   "how-to menu, 1F (8007659C) at 32,160",
+   "how-to menu, 1F (8007659C) at 32,184"
+  ],
+  "jp": "遊び方デモ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w088",
+  "address": "80076AC4",
+  "where": [
+   "how-to menu, 1F (8007659C) at 144,40"
+  ],
+  "jp": "基本的な遊び方",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w089",
+  "address": "80076AD4",
+  "where": [
+   "how-to menu, 1F (8007659C) at 144,64"
+  ],
+  "jp": "力場について",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w090",
+  "address": "80076AD8",
+  "where": [
+   "how-to menu, 1F (8007659C) at 176,64",
+   "how-to menu, 1F (8007659C) at 208,88",
+   "how-to menu, 1F (8007659C) at 224,112",
+   "how-to menu, 1F (8007659C) at 176,136",
+   "how-to menu, 1F (8007659C) at 208,160"
+  ],
+  "jp": "について",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w091",
+  "address": "80076AE4",
+  "where": [
+   "how-to menu, 1F (8007659C) at 144,88"
+  ],
+  "jp": "アイテム",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w092",
+  "address": "80076AF0",
+  "where": [
+   "how-to menu, 1F (8007659C) at 144,112"
+  ],
+  "jp": "テクニック",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w093",
+  "address": "80076AFC",
+  "where": [
+   "how-to menu, 1F (8007659C) at 144,136"
+  ],
+  "jp": "連鎖",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w094",
+  "address": "80076B04",
+  "where": [
+   "how-to menu, 1F (8007659C) at 144,160"
+  ],
+  "jp": "２Ｐ対戦",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w095",
+  "address": "80076B10",
+  "where": [
+   "main menu: 1P mode (80079A64) at 120,144"
+  ],
+  "jp": "練習用２個モード",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w096",
+  "address": "80076B24",
+  "where": [
+   "how-to menu, 1F (8007659C) at 32,208"
+  ],
+  "jp": "ＥＸＩＴ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w097",
+  "address": "80076B30",
+  "where": [
+   "options, 0C (80076464) at 96,208",
+   "how-to menu, 1F (8007659C) at 96,208"
+  ],
+  "jp": "（ＰＵＳＨ　ＳＴＡＲＴ）",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w098",
+  "address": "80076B4C",
+  "where": [
+   "how-to menu, 1F (80076578) at 48,16"
+  ],
+  "jp": "選択ー方向キー",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w099",
+  "address": "80076B5C",
+  "where": [
+   "options, 0C (800764E0) at 160,32",
+   "how-to menu, 1F (80076578) at 176,16"
+  ],
+  "jp": "決定ーＳＴＡＲＴ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w100",
+  "address": "80076B70",
+  "where": [
+   "main menu: heading, 1E:4 (80079B54) at 64,16"
+  ],
+  "jp": "メニュー",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w101",
+  "address": "80076B7C",
+  "where": [
+   "options, 0C (800764E0) at 160,16"
+  ],
+  "jp": "選択",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w102",
+  "address": "80076B84",
+  "where": [
+   "main menu: 2P mode, 1E:F (80079A24) at 168,144"
+  ],
+  "jp": "２プレイャー",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w103",
+  "address": "80076B94",
+  "where": [
+   "match: tries left (80065784) at 184,128"
+  ],
+  "jp": "あと　回",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w104",
+  "address": "80076BA0",
+  "where": [
+   "after the credits, 1B:31 (80079460) at 104,104"
+  ],
+  "jp": "ＴＨＥ　ＥＮＤ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w105",
+  "address": "80076BB0",
+  "where": [
+   "after the credits, 1B:31 (80079460) at 51,136"
+  ],
+  "jp": "さいごまでプレイしてくれて",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w106",
+  "address": "80076BCC",
+  "where": [
+   "after the credits, 1B:31 (80079460) at 51,152"
+  ],
+  "jp": "どうもありがとう。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w107",
+  "address": "80076BE0",
+  "where": [
+   "after the credits, 1B:31 (80079460) at 51,168"
+  ],
+  "jp": "また、あおうね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w108",
+  "address": "80076BF4",
+  "where": [
+   "demo play (drawn by code)"
+  ],
+  "jp": "ＤＥＭＯ　ＰＬＡＹ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w109",
+  "address": "80076C08",
+  "where": [
+   "loading, 1C (800783F4) at 64,112"
+  ],
+  "jp": "ＮＯＷ　ＬＯＡＤＩＮＧ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w110",
+  "address": "80076C20",
+  "where": [
+   "save (drawn by code)"
+  ],
+  "jp": "セーブしました。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w111",
+  "address": "80076C34",
+  "where": [
+   "main menu: 1P mode (80079A64) at 120,120"
+  ],
+  "jp": "ストーリーモード",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w112",
+  "address": "80076C48",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,184"
+  ],
+  "jp": "ＡＢＣＤＥＦフルオート",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w113",
+  "address": "80076C60",
+  "where": [
+   "last save of a cleared story, 33 (8007B4B4) at 96,160"
+  ],
+  "jp": "２Ｐモードをプレイするとき",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w115",
+  "address": "80076C7C",
+  "where": [
+   "last save of a cleared story, 33 (8007B4B4) at 96,176",
+   "the 2P-mode message after a cleared story, by difficulty (drawn by code)"
+  ],
+  "jp": "わてらを選べるように",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w116",
+  "address": "80076C94",
+  "where": [
+   "last save of a cleared story, 33 (8007B4B4) at 96,192",
+   "the 2P-mode message after a cleared story, by difficulty (drawn by code)"
+  ],
+  "jp": "なったんやで。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w117",
+  "address": "80076CA4",
+  "where": [
+   "the 2P-mode message after a cleared story, by difficulty (drawn by code)"
+  ],
+  "jp": "このわたしを選べるように",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w118",
+  "address": "80076CC0",
+  "where": [
+   "the 2P-mode message after a cleared story, by difficulty (drawn by code)"
+  ],
+  "jp": "なったのよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w119",
+  "address": "80076CD0",
+  "where": [
+   "the 2P-mode message after a cleared story, by difficulty (drawn by code)"
+  ],
+  "jp": "わしを選べるように",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w120",
+  "address": "80076CE4",
+  "where": [
+   "the 2P-mode message after a cleared story, by difficulty (drawn by code)"
+  ],
+  "jp": "なったぞい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w121",
+  "address": "80076CF4",
+  "where": [
+   "main menu, 1E:5 (80079980) at 120,96"
+  ],
+  "jp": "はじめて",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "menu"
+ },
+ {
+  "id": "w122",
+  "address": "80076D00",
+  "where": [
+   "loading before versus, 2F (8007B428) at 104,104"
+  ],
+  "jp": "ロード中です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w123",
+  "address": "80076D10",
+  "where": [
+   "loading before versus, 2F (8007B438) at 96,104"
+  ],
+  "jp": "ロードしました。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w124",
+  "address": "80076D24",
+  "where": [
+   "last save of a cleared story, 33 (8007B4A4) at 104,104"
+  ],
+  "jp": "セーブ中です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w125",
+  "address": "80076D34",
+  "where": [
+   "last save of a cleared story, 33 (8007B4B4) at 96,104"
+  ],
+  "jp": "セーブしました。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w126",
+  "address": "80076D48",
+  "where": [
+   "save, 2B and 30 (8007B064) at 80,16"
+  ],
+  "jp": "ここでいいですか？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w127",
+  "address": "80076D5C",
+  "where": [
+   "save (drawn by code)"
+  ],
+  "jp": "セーブできませんでした。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w128",
+  "address": "80076D3A",
+  "where": [
+   "memory card message, 2D (8007B3CC) at 176,112"
+  ],
+  "jp": "しました。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "w129",
+  "address": "80076D62",
+  "where": [
+   "memory card message, 2D (8007B3E8) at 160,112"
+  ],
+  "jp": "できませんでした。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "sheet": "kana"
+ },
+ {
+  "id": "s80065784_216_128",
+  "address": "80065784",
+  "where": [
+   "match: tries left (80065784) at 216,128"
+  ],
+  "jp": "０",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s800764E0_192_16",
+  "address": "800764E0",
+  "where": [
+   "options, 0C (800764E0) at 192,16"
+  ],
+  "jp": "ー",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007659C_112_40",
+  "address": "8007659C",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,40"
+  ],
+  "jp": "Ａ",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007659C_112_64",
+  "address": "8007659C",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,64"
+  ],
+  "jp": "Ｂ",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007659C_112_88",
+  "address": "8007659C",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,88"
+  ],
+  "jp": "Ｃ",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007659C_112_112",
+  "address": "8007659C",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,112"
+  ],
+  "jp": "Ｄ",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007659C_112_136",
+  "address": "8007659C",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,136"
+  ],
+  "jp": "Ｅ",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007659C_112_160",
+  "address": "8007659C",
+  "where": [
+   "how-to menu, 1F (8007659C) at 112,160"
+  ],
+  "jp": "Ｆ",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s80076F80_32_120",
+  "address": "80076F80",
+  "where": [
+   "options: what each button does, 0C (80076F80) at 32,120"
+  ],
+  "jp": "上",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s80076F80_32_136",
+  "address": "80076F80",
+  "where": [
+   "options: what each button does, 0C (80076F80) at 32,136"
+  ],
+  "jp": "下",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s80076F80_128_120",
+  "address": "80076F80",
+  "where": [
+   "options: what each button does, 0C (80076F80) at 128,120"
+  ],
+  "jp": "左",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s80076F80_128_136",
+  "address": "80076F80",
+  "where": [
+   "options: what each button does, 0C (80076F80) at 128,136"
+  ],
+  "jp": "右",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s80079980_120_120",
+  "address": "80079980",
+  "where": [
+   "main menu, 1E:5 (80079980) at 120,120"
+  ],
+  "jp": "１",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s80079980_120_144",
+  "address": "80079980",
+  "where": [
+   "main menu, 1E:5 (80079980) at 120,144"
+  ],
+  "jp": "２",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007B0FC_104_32",
+  "address": "8007B0FC",
+  "where": [
+   "save, 2B and 30 (8007B0FC) at 104,32"
+  ],
+  "jp": "００",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "s8007B2E8_208_96",
+  "address": "8007B2E8",
+  "where": [
+   "memory card message, 2D (8007B2E8) at 208,96"
+  ],
+  "jp": "を",
+  "en": "",
+  "notes": "single sprites of the list, not a word",
+  "hint": "single sprites of the list, not a word"
+ },
+ {
+  "id": "card_title",
+  "address": "80064390",
+  "where": [
+   "the console's memory card screen"
+  ],
+  "jp": "ＨＡＵＮＴＥＤじゃんくしょん",
+  "en": "",
+  "notes": "Shift-JIS, full-width characters only, 32 at most",
+  "hint": "Shift-JIS, full-width characters only, 32 at most"
+ }
+]

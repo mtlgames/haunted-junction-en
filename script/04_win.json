@@ -1,0 +1,604 @@
+[
+ {
+  "id": "8007A20C",
+  "scene": "after the match: Haruto has beaten Nino-kun",
+  "speaker": "Haruto",
+  "jp": "ご免よ、にの君。君の望みには\n出来るだけ僕も協力するから\n気を落とさないでくれよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "04-7"
+  ],
+  "scripts": {
+   "8007A214": "f904070efe0dfe0cfefdff"
+  },
+  "records": "06090300",
+  "refs": [
+   "8007A46C"
+  ]
+ },
+ {
+  "id": "8007A220",
+  "scene": "after the match: Haruto has beaten Kagamiko",
+  "speaker": "Haruto",
+  "jp": "僕に聖徒会をやめるなと言って\nくれるのはうれしいけど、もう\nあとにはひけないんだ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "06-8"
+  ],
+  "scripts": {
+   "8007A228": "f906080efe0efe0bfefdff"
+  },
+  "records": "060c0300",
+  "refs": [
+   "8007A474"
+  ]
+ },
+ {
+  "id": "8007A234",
+  "scene": "after the match: Haruto has beaten Giant-kun",
+  "speaker": "Haruto",
+  "jp": "手ごわい相手だった。\nそうカンタンにはバッジを\n手に入れられないようだ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "06-F"
+  ],
+  "scripts": {
+   "8007A23C": "f9060f0afe0cfe0cfefdff"
+  },
+  "records": "070c0300",
+  "refs": [
+   "8007A47C"
+  ]
+ },
+ {
+  "id": "8007A248",
+  "scene": "after the match: Haruto has beaten Hanako-san",
+  "speaker": "Haruto",
+  "jp": "すまない花子さん。遊んでいる\nヒマはないんだ。約束通り\nバッジはもらっていくよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "07-B"
+  ],
+  "scripts": {
+   "8007A250": "f9070b0efe0cfe0cfefdff"
+  },
+  "records": "08030300",
+  "refs": [
+   "8007A484"
+  ]
+ },
+ {
+  "id": "8007A25C",
+  "scene": "after the match: Haruto has beaten Red Mantle",
+  "speaker": "Haruto",
+  "jp": "全く、赤マント君のセリフは\nいつ聞いても恥ずかしいなあ。\n僕の方が赤くなっちゃうよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "02-6"
+  ],
+  "scripts": {
+   "8007A264": "f902060dfe0efe0dfefdff"
+  },
+  "records": "09000300",
+  "refs": [
+   "8007A48C"
+  ]
+ },
+ {
+  "id": "8007A270",
+  "scene": "after the match: Haruto has beaten Blue Hanten Nee-san",
+  "speaker": "Haruto",
+  "jp": "僕はひとりっ子だから\nわからないけど、どこの兄妹も\nああなのかな・・・？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "08-7"
+  ],
+  "scripts": {
+   "8007A278": "f908070afe0efe0afefdff"
+  },
+  "records": "11080300",
+  "refs": [
+   "8007A494"
+  ]
+ },
+ {
+  "id": "8007A284",
+  "scene": "after the match: Haruto has beaten Kazumi",
+  "speaker": "Haruto",
+  "jp": "悪く思わないでくれ和御君。\n君の上にも、いつか幸せが\n訪れますように。アーメン。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "04-E"
+  ],
+  "scripts": {
+   "8007A28C": "f9040e0dfe0cfe0dfefdff"
+  },
+  "records": "090c0300",
+  "refs": [
+   "8007A49C"
+  ]
+ },
+ {
+  "id": "8007A298",
+  "scene": "after the match: Haruto has beaten Mutsuki",
+  "speaker": "Haruto",
+  "jp": "美少年はあげられないけど\n会長の座なら、いつでも\n朝比奈君にプレゼントするよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "08-F"
+  ],
+  "scripts": {
+   "8007A2A0": "f9080f0cfe0bfe0efefdff"
+  },
+  "records": "0a0a0300",
+  "refs": [
+   "8007A4A4"
+  ]
+ },
+ {
+  "id": "8007A2AC",
+  "scene": "after the match: Haruto has beaten Treasury Committee",
+  "speaker": "Haruto",
+  "jp": "宝の持ち腐れっていう言葉を\n知っているかな。使えるものは\n使った方がいいと僕は思うよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "05-6"
+  ],
+  "scripts": {
+   "8007A2B4": "f905060dfe0efe0efefdff"
+  },
+  "records": "0a0d0300",
+  "refs": [
+   "8007A4AC"
+  ]
+ },
+ {
+  "id": "8007A2C0",
+  "scene": "after the match: Haruto has beaten Yamiko",
+  "speaker": "Haruto",
+  "jp": "危ないところだった。女の子の\n執念って恐いなあ。よし！\nここまで来たらもう少しだ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "01-D"
+  ],
+  "scripts": {
+   "8007A2C8": "f9010d0efe0cfe0dfefdff"
+  },
+  "records": "10090300",
+  "refs": [
+   "8007A4B4"
+  ]
+ },
+ {
+  "id": "8007A2D4",
+  "scene": "after the match: Mutsuki has beaten Nino-kun",
+  "speaker": "Mutsuki",
+  "jp": "このあたしに逆らおうなんて\n百万年早いわよ！覚悟は出来て\nるんでしょうねえ、にの君♥",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "！",
+  "boxes": [3],
+  "voice": [
+   "03-6"
+  ],
+  "scripts": {
+   "8007A2E0": "f903060dfe0efe0dfefdff"
+  },
+  "records": "120c0300 fc000c02",
+  "refs": [
+   "8007A4BC"
+  ]
+ },
+ {
+  "id": "8007A2EC",
+  "scene": "after the match: Mutsuki has beaten Kagamiko",
+  "speaker": "Mutsuki",
+  "jp": "世界はあたしのためにあんのよ\n！みんなのものはあたしのモノ\nあたしのものはあたしのモノ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "02-D"
+  ],
+  "scripts": {
+   "8007A2F4": "f9020d0efe0efe0efefdff"
+  },
+  "records": "13060300",
+  "refs": [
+   "8007A4C4"
+  ]
+ },
+ {
+  "id": "8007A300",
+  "scene": "after the match: Mutsuki has beaten Giant-kun",
+  "speaker": "Mutsuki",
+  "jp": "前から言おうと思ってたんだけ\nど、あんたズボンの趣味\n悪いわよっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "0B-7"
+  ],
+  "scripts": {
+   "8007A308": "f90b070efe0bfe06fefdff"
+  },
+  "records": "130c0300",
+  "refs": [
+   "8007A4CC"
+  ]
+ },
+ {
+  "id": "8007A314",
+  "scene": "after the match: Mutsuki has beaten Hanako-san",
+  "speaker": "Mutsuki",
+  "jp": "あたしが使うって言ったら、\nたとえトイレだろうが\n校長室だろうが指定席なのよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "07-9"
+  ],
+  "scripts": {
+   "8007A31C": "f907090dfe0afe0efefdff"
+  },
+  "records": "14070300",
+  "refs": [
+   "8007A4D4"
+  ]
+ },
+ {
+  "id": "8007A328",
+  "scene": "after the match: Mutsuki has beaten Red Mantle",
+  "speaker": "Mutsuki",
+  "jp": "美青年だったけど１２才以上の\n男は、あたしにとっちゃ\nイモやカボチャと同じなのよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "07-E"
+  ],
+  "scripts": {
+   "8007A330": "f9070e0efe0bfe0efefdff"
+  },
+  "records": "140a0300",
+  "refs": [
+   "8007A4DC"
+  ]
+ },
+ {
+  "id": "8007A33C",
+  "scene": "after the match: Mutsuki has beaten Blue Hanten Nee-san",
+  "speaker": "Mutsuki",
+  "jp": "ブラコンなんて、今どき\nはやんないわよ。とっとと\n卒業しちゃいなさいね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "08-B"
+  ],
+  "scripts": {
+   "8007A344": "f9080b0bfe0cfe0bfefdff"
+  },
+  "records": "140d0300",
+  "refs": [
+   "8007A4E4"
+  ]
+ },
+ {
+  "id": "8007A350",
+  "scene": "after the match: Mutsuki has beaten Kazumi",
+  "speaker": "Mutsuki",
+  "jp": "和御の奴、ケッコウできるじゃ\nない。火事場のバカぢからって\nヤツかしら？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "09-2"
+  ],
+  "scripts": {
+   "8007A358": "f909020efe0efe06fefdff"
+  },
+  "records": "17000300",
+  "refs": [
+   "8007A4EC"
+  ]
+ },
+ {
+  "id": "8007A364",
+  "scene": "after the match: Mutsuki has beaten Haruto",
+  "speaker": "Mutsuki",
+  "jp": "横取りしようなんて\nセコイわね、会長。\nおうちに帰ってザンゲなさい！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "05-F"
+  ],
+  "scripts": {
+   "8007A36C": "f9050f09fe09fe0efefdff"
+  },
+  "records": "170b0300",
+  "refs": [
+   "8007A4F4"
+  ]
+ },
+ {
+  "id": "8007A378",
+  "scene": "after the match: Mutsuki has beaten Treasury Committee",
+  "speaker": "Mutsuki",
+  "jp": "スーパーの特売じゃあるまいし\n数が多けりゃいいってもんじゃ\nないのよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "0A-3"
+  ],
+  "scripts": {
+   "8007A380": "f90a030efe0efe05fefdff"
+  },
+  "records": "19000300",
+  "refs": [
+   "8007A4FC"
+  ]
+ },
+ {
+  "id": "8007A38C",
+  "scene": "after the match: Mutsuki has beaten Yamiko",
+  "speaker": "Mutsuki",
+  "jp": "おあいにくさま！トンビに\n油あげさらわれるほど、\nあたしは甘くないのよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "06-D"
+  ],
+  "scripts": {
+   "8007A394": "f9060d0cfe0bfe0bfefdff"
+  },
+  "records": "15090300",
+  "refs": [
+   "8007A504"
+  ]
+ },
+ {
+  "id": "8007A3A0",
+  "scene": "after the match: Kazumi has beaten Nino-kun",
+  "speaker": "Kazumi",
+  "jp": "ちょっと苦戦しちまったかな。\n二宮君、君はもう少し睦月の\nパシリを続けなさーい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "02-F"
+  ],
+  "scripts": {
+   "8007A3A8": "f9020f0efe0dfe0bfefdff"
+  },
+  "records": "21000300",
+  "refs": [
+   "8007A50C"
+  ]
+ },
+ {
+  "id": "8007A3B4",
+  "scene": "after the match: Kazumi has beaten Kagamiko",
+  "speaker": "Kazumi",
+  "jp": "悪ィな、鏡子ちゃん。「少年よ\n大志を抱け」ってゆーじゃん。\n男には夢が必要なんだ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "04-3"
+  ],
+  "scripts": {
+   "8007A3BC": "f904030efe0efe0bfefdff"
+  },
+  "records": "22000300",
+  "refs": [
+   "8007A514"
+  ]
+ },
+ {
+  "id": "8007A3C8",
+  "scene": "after the match: Kazumi has beaten Giant-kun",
+  "speaker": "Kazumi",
+  "jp": "さーガンガンいってみよー。\n写真集がかかってんだ。\n今の俺は一味違うぜ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "05-4"
+  ],
+  "scripts": {
+   "8007A3D0": "f905040dfe0cfe0bfefdff"
+  },
+  "records": "22060300",
+  "refs": [
+   "8007A51C"
+  ]
+ },
+ {
+  "id": "8007A3DC",
+  "scene": "after the match: Kazumi has beaten Hanako-san",
+  "speaker": "Kazumi",
+  "jp": "花子さーんっっ！\nまた来まーすっ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2],
+  "voice": [
+   "0D-5"
+  ],
+  "scripts": {
+   "8007A3E4": "f90d0508fe08fefdff"
+  },
+  "records": "23000200",
+  "refs": [
+   "8007A524"
+  ]
+ },
+ {
+  "id": "8007A3F0",
+  "scene": "after the match: Kazumi has beaten Red Mantle",
+  "speaker": "Kazumi",
+  "jp": "恐るべし、赤マント仮面。だが\n花子さんを想う俺の♥の方が、\n赤く燃えてたようだな。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "！",
+  "boxes": [3],
+  "voice": [
+   "04-4"
+  ],
+  "scripts": {
+   "8007A3FC": "f904040efe0efe0bfefdff"
+  },
+  "records": "25000300 fc000901",
+  "refs": [
+   "8007A52C"
+  ]
+ },
+ {
+  "id": "8007A408",
+  "scene": "after the match: Kazumi has beaten Blue Hanten Nee-san",
+  "speaker": "Kazumi",
+  "jp": "兄妹そろって強敵だったな。\nでも俺にとっちゃ、赤も青も\nお呼びじゃないのさ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "06-C"
+  ],
+  "scripts": {
+   "8007A410": "f9060c0dfe0dfe0afefdff"
+  },
+  "records": "250b0300",
+  "refs": [
+   "8007A534"
+  ]
+ },
+ {
+  "id": "8007A41C",
+  "scene": "after the match: Kazumi has beaten Haruto",
+  "speaker": "Kazumi",
+  "jp": "残念だったな会長。会長は聖徒\n会の良心なんだから、脱会なん\nて言わずに続けてくれよ。なっ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "03-5"
+  ],
+  "scripts": {
+   "8007A424": "f903050efe0efe0efefdff"
+  },
+  "records": "26000300",
+  "refs": [
+   "8007A53C"
+  ]
+ },
+ {
+  "id": "8007A430",
+  "scene": "after the match: Kazumi has beaten Mutsuki",
+  "speaker": "Kazumi",
+  "jp": "さらばだ朝比奈君っっ！\n俺に勝とうなんて思ったのが\n運のツキだったな。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "07-8"
+  ],
+  "scripts": {
+   "8007A438": "f907080bfe0dfe09fefdff"
+  },
+  "records": "27000300",
+  "refs": [
+   "8007A544"
+  ]
+ },
+ {
+  "id": "8007A444",
+  "scene": "after the match: Kazumi has beaten Treasury Committee",
+  "speaker": "Kazumi",
+  "jp": "みんなまとめてゴクロウサン！\n管理職は、ひきぎわが肝心。\n潔くあきらめといてんかー。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "04-9"
+  ],
+  "scripts": {
+   "8007A44C": "f904090efe0dfe0dfefdff"
+  },
+  "records": "28080300",
+  "refs": [
+   "8007A54C"
+  ]
+ },
+ {
+  "id": "8007A458",
+  "scene": "after the match: Kazumi has beaten Yamiko",
+  "speaker": "Kazumi",
+  "jp": "ひゅーっアブネエ、アブネエ。\nところで、太郎さんって誰？\nまっ！いっか。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "04-A"
+  ],
+  "scripts": {
+   "8007A460": "f9040a0efe0dfe07fefdff"
+  },
+  "records": "230b0300",
+  "refs": [
+   "8007A554"
+  ]
+ }
+]

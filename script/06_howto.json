@@ -1,0 +1,771 @@
+[
+ {
+  "id": "8007BE78",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "こんにちは。はじめまして。\nこのデモでは二宮尊徳像、\nつまり僕が・・・\nこのゲームの基本的な遊び方を\n説明させていただきます。\nよく見ておぼえて下さいね。\nこのゲームではプレイヤーが\n操作できるのは、主に\nキャッチャーだけなんです。\nキャッチャーというのは\n金色の円の中にいる\n十字形の物体のこと。\n青い円は、そのキャッチャーの\n行動範囲を示しています。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007BE80": "0dfe0cfe08fef8f70efe0cfe0dfef8f70dfe0afe0dfef8f70bfe09fe0afef8f70efe0cfef8f7fb020efe0efe0afef8f7ff"
+  },
+  "records": "41000e00",
+  "refs": [
+   "80048E0C"
+  ]
+ },
+ {
+  "id": "800654C4",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "キャッチャーは基本的にコント\nローラの方向キーで上下左右に\n動くことができます。",
+  "en": "",
+  "notes": "goes on from 8007BE78",
+  "hint": "goes on from 8007BE78",
+  "boxes": [3],
+  "voice": [],
+  "scripts": {},
+  "records": "42000300",
+  "refs": [
+   "800654EC"
+  ]
+ },
+ {
+  "id": "8007BEB4",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "そして、キャッチャー自身は\n時計回りと反時計回りに、\n右回転・左回転できます。\nこれを自転っていいます。\nキャッチャーの自転には、その\nそばにくっついているボールも\n同時に回転します。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 1, 3],
+  "voice": [],
+  "scripts": {
+   "8007BEBC": "0dfe0cfe0cfef8f70cfef8f70efe0efe09fef8f7ff"
+  },
+  "records": "42030700",
+  "refs": [
+   "80048E40"
+  ]
+ },
+ {
+  "id": "8007BED4",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "ボールはリングロープと\n呼ばれる金色の円の外側から\n登場します。\nボールは同じ色が４つ以上\n並ぶと消えるんです。\nナナメ以外なら、タテ・ヨコ\nどう並んでもかまいません。\nちなみに緑ボールが点滅して\nいるのは、あと１つで４つ並ぶ\nリーチ状態だからなんです。\nキャッチャーを操作して\n登場するボールをうまく\n重ねていきましょう。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 2, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007BEE0": "0bfe0dfe06fef8f70cfe0afef8f70dfe0dfef8f70dfe0efe0dfef8f70bfe0bfe0afef8f7ff"
+  },
+  "records": "420a0500 43000805",
+  "refs": [
+   "80048E74"
+  ]
+ },
+ {
+  "id": "8007BF08",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "キャッチャーのそばにくっつい\nているボールよりも大きいもの\nは聖徒会バッジです。\nバッジと同じ色のボールを３つ\n並べると、\nバッジははじけて消えます。\n最終的にキャッチャーまわりの\nバッジを全て消せば、\nステージ・クリアです。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007BF14": "0efe0efe0afef8f70efe05fe0dfef8f70efe0afe0bfef8f7ff"
+  },
+  "records": "43080600 44000306",
+  "refs": [
+   "80048EA8"
+  ]
+ },
+ {
+  "id": "8007BF30",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "注意点として、キャッチャーは\nボールを重ねるごとに、\n中心に追いやられていきます。\n青い円がせばまっていくのは、\nキャッチャーの動ける範囲が限\nられていくことを示してます。\nあまりボールを無理に、\n重ねないようにしましょう。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007BF38": "0efe0bfe0efef8f70efe0efe0efef8f70bfe0dfef8f7ff"
+  },
+  "records": "44030800",
+  "refs": [
+   "80048EDC"
+  ]
+ },
+ {
+  "id": "8007BF50",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "ボールはキャッチャーをとおり\nすぎても、またリングロープの\n同じところから再登場します。\nキャッチャーに重ねないと\n次のボールは登場しません。\n制限時間内で、ゆっくり考えて\nいきましょう。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 2],
+  "voice": [],
+  "scripts": {
+   "8007BF5C": "0efe0efe0efef8f70cfe0dfef8f70efe07fef8f7ff"
+  },
+  "records": "440b0500 45000205",
+  "refs": [
+   "80048F10"
+  ]
+ },
+ {
+  "id": "8007BF74",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "ボールを重ねすぎると、\nキャッチャーは中心より\n動けなくなります。\nボールがリングロープに\nひっかかると、プレイ回数の\nストックが１つ減ります。\nプレイ回数のストックが\n０になった時点で、基本的に\nゲーム・オーバーです。\nしかし、最大３回まで\nコンティニューすることが\nできますよ。\nプレイ回数のストックも\n１０万点で１つ増えます。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007BF80": "0bfe0bfe09fef8f70bfe0dfe0cfef8f70bfe0dfe0bfef8f70efe0cfe06fef8f70bfe0cfef8f7ff"
+  },
+  "records": "45020600 57030806",
+  "refs": [
+   "80048F44"
+  ]
+ },
+ {
+  "id": "8007BFA8",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "このゲームでは赤青黄緑の\nボールの他に、紫と灰色のが\n登場する場合があります。\n紫は普通のボールと消し方は\n全く同じです。\nだけど灰色は４つ以上並んでも\n消えません。灰色は他の\nボールが並んで消えるとき、\nとなりあっていないと消えない\nんです。注意して下さいね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007BFB4": "0cfe0dfe0cfef8f70dfe07fef8f70efe0bfe0dfef8f70efe0dfef8f7ff"
+  },
+  "records": "45080800 46000208",
+  "refs": [
+   "80048F78"
+  ]
+ },
+ {
+  "id": "8007BFD4",
+  "scene": "how-to demo A, the basics",
+  "speaker": "Nino-kun",
+  "jp": "キャッチャーのそばに登場する\n聖徒会バッジには、ニセモノが\nまじっている場合があります。\nプレイヤーはその中から\n本物の聖徒会バッジを見つけ\nなければなりません。\n本物の聖徒会バッジを７つ\n集めれば、どんな願いも\nかなうといいます。\nそれではけんとうを\nいのってます。\nがんばって下さいね！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007BFDC": "0efe0efe0efef8f70bfe0dfe0afef8f70cfe0bfe09fef8f709fe07fe0afef8f7ff"
+  },
+  "records": "46020c00",
+  "refs": [
+   "80048FAC"
+  ]
+ },
+ {
+  "id": "8007C038",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "はじめまして。私は\n保健室の鏡の中の鏡子です。\nどうかお見知りおきを。\nこのゲームの一番むずかしい\n力場についてせんえつながら\n説明させていただきます。\nこのゲームではプレイヤーが\nキャッチャーを操作して\nボールを重ねていきますが、\nボールは必ずスキマをうめて\n重なっていくんです。\nまず、ボールがリングロープの\n上から登場しますわ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 2, 2],
+  "voice": [],
+  "scripts": {
+   "8007C040": "09fe0dfe0bfef8f70dfe0efe0cfef8f70dfe0bfe0dfef8f70dfe0afef8f70efe0afef8f7ff"
+  },
+  "records": "47000d00",
+  "refs": [
+   "800495F8"
+  ]
+ },
+ {
+  "id": "8007C068",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "ボールは同じ色が４つ以上\n重なると消えてしまいます。\nふふっキレイですね。\nここまではお分かりですか？\nでは、続けますね。\nボールは今まで進んできた方向\nに、必ずスキマをうめて\n重なるんです。\nちなみに、ボールが重なり\n終わるまで、次のボールは\n登場しません。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C074": "0cfe0dfe0afef8f70dfe09fef8f70efe0bfe07fef8f70cfe0cfe07fef8f7ff"
+  },
+  "records": "470d0300 48000803",
+  "refs": [
+   "8004962C"
+  ]
+ },
+ {
+  "id": "8007C094",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "さあ！次にいきましょう。\nまず、同じようにボールが登場\nします。そしてまた同じ色の\nボールが４つ消えますよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1, 3],
+  "voice": [],
+  "scripts": {
+   "8007C09C": "0cfef8f70efe0dfe0cfef8f7ff"
+  },
+  "records": "48080400",
+  "refs": [
+   "80049660"
+  ]
+ },
+ {
+  "id": "8007C0AC",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "そしてまた、スキマができる。\nそのスキマをうめるように\nボールが重なるのは、さっきと\nいっしょですね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1, 3],
+  "voice": [],
+  "scripts": {
+   "8007C0B4": "0efef8f70cfe0efe08fef8f7ff"
+  },
+  "records": "480c0400",
+  "refs": [
+   "80049694"
+  ]
+ },
+ {
+  "id": "8007C0C4",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "だけど、ボールとキャッチャー\nの間には変なスキマが生まれて\nいます。お分かりですよね？\n登場したボールは、キャッチャ\nーに対してまず、その進行方向\nに向かって重なります。\nしかし、その変なスキマを\nうめるためには\nさらに重ならなきゃダメです。\nボールは次にキャッチャーの\n中心から、上下左右にのびる\n十字線に向かって重なります。\nつまり、キャッチャーに\nボールが重なる段階は最大\n２段階あるわけなんです。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C0CC": "0efe0efe0dfef8f70efe0efe0bfef8f70cfe07fe0efef8f70dfe0dfe0efef8f70bfe0cfe0cfef8f7ff"
+  },
+  "records": "49000f00",
+  "refs": [
+   "800496C8"
+  ]
+ },
+ {
+  "id": "8007C0F8",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "もう一度やりますよ。今度は\nボールが下から来ますわ。\n下から来ても理屈は同じです。\n同じ色のボールが４つ消えて、\nあいたスキマをボールは\n進行方向に向かってうめる。\nそして・・・\nキャッチャーの中心からの\n十字線に向かって、さらに\n重なっていくんです。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 2, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C100": "0dfe0cfef8f70efe0efef8f70bfe0dfe06fef8f70cfe0cfe0afef8f7ff"
+  },
+  "records": "4a000a00",
+  "refs": [
+   "800496FC"
+  ]
+ },
+ {
+  "id": "8007C120",
+  "scene": "how-to demo B, force",
+  "speaker": "Kagamiko",
+  "jp": "基本的なコトはこれだけです。\n登場したボールはその進行方向\nに重なり、次はキャッチャーの\n十字線に向かって重なります。\n覚えるには少しコツが必要かも\n知れませんね。\nだけど私にできたものが、\nあなたにできないはずはありま\nせんわ。がんばって下さいね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1, 3, 2, 3],
+  "voice": [],
+  "scripts": {
+   "8007C12C": "0efef8f70efe0efe0efef8f70efe07fef8f70cfe0efe0efef8f7ff"
+  },
+  "records": "4a0a0600 4b000306",
+  "refs": [
+   "80049730"
+  ]
+ },
+ {
+  "id": "8007C198",
+  "scene": "how-to demo C, items",
+  "speaker": "Hanako-san",
+  "jp": "「は・な・こ」って呼んで♥\nうふっ！こんにちは。\n私はトイレの花子です。\nこのゲームに登場するアイテム\nについて説明するわね。\nこのゲームではボールを消すと\nその数が、ボールの色に関係\nなくカウントされていくのよ。\nアイテムは、そのカウント数に\nよってボタン操作で登場させる\nことができるようになるの。\nアイテムは全部で３種類。\n黒水晶・三角水晶・金水晶よ。\n順番に説明するわね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "！",
+  "boxes": [3, 2, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C1B0": "0dfe0afe0bfef8f70efe0bfef8f70efe0dfe0efef8f70efe0efe0dfef8f70cfe0efe0afef8f7fb010efe0cfe09fef8f70dfe0efe08fef8f7ff"
+  },
+  "records": "4b030500 fc000c00 4c0b0305 4d000308 4d09030b",
+  "refs": [
+   "80049940"
+  ]
+ },
+ {
+  "id": "800654DC",
+  "scene": "how-to demo C, items",
+  "speaker": "Hanako-san",
+  "jp": "まずは黒水晶よ。これは普通の\nボールにくらべて大きくて\nそのうえ重いのよ。\n黒水晶はボールに重なると、\n色の区別なくまわりのボールを\n消してくれるの。",
+  "en": "",
+  "notes": "goes on from 8007C198",
+  "hint": "goes on from 8007C198",
+  "boxes": [3, 3],
+  "voice": [],
+  "scripts": {},
+  "records": "4b080600",
+  "refs": [
+   "800654E8"
+  ]
+ },
+ {
+  "id": "8007C1EC",
+  "scene": "how-to demo C, items",
+  "speaker": "Hanako-san",
+  "jp": "次は三角水晶よ。\nこれは黒水晶と特徴は\nほとんど同じ。\n三角水晶はボールに重なると、\n色の区別なくボールを\n消してくれるわ。\nちょっと威力が少ないのが\n難点だけどね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007C1F4": "08fe0afe07fef8f70efe0afe08fef8f70cfe07fef8f7ff"
+  },
+  "records": "4c000800",
+  "refs": [
+   "80049974"
+  ]
+ },
+ {
+  "id": "8007C20C",
+  "scene": "how-to demo C, items",
+  "speaker": "Hanako-san",
+  "jp": "最後に金水晶よ。金水晶は\nうまく使えば、ボールを\n大量に消すことができるわ。\n金水晶は、その進行方向に\n対して正面にいるボールに\n重なると・・・\nボールの色を探知して\nその色のボールを画面上から\n全て消してしまうのよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C218": "0cfe0bfe0dfef8f70cfe0cfe07fef8f70afe0dfe0bfef8f7ff"
+  },
+  "records": "4c080300 4d030603",
+  "refs": [
+   "800499A8"
+  ]
+ },
+ {
+  "id": "8007C234",
+  "scene": "how-to demo C, items",
+  "speaker": "Hanako-san",
+  "jp": "３種類のアイテムは\nボールを消したカウント数で\nどれが使えるか決まるわ。\n３０個消すと三角水晶、\n６０個消すと黒水晶。そして\n９０個以上消すと金水晶よ。\nボールを３０個単位で\n消すことによって、アイテムが\nパワー・アップする仕組みよ。\nだけどアイテムは\n次ステージには持ちこすことは\nできないから注意してね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C240": "09fe0dfe0cfef8f70bfe0dfe0dfef8f70afe0efe0efef8f708fe0efe0cfef8f7ff"
+  },
+  "records": "56050900 57000309",
+  "refs": [
+   "800499DC"
+  ]
+ },
+ {
+  "id": "8007C2C4",
+  "scene": "how-to demo D, techniques",
+  "speaker": "Nino-kun",
+  "jp": "また会えましたね。今度は\nこのゲーム内で使える\nちょっとした小技を教えます。\nまずはカコミ技。\nこの技はその名のとおりボール\nをかこんで消す技です。\nやってきたボールの色が直接\n４つ並ばなくても、十字に\nかこめば真ん中のボールの\n色が変化して、その結果\nまとめて５つボールを消すこと\nができるんです。\n大量にボールを消すことは\n無理ですが、コツさえつかめば\n便利です。よく見てて下さい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C2D0": "0cfe0afe0efef8f708fe0efe0bfef8f70dfe0cfe0cfef8f70bfe0efe08fef8f70cfe0efe0efef8f7ff"
+  },
+  "records": "4d0c0300 4e000c03",
+  "refs": [
+   "80049B60"
+  ]
+ },
+ {
+  "id": "8007C2FC",
+  "scene": "how-to demo D, techniques",
+  "speaker": "Nino-kun",
+  "jp": "次はクロス技。カコミ技と\n似てるけど、こちらはボールを\n大量に消すことができますよ。\nボールを今度はきちんと十字に\n並べるんです。\nそうすれば十字に並んだボール\nと、そのまわりも一気に消えて\nいくんです。\nすごい技でしょ。でもなかなか\nむずかしいですから、練習して\nみて下さいね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C308": "0cfe0efe0efef8f70efe07fef8f70efe0efe06fef8f70efe0efe07fef8f7ff"
+  },
+  "records": "4e0c0300 4f000803",
+  "refs": [
+   "80049B94"
+  ]
+ },
+ {
+  "id": "8007C328",
+  "scene": "how-to demo D, techniques",
+  "speaker": "Nino-kun",
+  "jp": "カコミ技とクロス技、どちらも\n活用しだいで大量にボールを\n消すことができますよ。\nＬ１ボタンかＬ２ボタンを\n押すと、ボールのスピードを\n早くすることもできます。\nボールの登場に対するとっさの\n判断が大事です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007C330": "0efe0dfe0bfef8f70cfe0dfe0cfef8f70efe08fef8f7ff"
+  },
+  "records": "4f080800",
+  "refs": [
+   "80049BC8"
+  ]
+ },
+ {
+  "id": "8007C614",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "またお会いしましたね。\n今度は連鎖について説明させて\nいただくことにしましょうか。\n連鎖とは、登場したボールが\n４つ以上並んで消えたときに\nできたスキマを・・・\n残ったボールがうめようとして\n重なり、重なったことでまた\nボールが消えるコトですわ。\nつまり連鎖とはボールが消えた\n後に、キャッチャーに重なる\nアクションが必ず起こり、\nそしてさらにその後、ボールが\n消えなければ、それを\n連鎖とは呼ばないんです。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C61C": "0bfe0efe0efef8f70dfe0dfe0afef8f70efe0dfe0dfef8f70efe0dfe0cfef8f70efe0afe0cfef8f7fb030efe0efe0dfef8f70dfe0dfe0dfef8f7ff"
+  },
+  "records": "50000f00",
+  "refs": [
+   "8004A1AC"
+  ]
+ },
+ {
+  "id": "800654CC",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "アクションがない場合はたとえ\nボールが次々と消えていても、\nそれは連鎖とは呼びません。\nそれは同時消しと言います。\n違いを教えてあげましょう。\nまずは連鎖（１連鎖）です。",
+  "en": "",
+  "notes": "goes on from 8007C614",
+  "hint": "goes on from 8007C614",
+  "boxes": [3, 3],
+  "voice": [],
+  "scripts": {},
+  "records": "51000600",
+  "refs": [
+   "800654F0"
+  ]
+ },
+ {
+  "id": "8007C658",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "次は同時消しです。\nさきほどの連鎖との違いに\n気をつけて下さいね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [],
+  "scripts": {
+   "8007C660": "09fe0cfe0afef8f7ff"
+  },
+  "records": "51060300",
+  "refs": [
+   "8004A1E0"
+  ]
+ },
+ {
+  "id": "8007C66C",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "連鎖と同時消しの違いが\nお分かりになりました？\nでは、連鎖をもう一度。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [],
+  "scripts": {
+   "8007C674": "0bfe0bfe0bfef8f7ff"
+  },
+  "records": "51090300",
+  "refs": [
+   "8004A214"
+  ]
+ },
+ {
+  "id": "8007C680",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "次は２連鎖です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [],
+  "scripts": {
+   "8007C688": "08fef8f7ff"
+  },
+  "records": "510c0100",
+  "refs": [
+   "8004A248"
+  ]
+ },
+ {
+  "id": "8007C690",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "今度は３連鎖です。いよいよ\nむずかしくなってきましたね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2],
+  "voice": [],
+  "scripts": {
+   "8007C698": "0dfe0efef8f7ff"
+  },
+  "records": "510d0200",
+  "refs": [
+   "8004A27C"
+  ]
+ },
+ {
+  "id": "8007C6A0",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "４連鎖です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [],
+  "scripts": {
+   "8007C6A8": "06fef8f7ff"
+  },
+  "records": "52000100",
+  "refs": [
+   "8004A2B0"
+  ]
+ },
+ {
+  "id": "8007C6B0",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "５連鎖です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [],
+  "scripts": {
+   "8007C6B8": "06fef8f7ff"
+  },
+  "records": "52010100",
+  "refs": [
+   "8004A2E4"
+  ]
+ },
+ {
+  "id": "8007C6C0",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "６連鎖です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [],
+  "scripts": {
+   "8007C6C8": "06fef8f7ff"
+  },
+  "records": "52020100",
+  "refs": [
+   "8004A318"
+  ]
+ },
+ {
+  "id": "8007C6D0",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "７連鎖です。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [],
+  "scripts": {
+   "8007C6D8": "06fef8f7ff"
+  },
+  "records": "52030100",
+  "refs": [
+   "8004A34C"
+  ]
+ },
+ {
+  "id": "8007C6E0",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "８連鎖です。ここまでは\nさすがに私でも無理ですわ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2],
+  "voice": [],
+  "scripts": {
+   "8007C6E8": "0bfe0dfef8f7ff"
+  },
+  "records": "52040200",
+  "refs": [
+   "8004A380"
+  ]
+ },
+ {
+  "id": "8007C6F0",
+  "scene": "how-to demo E, chains",
+  "speaker": "Kagamiko",
+  "jp": "連鎖って面白いですわね。\nあなたも何連鎖までできるか\nいろいろ試してみて下さいね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [],
+  "scripts": {
+   "8007C6F8": "0cfe0dfe0efef8f7ff"
+  },
+  "records": "52060300",
+  "refs": [
+   "8004A3B4"
+  ]
+ },
+ {
+  "id": "8007C7D8",
+  "scene": "how-to demo F, 2P mode",
+  "speaker": "Hanako-san",
+  "jp": "うふっまた会えたわね。\n今度は２Ｐモードについて\n教えて・あ・げ・る♥\n２Ｐモードというのは\nコンピュータか、もう一人の\nプレイヤーと対戦するモード。\nルールはキャッチャーに重なる\nボールをリングロープに、先に\nひっかけた方が負け。\n２Ｐモードでは聖徒会バッジが\n登場しないし、時間制限も\n無いわ。\nつまり、どちらかがミスする\nまでゲームは続くのよ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "！",
+  "boxes": [3, 3, 3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007C7E8": "0bfe0cfe0afef8f70afe0dfe0efef8f70efe0efe0afef8f70efe0cfe04fef8f70dfe0bfef8f7fb040dfe0dfe05fef8f70dfe0cfef8f70dfe0dfe09fef8f7ff"
+  },
+  "records": "52090600 53000806 fc000902",
+  "refs": [
+   "8004A9A4"
+  ]
+ },
+ {
+  "id": "800654D4",
+  "scene": "how-to demo F, 2P mode",
+  "speaker": "Hanako-san",
+  "jp": "そして２Ｐモードでは相手に\n灰色ボールを送りこむことが\nできるの。\n送りこむ方法は２つ。１つは\n２０個ボールを消すこと。\n色に関係なくボールを２０個\n消すと、相手に４個ボールを\n送ることになるわ。",
+  "en": "",
+  "notes": "goes on from 8007C7D8",
+  "hint": "goes on from 8007C7D8",
+  "boxes": [3, 2, 3],
+  "voice": [],
+  "scripts": {},
+  "records": "53080800",
+  "refs": [
+   "800654F4"
+  ]
+ },
+ {
+  "id": "8007C828",
+  "scene": "how-to demo F, 2P mode",
+  "speaker": "Hanako-san",
+  "jp": "相手にボールを送るもう１つの\n方法は、連鎖することよ。\nプレイヤーが連鎖をするたび、\nボール４個分がその連鎖の数に\nかけられていくわ。\nつまり２連鎖なら、かける４で\n８個。３連鎖でも、かける４で\n１２個ってこと。\nやってみるわね。\nまずは２連鎖よ。灰色ボールの\n数を見ててね。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C830": "0efe0cfef8f70efe0efe09fef8f70efe0efe08fef8f708fe0efe07fef8f7ff"
+  },
+  "records": "54000b00",
+  "refs": [
+   "8004A9D8"
+  ]
+ },
+ {
+  "id": "8007C850",
+  "scene": "how-to demo F, 2P mode",
+  "speaker": "Hanako-san",
+  "jp": "次は３連鎖。灰色ボールは\n１２個よ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2],
+  "voice": [],
+  "scripts": {
+   "8007C858": "0cfe05fef8f7ff"
+  },
+  "records": "540b0200",
+  "refs": [
+   "8004AA0C"
+  ]
+ },
+ {
+  "id": "8007C860",
+  "scene": "how-to demo F, 2P mode",
+  "speaker": "Hanako-san",
+  "jp": "ちなみに連鎖する間にも２０個\nボールを消すと、４個プラス\nされているわ。\n５連鎖すると、かける４で\n２０個送ることができるけど、\nさらに４個プラスして・・・\n合計２４個相手に送りつける\nことができるわ。どう？\nすごいでしょ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [],
+  "scripts": {
+   "8007C86C": "0efe0dfe07fef8f70cfe0efe0dfef8f70dfe0bfe07fef8f7ff"
+  },
+  "records": "540d0300 55000603",
+  "refs": [
+   "8004AA40"
+  ]
+ },
+ {
+  "id": "8007C888",
+  "scene": "how-to demo F, 2P mode",
+  "speaker": "Hanako-san",
+  "jp": "２Ｐモードはどんどんボールを\n送りこんで、相手のミスを\n狙うゲームなの。\n３回勝負のうち２回先に勝てば\nゲーム終了。\nＴＲＹ・ＡＧＡＩＮ？と\n聞かれた時、ＹＥＳを選ぶと\n同じ条件でもう３回勝負よ。\nプレイヤー・キャラとレベルを\n選ぶことで、対戦の条件も\n変えることができるわ。\nぜひ私を選んでプレイしてみて\nね♥それじゃ、がんばって！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "。",
+  "boxes": [3, 2, 3, 3, 2],
+  "voice": [],
+  "scripts": {
+   "8007C898": "0efe0cfe08fef8f70efe06fef8f70bfe0dfe0dfef8f70efe0cfe0bfef8f70efe0dfef8f7ff"
+  },
+  "records": "55060800 56000508 fc00010c",
+  "refs": [
+   "8004AA74"
+  ]
+ }
+]

@@ -1,0 +1,529 @@
+[
+ {
+  "id": "8007A714",
+  "scene": "all seven badges collected, Haruto's story",
+  "speaker": "Haruto",
+  "jp": "脱会だ・・・。ついにバッジを\n７つ集めたぞ。これでやっと\nおだやかに暮らせるんだ！\nよしっ！じゃあこれを理事長室\nの扉の７つの穴へ・・・。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2],
+  "voice": [
+   "1D-A 1D-9"
+  ],
+  "scripts": {
+   "8007A71C": "f91d0a0efe0efe0cfefdfcf91d090efe0cfefdff"
+  },
+  "records": "0c000500",
+  "refs": [
+   "8007A768"
+  ]
+ },
+ {
+  "id": "8007A730",
+  "scene": "all seven badges collected, Mutsuki's story",
+  "speaker": "Mutsuki",
+  "jp": "ヤッター！ついに全部手に入れ\nたわよっ！睦月えらいっ！\nよく頑張ったわっ！\nよしっ！じゃあ、これを理事長\n室の扉にはめこんで・・・。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2],
+  "voice": [
+   "02-8 08-D"
+  ],
+  "scripts": {
+   "8007A738": "f902080efe0cfe09fefdfcf9080d0efe0dfefdff"
+  },
+  "records": "19030500",
+  "refs": [
+   "8007A770"
+  ]
+ },
+ {
+  "id": "8007A74C",
+  "scene": "all seven badges collected, Kazumi's story",
+  "speaker": "Kazumi",
+  "jp": "やったぜ！バッジを７つ手に\n入れたぞ。これで\n写真集は俺のものだ！\nこれを理事長室の扉の穴へ\nはめこめばいいんだな・・・。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2],
+  "voice": [
+   "06-4 0B-C"
+  ],
+  "scripts": {
+   "8007A754": "f906040dfe08fe0afefdfcf90b0c0cfe0dfefdff"
+  },
+  "records": "2a000500",
+  "refs": [
+   "8007A778"
+  ]
+ },
+ {
+  "id": "8007A788",
+  "scene": "a bright light, Haruto's story",
+  "speaker": "Haruto",
+  "jp": "何だ？！この光はーーーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [
+   "0F-6"
+  ],
+  "scripts": {
+   "8007A790": "f90f060dfefdff"
+  },
+  "records": "0c050100",
+  "refs": [
+   "8007A7C0"
+  ]
+ },
+ {
+  "id": "8007A798",
+  "scene": "a bright light, Mutsuki's story",
+  "speaker": "Mutsuki",
+  "jp": "きゃああっ？！何なの何なの？\nこの光は！\nまぶしいーーーっ！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "08-6"
+  ],
+  "scripts": {
+   "8007A7A0": "f908060efe05fe0afefdff"
+  },
+  "records": "19080300",
+  "refs": [
+   "8007A7C8"
+  ]
+ },
+ {
+  "id": "8007A7AC",
+  "scene": "a bright light, Kazumi's story",
+  "speaker": "Kazumi",
+  "jp": "はいっ？！な、何だよ。おいっ\nこのまぶしい光はーーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2],
+  "voice": [
+   "09-1"
+  ],
+  "scripts": {
+   "8007A7B4": "f909010efe0dfefdff"
+  },
+  "records": "2a050200",
+  "refs": [
+   "8007A7D0"
+  ]
+ },
+ {
+  "id": "8007A818",
+  "scene": "easy ending: looking at the photo a year later, Haruto's story",
+  "speaker": "Haruto",
+  "jp": "・・・あれから１年か。\nなつかしいな。これはみんなで\n撮った記念写真だ。\nあのころ僕は、バッジを集めて\n聖徒会を脱会しようと思ってい\nたんだっけ。\n切羽つまっていたよな。\n僕も・・・。\nそれでも今思えば、真剣にチャ\nレンジしたのはいい経験だった\nと思う。\nあれはあれで、楽しかったし\nまた挑戦してみたいな。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2, 3, 2],
+  "voice": [
+   "02-0 08-8 0D-A 07-7 0B-5"
+  ],
+  "scripts": {
+   "8007A824": "f902000bfe0efe09fefdfcf908080efe0efe06fefdfcf90d0a0bfe06fefdfcf907070efe0efe04fefdfcf90b050dfe0bfefdff"
+  },
+  "records": "0e040b00 100c020b",
+  "refs": [
+   "8007A8D8"
+  ]
+ },
+ {
+  "id": "8007A858",
+  "scene": "easy ending: looking at the photo a year later, Mutsuki's story",
+  "speaker": "Mutsuki",
+  "jp": "・・・あれから１年か。\nなつかしいわね。これはみんな\nで撮った記念写真の１枚だわ。\nそういえばＳ東高にねむる７つ\nのバッジをめぐって、いろんな\nことがあったわね。\nたしか、あたしは那須の別荘・\n美少年付きなんていうささやか\nな願いをかけてたのよねえ。\nまた、あーゆーイベント、\nあるといいんだけどなあ・・・",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 2],
+  "voice": [
+   "02-1 06-0 06-1 0E-D"
+  ],
+  "scripts": {
+   "8007A864": "f902010bfe0efe0efefdfcf906000efe0efe09fefdfcf906010dfe0efe0dfefdfcf90e0d0cfe0efefdff"
+  },
+  "records": "1b0b0300 1c000803",
+  "refs": [
+   "8007A8E0"
+  ]
+ },
+ {
+  "id": "8007A890",
+  "scene": "easy ending: looking at the photo a year later, Kazumi's story",
+  "speaker": "Kazumi",
+  "jp": "おっ！なつかしい写真じゃん。\nこりゃあ１年のころ撮ったヤツ\nだな。\nそういや「バッジを集めて願い\nをかなえてもらおう！」なんつ\nーイベントがあったっけ。\n何だかんだ言って、結構\n楽しかったよなぁ。\n花子さんと、サシで勝負\nしちゃったりしてさぁ♥\nまた、トライしてもいいかな。\n花子さーん♥超愛してる♥",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "。。。",
+  "boxes": [3, 3, 2, 2, 2],
+  "voice": [
+   "07-D 06-5 0C-E 0E-1 08-A"
+  ],
+  "scripts": {
+   "8007A8A4": "f9070d0efe0efe03fefdfcf906050efe0efe0cfefdfcf90c0e0bfe09fefdfcf90e010bfe0bfefdfcf9080a0efe0cfefdff"
+  },
+  "records": "2d030c00 fc000a09 fc00050b fc000b0b",
+  "refs": [
+   "8007A8E8"
+  ]
+ },
+ {
+  "id": "8007A994",
+  "scene": "normal and hard ending: the wish comes true",
+  "speaker": "the Chairman",
+  "jp": "ばんざあーいっ！！\nついに・・・！！ついに\n望みがかなったのぢゃーっ！！\n学校霊すべての望みがっ！！\nいやーこれで便利になるわい！\nなんてすばらしいんぢゃーっ！\n・・・そうだっ！\n写真を撮って・・・\n「あなたも私も知らない世界」\nに投稿しよう！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1, 3, 3, 3],
+  "voice": [
+   "10-A 05-5 04-C 07-F"
+  ],
+  "scripts": {
+   "8007A99C": "f9100a09fefdfcf905050bfe0efe0dfefdfcf9040c0efe0efe08fefdfcf9070f09fe0efe08fefdff"
+  },
+  "records": "0c060a00",
+  "refs": [
+   "8004216C"
+  ]
+ },
+ {
+  "id": "8007A9C4",
+  "scene": "normal and hard ending: what is going on?",
+  "speaker": "the lead",
+  "jp": "・・・ちょっと、どうして？\nこの展開はいったい！\n・・・もしかして理事長は！！",
+  "en": "",
+  "notes": "one page for all three leads, each with their own voice clip: write it so that it fits all three",
+  "hint": "one page for all three leads, each with their own voice clip: write it so that it fits all three",
+  "boxes": [3],
+  "voice": [
+   "05-8",
+   "03-D",
+   "05-A"
+  ],
+  "scripts": {
+   "8007A9CC": "f905080dfe0afe0efefdff",
+   "8007A9D8": "f9030d0dfe0afe0efefdff",
+   "8007A9E4": "f9050a0dfe0afe0efefdff"
+  },
+  "records": "0d000300",
+  "refs": [
+   "800421C0"
+  ]
+ },
+ {
+  "id": "8007AA38",
+  "scene": "hard and normal ending: the Chairman's secret, Haruto's story",
+  "speaker": "the Chairman",
+  "jp": "いかにも！何をかくそうわしは\n初代聖徒会長でもある・・・\n学校霊だったのぢゃーっ！！\nいやーっっ善哉、善哉ーっ！！\nハルト君よくぞわしを乗り越え\nた。さすが現会長よのーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3],
+  "voice": [
+   "01-3 01-1"
+  ],
+  "scripts": {
+   "8007AA40": "f901030efe0dfe0dfefdfcf901010efe0efe0dfefdff"
+  },
+  "records": "0d030600",
+  "refs": [
+   "8007AA9C"
+  ]
+ },
+ {
+  "id": "8007AA58",
+  "scene": "hard and normal ending: the Chairman's secret, Mutsuki's story",
+  "speaker": "the Chairman",
+  "jp": "いかにも！何をかくそうわしは\n初代聖徒会長でもある・・・\n学校霊だったのぢゃーっ！！\nいやーっっ善哉、善哉ーっ！！\nさすがは朝比奈君！長い戦いを\nよくがんばった！感謝するぞ。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3],
+  "voice": [
+   "01-3 00-F"
+  ],
+  "scripts": {
+   "8007AA60": "f901030efe0dfe0dfefdfcf9000f0efe0efe0efefdff"
+  },
+  "records": "1a090600",
+  "refs": [
+   "8007AAA4"
+  ]
+ },
+ {
+  "id": "8007AA78",
+  "scene": "hard and normal ending: the Chairman's secret, Kazumi's story",
+  "speaker": "the Chairman",
+  "jp": "いかにも！何をかくそうわしは\n初代聖徒会長でもある・・・\n学校霊だったのぢゃーっ！！\nいやーっっ善哉、善哉ーっ！！\nでかしたぞ！つらい戦いを\nよくぞここまで勝ち抜いた！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3],
+  "voice": [
+   "01-3 02-3"
+  ],
+  "scripts": {
+   "8007AA84": "f901030efe0dfe0dfefdfcf902030efe0cfe0efefdff"
+  },
+  "records": "2b0d0300 2c000303",
+  "refs": [
+   "8007AAAC"
+  ]
+ },
+ {
+  "id": "8007AAB4",
+  "scene": "hard and normal ending: so much for my wish, Haruto's story",
+  "speaker": "Haruto",
+  "jp": "の・・・望みがかなうって、\n僕の望みじゃなく理事長たちの\n望みのことだったのか。\n聖徒会脱会のために必死で\nがんばったのにーっ！\n全ての苦労が水の泡なんてーっ\nオー・マイ・ゴッド・・・",
+  "en": "",
+  "notes": "the original never types the last line",
+  "hint": "the original never types the last line",
+  "boxes": [3, 3],
+  "voice": [
+   "1D-8 1D-7"
+  ],
+  "scripts": {
+   "8007AABC": "f91d080dfe0efe0bfefdfcf91d070efe0afe0efefdff"
+  },
+  "records": "0d090700",
+  "refs": [
+   "8007AB2C"
+  ]
+ },
+ {
+  "id": "8007AADC",
+  "scene": "hard and normal ending: so much for my wish, Mutsuki's story",
+  "speaker": "Mutsuki",
+  "jp": "の・・・望みがかなうって、\n理事長たちの望みのことだった\nなんて・・・ということは？\nちょっと！！じゃあ那須の\n別荘はどーなるのよ！！\nあたしの完璧な\nリゾート計画があーーーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 2],
+  "voice": [
+   "01-A 0C-A 0B-D"
+  ],
+  "scripts": {
+   "8007AAE4": "f9010a0dfe0efe0dfefdfcf90c0a0cfe0bfefdfcf90b0d07fe0dfefdff"
+  },
+  "records": "1b000700",
+  "refs": [
+   "8007AB34"
+  ]
+ },
+ {
+  "id": "8007AB04",
+  "scene": "hard and normal ending: so much for my wish, Kazumi's story",
+  "speaker": "Kazumi",
+  "jp": "の・・・望みがかなうって、\n学校霊の望みだったのか？！\n「全国よりぬき花子さんプロ\nフィール付き写真集」のために\nがんばったのにーっ！くそーっ\nイバラの道をのり越えてきた\n俺の・・・この苦労は！\nいったい何だったんだあ・・・",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 3],
+  "voice": [
+   "08-5 04-B 03-C"
+  ],
+  "scripts": {
+   "8007AB0C": "f908050dfe0dfefdfcf9040b0dfe0efe0efefdfcf9030c0dfe0bfe0efefdff"
+  },
+  "records": "2c030800",
+  "refs": [
+   "8007AB3C"
+  ]
+ },
+ {
+  "id": "8007ACA4",
+  "scene": "epilogue: a consolation, Haruto's story",
+  "speaker": "the Chairman",
+  "jp": "まあ、そう落ちこむなよ・・・\nふさぎこんでも道は開かんぞ・\n・・。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "03-2"
+  ],
+  "scripts": {
+   "8007ACAC": "f903020efe0efe03fefdff"
+  },
+  "records": "0e000300",
+  "refs": [
+   "8007ACE0"
+  ]
+ },
+ {
+  "id": "8007ACB8",
+  "scene": "epilogue: a consolation, Mutsuki's story",
+  "speaker": "the Chairman",
+  "jp": "まあ、そう落ちこむなよ・・・\nふさぎこんでも道は開かんぞ。\nかわりにイイことを教えよう。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "00-D"
+  ],
+  "scripts": {
+   "8007ACC0": "f9000d0efe0efe0efefdff"
+  },
+  "records": "1b070300",
+  "refs": [
+   "8007ACE8"
+  ]
+ },
+ {
+  "id": "8007ACCC",
+  "scene": "epilogue: a consolation, Kazumi's story",
+  "speaker": "the Chairman",
+  "jp": "まあ、そう落ちこむなよ・・・\nかわりにいいバイトをこっそり\n紹介してやろう。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "03-3"
+  ],
+  "scripts": {
+   "8007ACD4": "f903030efe0efe08fefdff"
+  },
+  "records": "2c0b0300",
+  "refs": [
+   "8007ACF0"
+  ]
+ },
+ {
+  "id": "8007ACF8",
+  "scene": "epilogue: the answer, Haruto's story",
+  "speaker": "Haruto",
+  "jp": "そんなこと言ったって・・・。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [
+   "0F-C"
+  ],
+  "scripts": {
+   "8007AD00": "f90f0c0efefdff"
+  },
+  "records": "0e030100",
+  "refs": [
+   "8007AD2C"
+  ]
+ },
+ {
+  "id": "8007AD08",
+  "scene": "epilogue: the answer, Mutsuki's story",
+  "speaker": "Mutsuki",
+  "jp": "何よ、イイことって・・・？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [1],
+  "voice": [
+   "0F-9"
+  ],
+  "scripts": {
+   "8007AD10": "f90f090dfefdff"
+  },
+  "records": "1b0a0100",
+  "refs": [
+   "8007AD34"
+  ]
+ },
+ {
+  "id": "8007AD18",
+  "scene": "epilogue: the answer, Kazumi's story",
+  "speaker": "Kazumi",
+  "jp": "バイト？いいバイト？\n今度こそおいしい話だろうなあ\n・・・？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3],
+  "voice": [
+   "09-9"
+  ],
+  "scripts": {
+   "8007AD20": "f909090afe0efe04fefdff"
+  },
+  "records": "2d000300",
+  "refs": [
+   "8007AD3C"
+  ]
+ },
+ {
+  "id": "8007AD9C",
+  "scene": "epilogue, Haruto's story",
+  "speaker": "Haruto",
+  "jp": "くそう・・・どうすれば\nこの学校の怪奇現象をしずめ\nられるんだ・・・？\n十字架もお札も、お経も聖水\nだって効きやしない。\nあーもうっ！何でこの学校は\nこんなに異常なんだあっ！！\nこうなったら、もう自力で\n何とかするしかない。\nあのハードなバッジ争奪戦に\n勝ち抜いたんだ。きっと、\nやってやれないことはない。\n負けるもんかーっ！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 2, 2, 3, 1],
+  "voice": [
+   "0B-0 0C-7 09-C 0D-3 08-4 10-2"
+  ],
+  "scripts": {
+   "8007ADA4": "f90b000bfe0dfe09fefdfcf90c070dfe0afefdfcf9090c0dfe0dfefdfcf90d030cfe0afefdfcf908040dfe0cfe0dfefdfcf910020bfefdff"
+  },
+  "records": "0f000d00",
+  "refs": [
+   "8007AE94"
+  ]
+ },
+ {
+  "id": "8007ADDC",
+  "scene": "epilogue, Mutsuki's story",
+  "speaker": "Mutsuki",
+  "jp": "にーのーくぅーーん♥\nアイスコーヒー・プリーズ♥\nうーん。よきかな、よきかな。\n理事長もなかなかツボを心得て\nるじゃない。\n美少年アイドル事ム所御用達の\n会員制プールが、こんな所に\nあるなんて♥大穴場♥\n別荘は手に入らなかったけど、\nこれでよし！・・・として\nあ・げ・ま・しょっ！\nにーのーくぅーん。♥\n次はサンオイルぬってー♥\nやっぱ神様は正直者の味方だわ\nーっ！かしこみ、かしこみー！\nおーっほっほっ！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "！！！！　！",
+  "boxes": [2, 3, 3, 3, 2, 3],
+  "voice": [
+   "0B-3 05-0 01-9 0A-B 0B-4 00-E"
+  ],
+  "scripts": {
+   "8007AE00": "f90b030afe0dfefdfcf905000efe0efe06fefdfcf901090efe0dfe0afefdfcf90a0b0efe0cfe0afefdfcf90b040afe0cfefdfcf9000e0efe0efe09fefdff"
+  },
+  "records": "1c080800 1d000808 fc000900 fc000c01 fc000507 fc000907 fc00090b fc000b0c",
+  "refs": [
+   "8007AE9C"
+  ]
+ },
+ {
+  "id": "8007AE40",
+  "scene": "epilogue, Kazumi's story",
+  "speaker": "Kazumi",
+  "jp": "オーライ、オーライ。\nおい、もっとていねいに\nあつかってくれよ！\n遠くから来ていただいたＳ女子\n商の名前を呼ぶと、校歌を歌う\nという花子さんなんだからな。\n理事長のオカルトグッズ集めは\n超悪趣味だけど、花子さんのト\nイレが増えるのは大歓迎だね。\n全国からこのＳ東高に花子さん\nが集められるなら、写真集より\nいいかも♥\nバイト料も入って２倍にラッキ\nー♥もー和御君、どんどん\n働いちゃいますよー。\n花子さーーーんっ！♥",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "。。　",
+  "boxes": [3, 3, 3, 3, 3, 1],
+  "voice": [
+   "0B-B 05-2 04-5 05-B 03-0 0F-D"
+  ],
+  "scripts": {
+   "8007AE54": "f90b0b0afe0bfe09fefdfcf905020efe0efe0efefdfcf904050efe0efe0efefdfcf9050b0efe0efe05fefdfcf903000efe0cfe0afefdfcf90f0d0afefdff"
+  },
+  "records": "2e001000 fc00040b fc00010d fc00090f",
+  "refs": [
+   "8007AEA4"
+  ]
+ }
+]

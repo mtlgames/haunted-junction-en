@@ -1,0 +1,325 @@
+[
+ {
+  "id": "80078F2D",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "ＣＡＳＴ\n\n北城遥都：\n\n松本保典",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "晴",
+  "scripts": {},
+  "records": "30000100 30010102 30020104 fd000202",
+  "refs": [
+   "80038FB0"
+  ]
+ },
+ {
+  "id": "80078F65",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "朝比奈睦月：\n\n松本梨香",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "30030100 30040102",
+  "refs": [
+   "80039034"
+  ]
+ },
+ {
+  "id": "80078F95",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "龍堂和御：\n\n関　俊彦",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "30050100 30060102",
+  "refs": [
+   "800390BC"
+  ]
+ },
+ {
+  "id": "80078FC5",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "にの君：\n\n小島朋子",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "30070100 30080102",
+  "refs": [
+   "80039144"
+  ]
+ },
+ {
+  "id": "80078FF5",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "鏡子：\n\n根谷美智子",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "30090100 300a0102",
+  "refs": [
+   "800391CC"
+  ]
+ },
+ {
+  "id": "80079025",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "トイレの花子さん：\n\n宇和川恵美",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "300b0100 300c0102",
+  "refs": [
+   "80039254"
+  ]
+ },
+ {
+  "id": "80079055",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "赤マント仮面：\n\n置鮎龍太郎",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "300d0100 300e0102",
+  "refs": [
+   "800392DC"
+  ]
+ },
+ {
+  "id": "80079085",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "青はんてん姐さん：\n\n篠原恵美",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "31000100 31010102",
+  "refs": [
+   "80039364"
+  ]
+ },
+ {
+  "id": "800790B5",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "宝物庫管理委員会：\n\n田中一成",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "31020100 31030102",
+  "refs": [
+   "800393EC"
+  ]
+ },
+ {
+  "id": "800790E5",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "やみ子：\n\n丹下　桜",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "31040100 31050102",
+  "refs": [
+   "80039474"
+  ]
+ },
+ {
+  "id": "80079115",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "理事長：\n\n千葉　繁",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "31060100 31070102",
+  "refs": [
+   "800394FC"
+  ]
+ },
+ {
+  "id": "80079175",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "開発\n\n株式会社\nＣ・Ｐ・ブレイン",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "00000100 00010202",
+  "refs": [
+   "80039584"
+  ]
+ },
+ {
+  "id": "800791A5",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "エグゼクティヴ・\nプロデューサー\n\n清水　始\n\n\nプロデューサー\n\n鈴木　力",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "00030200 00050103 00040106 00060108",
+  "refs": [
+   "8003960C"
+  ]
+ },
+ {
+  "id": "800791DD",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "開発統括\n\n竹森得泰\n\n\nディレクター\n\n橋本茂徳\n\n安藤　誠",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "00070100 00080102 00090105 000a0107 000b0109",
+  "refs": [
+   "8003965C"
+  ]
+ },
+ {
+  "id": "80079249",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "メイン・プログラム\n\n岡田弘幸",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "000c0100 000d0102",
+  "refs": [
+   "800396AC"
+  ]
+ },
+ {
+  "id": "80079279",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "グラフィック・\nデザイン\n\n堀越　衛\n\n田辺七恵\n\n林委千夫",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "01000200 01030105 01020107 02090103",
+  "refs": [
+   "800396FC"
+  ]
+ },
+ {
+  "id": "800792B1",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "録音スタジオ\n\nアバコ・\nクリエイティブ\nスタジオ\n\n\n音響制作\n\nアーツプロ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "020a0100 020b0302 020e0107 020f0109",
+  "refs": [
+   "8003974C"
+  ]
+ },
+ {
+  "id": "80079319",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "録音ディレクター\n\n溝口　綾",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "58000100 58010102",
+  "refs": [
+   "8003979C"
+  ]
+ },
+ {
+  "id": "80079355",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "パズル原案・企画監修\n\n　　　遊山直奇",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "01040100 01050102",
+  "refs": [
+   "800397EC"
+  ]
+ },
+ {
+  "id": "80079385",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "ＳＯＵＮＤ\nＤＩＲＥＣＴ\n＆ＣＯＭＰＯＳＥ\n\n浜田弘之\n（Ｔ’ｓＭｕｓｉｃ）\n\n\nキャラクター原画\n\nいちお",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "02000300 02030204 02050108 0206010a",
+  "refs": [
+   "8003983C"
+  ]
+ },
+ {
+  "id": "800793C9",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "スペシャル・サンクス\n\n有里紅良\n\n\n\n\n\n　　　　　　　編集部\n石川順恵\n波多野貴康\n\nスタジオ・サンボ",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "01060100 01070102 01080308 010b010c",
+  "refs": [
+   "8003988C"
+  ]
+ },
+ {
+  "id": "8007940D",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "原作・夢来鳥ねむ\n\n「ＨＡＵＮＴＥＤ\n　じゃんくしょん」\n\n\n\n\n\n連載",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "010c0100 010d0202 010f0109",
+  "refs": [
+   "800398DC"
+  ]
+ },
+ {
+  "id": "80079441",
+  "scene": "credits",
+  "speaker": "credits",
+  "jp": "制作・著作\n\nメディアワークス",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "scripts": {},
+  "records": "02070100 02080102",
+  "refs": [
+   "8003993C"
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "80078BF8",
+  "scene": "Haruto's story begins",
+  "speaker": "Haruto",
+  "jp": "すべての望みがかなうバッジが\nこのＳ東高校にあるなんて。\n神よ、心から感謝します。\nバッジを持っているメンバーは\n簡単に渡してくれそうも\nないけど、\nあきらめるわけには\nいかないんだ。\n７つのバッジを手にして、\n今度こそ理事長に「辞任状」を\n受け取ってもらうぞ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2, 3],
+  "voice": [
+   "1D-B 0B-A 10-D 08-3"
+  ],
+  "scripts": {
+   "80078C08": "f91d0b0efe0dfe0cfefdfcf90b0a0efe0bfe05fefdfcf9100d09fe07fefdfcf908030cfe0efe0afefdff"
+  },
+  "records": "06000600 06060308 250e0206",
+  "refs": [
+   "80078CA8"
+  ]
+ },
+ {
+  "id": "80078C34",
+  "scene": "Mutsuki's story begins",
+  "speaker": "Mutsuki",
+  "jp": "すべての望みがかなうバッジな\nんて、まるでこの朝比奈睦月の\nためにあるようなお宝よね。\n待っていて美少年たち。すぐに\n７つ集めてリゾート・パラダイ\nスＩＮ那須を手に入れるわ。\nＳ東高校ミステリー・スポット\nめぐりなんて、ふふふん！\nちょろいちょろい。\n本気なあたしの実力を\n見せてあげるわ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 2],
+  "voice": [
+   "05-3 04-6 08-C 0E-C"
+  ],
+  "scripts": {
+   "80078C40": "f905030efe0efe0dfefdfcf904060efe0efe0dfefdfcf9080c0efe0dfe09fefdfcf90e0c0afe08fefdff"
+  },
+  "records": "12000900 1e000209",
+  "refs": [
+   "80078CB0"
+  ]
+ },
+ {
+  "id": "80078C6C",
+  "scene": "Kazumi's story begins",
+  "speaker": "Kazumi",
+  "jp": "Ｓ東高校に眠る究極の\nラッキーアイテム・・・。\nすべての望みがかなうバッジは\nこの龍堂和御様がいただいた。\n俺の実力をもってすれば、\nバッジ集めなんて朝飯前だぜ。\n聞いて驚け！俺の望みはな。\n「完全保存版全国よりぬき花子\nさんプロフィール付き写真集」\nそれでは和御くん、\n張り切っていってみよう！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 2, 2, 3, 2],
+  "voice": [
+   "0B-F 0A-7 0B-6 01-5 0D-8"
+  ],
+  "scripts": {
+   "80078C78": "f90b0f0afe0cfefdfcf90a070efe0efefdfcf90b060cfe0efefdfcf901050dfe0efe0efefdfcf90d0809fe0cfefdff"
+  },
+  "records": "1f000900 1f0c0209",
+  "refs": [
+   "80078CB8"
+  ]
+ }
+]

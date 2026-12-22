@@ -12,13 +12,14 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9: xdelta patch against the .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
+- Extract:  `python -X utf8 tools/extract.py --check`  (phase-4 check: `script/` gives the original bytes back; without `--check` it writes missing files, `--force` rewrites all but keeps the English)
 - Recon:    `python -X utf8 tools/recon_check.py` (phase-1 check). Read the script: `tools/pages.py` (dialogue by page), `tools/spawn.py` (menus); all recon tools are listed in `docs/re/README.md`
 
 ## Paths
 - Original disc: `rom/Haunted Junction - Seitokai Badge o Oe! (Japan).cue` + `.bin` (one MODE2/2352 track; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked copy: `work/disc/tree/` + `work/disc/layout.xml` (`dumpsxiso -x work/disc/tree -s work/disc/layout.xml <cue>`).
 - Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (release `qa-2`, https://github.com/mtlgames/pcsx-redux/releases/download/qa-2/pcsx-redux-qa-70bd9f85-win64.zip; gitignored), BIOS `tools/bios/scph5500.bin`. Disc tools: `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Refetch any with the skill's `fetch_emu.py`; versions in `tools/*/SOURCE.txt`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (format set in phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/*.json`, format in `docs/script-format.md`; edit only `en` and `notes`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

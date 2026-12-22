@@ -71,8 +71,9 @@ at 0x80136A10. A box holds three lines.
 | F8, F7 | set a 30-frame timer / count it down, then clear the box |
 | FF | end |
 
-90 pages have a script. **For phase 5: English lines have other lengths, so every script's cell counts must be rewritten.
-For phase 4: F9 pairs each voice clip with its text.**
+132 pages have a script, 135 scripts in all: 90 pages from the tables below, the rest from addresses in code (how-to demos,
+Hanako's call, wish 1 and 2; `tools/textmap.py`, page_scripts). Four more pages are drawn by FB. **For phase 5: English lines have other lengths, so every script's cell counts must be rewritten.
+F9 pairs each voice clip with its text** (`voice` in `script/`).
 
 Tables of pairs: talk before a match 0x80078AB8 + (opponent x 3 + lead) x 8 (11 opponents); introduction 0x80078CA8 + lead x
 8; after a win 0x8007A46C + lead x 0x50 + n x 8 (n = 0-9, no Chairman); all badges 0x8007A768, light 0x8007A7C0, photo

@@ -1,0 +1,680 @@
+[
+ {
+  "id": "8007849C",
+  "scene": "before the match: Nino-kun to Haruto",
+  "speaker": "Nino-kun",
+  "jp": "７つ集めれば、すべての望みが\nかなうバッジは二宮尊徳像、\nつまり僕が１つ持っています。\n僕は７つ集めて、\n睦月さんの言うことをきかずに\nすむようにしてもらいます。\nいくら会長さんでも、\nこのバッジはわたせません。\n僕にとっては、最後のチャンス\nかも知れないんですから！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2, 2],
+  "voice": [
+   "03-1 09-A 0D-0 0D-1"
+  ],
+  "scripts": {
+   "800784A8": "f903010efe0dfe0efefdfcf9090a08fe0efe0dfefdfcf90d000afe0dfefdfcf90d010efe0cfefdff"
+  },
+  "records": "20000600 200c0406",
+  "refs": [
+   "80078AB8"
+  ]
+ },
+ {
+  "id": "800784D0",
+  "scene": "before the match: Nino-kun to Mutsuki",
+  "speaker": "Nino-kun",
+  "jp": "７つ集めれば、すべての望みが\nかなうバッジは二宮尊徳像、\nつまり僕が１つ持っています。\n僕は７つ集めて、\n睦月さんの言うことをきかずに\nすむようにしてもらいます。\n睦月さん・・・バッジはわたし\nませんよ。これには僕の明日が\nかかっているんですから！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "03-7 0A-4 03-8"
+  ],
+  "scripts": {
+   "800784DC": "f903070efe0dfe0efefdfcf90a0408fe0efe0dfefdfcf903080efe0efe0cfefdff"
+  },
+  "records": "20000600 20090306",
+  "refs": [
+   "80078AC0"
+  ]
+ },
+ {
+  "id": "80078500",
+  "scene": "before the match: Nino-kun to Kazumi",
+  "speaker": "Nino-kun",
+  "jp": "７つ集めれば、すべての望みが\nかなうバッジは二宮尊徳像、\nつまり僕が１つ持っています。\n僕は７つ集めて、\n睦月さんの言うことをきかずに\nすむようにしてもらいます。\n和御さんには悪いけど、\nバッジをわたすわけには\nいきません！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "03-9 0A-5 0C-0"
+  ],
+  "scripts": {
+   "80078508": "f903090efe0dfe0efefdfcf90a0508fe0efe0dfefdfcf90c000bfe0bfe06fefdff"
+  },
+  "records": "20000900",
+  "refs": [
+   "80078AC8"
+  ]
+ },
+ {
+  "id": "8007852C",
+  "scene": "before the match: Kagamiko to Haruto",
+  "speaker": "Kagamiko",
+  "jp": "私は保健室の鏡の中の「鏡子」\nです。\n会長さんは聖徒会にとって\nなくてはならない大切な人。\n聖徒会をやめるためにバッジを\n集めるなんて・・・そんな\n悲しいこと言わないで下さい。\n申し訳ありませんが、私の\nバッジはお渡しできません。\n私が勝ったら、どうかあきらめ\nて下さい。お願いします！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 2, 3, 2, 2],
+  "voice": [
+   "0B-1 0A-6 05-E 0A-1 0B-2"
+  ],
+  "scripts": {
+   "8007853C": "f90b010efe03fefdfcf90a060dfe0dfefdfcf9050e0efe0cfe0efefdfcf90a010cfe0dfefdfcf90b020efe0cfefdff"
+  },
+  "records": "21030200 07030702 2a0d0209",
+  "refs": [
+   "80078AD0"
+  ]
+ },
+ {
+  "id": "8007856C",
+  "scene": "before the match: Kagamiko to Mutsuki",
+  "speaker": "Kagamiko",
+  "jp": "私は保健室の鏡の中の「鏡子」\nです。\n睦月さん、もともとバッジは\nたくさんの人の幸せのために\nつくられたものです。\nたった一人のために、\n使っていいものではないと\n思います。\nですから私のバッジはお渡し\nできません。\n私が勝ったら、考え直して\nいただきます！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 3, 2, 2],
+  "voice": [
+   "0C-4 06-B 0C-9 0D-4 0D-F"
+  ],
+  "scripts": {
+   "80078580": "f90c040efe03fefdfcf9060b0dfe0dfe0afefdfcf90c090afe0cfe05fefdfcf90d040dfe06fefdfcf90d0f0cfe07fefdff"
+  },
+  "records": "21030200 13000602 2f030208 2a0b020a",
+  "refs": [
+   "80078AD8"
+  ]
+ },
+ {
+  "id": "800785B4",
+  "scene": "before the match: Kagamiko to Kazumi",
+  "speaker": "Kagamiko",
+  "jp": "私は保健室の鏡の中の「鏡子」\nです。\n和御さん、バッジを集めて\n写真集をもらうおつもりだと\nうかがいましたが・・・\nそれは考え直していただけ\nませんでしょうか？\nこのバッジはたくさんの人の\nために使われるべきものだと\n思うんです。\n私のバッジは、\nお渡し出来ませんわ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 2, 3, 2],
+  "voice": [
+   "0C-2 08-9 0E-0 0A-A 0E-8"
+  ],
+  "scripts": {
+   "800785BC": "f90c020efe03fefdfcf908090cfe0dfe0bfefdfcf90e000cfe09fefdfcf90a0a0dfe0dfe06fefdfcf90e0807fe0afefdff"
+  },
+  "records": "21030c00",
+  "refs": [
+   "80078AE0"
+  ]
+ },
+ {
+  "id": "800785F0",
+  "scene": "before the match: Giant-kun to Haruto",
+  "speaker": "Giant-kun",
+  "jp": "・・・・・・・・・・・・・。\n・・・・・・・・・・・・・。\n（バッジをわたすつもりは\nないようだ！）",
+  "en": "",
+  "notes": "",
+  "hint": "he never speaks; the lines in brackets are Haruto's thoughts",
+  "boxes": [1, 1, 2],
+  "voice": [],
+  "scripts": {
+   "80078600": "0efefdfc0efefdfc0cfe07fefdff"
+  },
+  "records": "22030100 22030101 070a0202",
+  "refs": [
+   "80078AE8"
+  ]
+ },
+ {
+  "id": "80078610",
+  "scene": "before the match: Giant-kun to Mutsuki",
+  "speaker": "Giant-kun",
+  "jp": "・・・・・・・・・・・・・。\n・・・・・・・・・・・・・。\n（バッジをとれるものなら、\nとってみろ・・・と\nいわんばかりだ！）",
+  "en": "",
+  "notes": "",
+  "hint": "he never speaks; the lines in brackets are Mutsuki's thoughts",
+  "boxes": [1, 1, 3],
+  "voice": [],
+  "scripts": {
+   "80078620": "0efefdfc0efefdfc0dfe09fe09fefdff"
+  },
+  "records": "22030100 22030101 13090302",
+  "refs": [
+   "80078AF0"
+  ]
+ },
+ {
+  "id": "80078630",
+  "scene": "before the match: Giant-kun to Kazumi",
+  "speaker": "Giant-kun",
+  "jp": "・・・・・・・・・・・・・。\n・・・・・・・・・・・・・。\n（バッジをただでは\nくれそうにない！）",
+  "en": "",
+  "notes": "",
+  "hint": "he never speaks; the lines in brackets are Kazumi's thoughts",
+  "boxes": [1, 1, 2],
+  "voice": [],
+  "scripts": {
+   "8007863C": "0efefdfc0efefdfc09fe09fefdff"
+  },
+  "records": "22030100 22030301",
+  "refs": [
+   "80078AF8"
+  ]
+ },
+ {
+  "id": "8007864C",
+  "scene": "before the match: Hanako-san to Haruto",
+  "speaker": "Hanako-san",
+  "jp": "遊んでくれたら、私のバッジを\nあ・げ・る！\nもちろん会長さんが勝てばね。\nさあ、\nあ・そ・び・ま・しょっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2],
+  "voice": [
+   "02-B 0E-F"
+  ],
+  "scripts": {
+   "80078658": "f9020b0efe06fe0efefdfcf90e0f03fe0cfefdff"
+  },
+  "records": "08000300 220d0203",
+  "refs": [
+   "80078B00"
+  ]
+ },
+ {
+  "id": "8007866C",
+  "scene": "before the match: Hanako-san to Mutsuki",
+  "speaker": "Hanako-san",
+  "jp": "となりの小学校をのぞくために\n睦月さんが男子トイレをふさい\nだのでみなさん困ってますよ。\n私が勝ったら、男子トイレから\n出ていって下さいね！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2],
+  "voice": [
+   "03-F 0C-1"
+  ],
+  "scripts": {
+   "80078674": "f9030f0efe0efe0efefdfcf90c010efe0afefdff"
+  },
+  "records": "14020500",
+  "refs": [
+   "80078B08"
+  ]
+ },
+ {
+  "id": "80078688",
+  "scene": "before the match: Hanako-san to Kazumi",
+  "speaker": "Hanako-san",
+  "jp": "遊んでくれたら、私のバッジを\nあ・げ・る！\nもちろん和御君が勝ったらね。\nさあ、\nあ・そ・び・ま・しょっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2],
+  "voice": [
+   "03-4 0E-F"
+  ],
+  "scripts": {
+   "80078690": "f903040efe06fe0efefdfcf90e0f03fe0cfefdff"
+  },
+  "records": "220a0500",
+  "refs": [
+   "80078B10"
+  ]
+ },
+ {
+  "id": "80078D2C",
+  "scene": "before the match: Hanako-san's extra call",
+  "speaker": "Hanako-san",
+  "jp": "「は・な・こ」って呼んで♥\n・・・あっ睦月さん。",
+  "en": "",
+  "notes": "line 2 is typed for Mutsuki only",
+  "hint": "line 2 is typed for Mutsuki only",
+  "under": "！",
+  "boxes": [2],
+  "voice": [
+   "10-1",
+   "08-2"
+  ],
+  "scripts": {
+   "80078D38": "f910010dfefdff",
+   "80078D40": "f908020dfe0afefdff"
+  },
+  "records": "14000200 fc000c00",
+  "refs": [
+   "80037610"
+  ]
+ },
+ {
+  "id": "800786A4",
+  "scene": "before the match: Red Mantle to Haruto",
+  "speaker": "Red Mantle",
+  "jp": "赤いマントが欲しいかい？\nそれとも青いマントにするかい\n？・・・なんだ会長君か。\n男性のお相手は私の趣味では\nないが、このバッジが欲しいと\n言うならいたしかたない。\nこの真紅のバラ、みごと\n散らしてみせたまえ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2],
+  "voice": [
+   "02-9 05-D 0C-6"
+  ],
+  "scripts": {
+   "800786AC": "f902090cfe0efe0cfefdfcf9050d0dfe0efe0cfefdfcf90c060bfe0afefdff"
+  },
+  "records": "08060800",
+  "refs": [
+   "80078B18"
+  ]
+ },
+ {
+  "id": "800786CC",
+  "scene": "before the match: Red Mantle to Mutsuki",
+  "speaker": "Red Mantle",
+  "jp": "赤いマントが欲しいかい？\nそれとも青いマントにするかい\n？・・・むむっ\n赤いワインに酔えないとは\nあいもかわらず淋しい女性だ。\n私のバッジが欲しいと言うの\nなら、恋という酒の甘さを\nその唇がおぼえてからにすると\nいい。ＹＯＵ・ＳＥＥ？",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 2, 2],
+  "voice": [
+   "06-9 09-F 09-6 0A-D"
+  ],
+  "scripts": {
+   "800786D8": "f906090cfe0efe07fefdfcf9090f0cfe0efefdfcf909060dfe0cfefdfcf90a0d0efe0bfefdff"
+  },
+  "records": "16000700 080e0207",
+  "refs": [
+   "80078B20"
+  ]
+ },
+ {
+  "id": "80078700",
+  "scene": "before the match: Red Mantle to Kazumi",
+  "speaker": "Red Mantle",
+  "jp": "赤いマントが欲しいかい？\nそれとも青いマントにするかい\n？・・・なんだ和御君か。\nほう・・・マントではなく\n私のバッジが欲しいのかい？\nよかろう。た・だ・し・・・\n燃えさかる真っ赤な炎にも似た\nこの私のまなざしに打ち勝つ\nことが出来たならば・・・！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "02-2 01-C 06-A"
+  ],
+  "scripts": {
+   "80078708": "f902020cfe0efe0cfefdfcf9010c0cfe0dfe0dfefdfcf9060a0efe0dfe0dfefdff"
+  },
+  "records": "24000900",
+  "refs": [
+   "80078B28"
+  ]
+ },
+ {
+  "id": "8007872C",
+  "scene": "before the match: Blue Hanten Nee-san to Haruto",
+  "speaker": "Blue Hanten Nee-san",
+  "jp": "青いはんてん・・・欲しくは\nないかい？そこのお兄さん。\nあたしゃ、バッジ集めにゃ\n興味はないが・・・\nマント兄さんがやられたと\nあっちゃ、黙ってらんないね。\nマント兄さんのバッジは\n返してもらうよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 2, 2, 2],
+  "voice": [
+   "0B-9 0E-7 0A-0 0D-7"
+  ],
+  "scripts": {
+   "80078734": "f90b090dfe0dfefdfcf90e070cfe09fefdfcf90a000cfe0efefdfcf90d070bfe08fefdff"
+  },
+  "records": "11000800",
+  "refs": [
+   "80078B30"
+  ]
+ },
+ {
+  "id": "80078758",
+  "scene": "before the match: Blue Hanten Nee-san to Mutsuki",
+  "speaker": "Blue Hanten Nee-san",
+  "jp": "青いはんてん・・・欲しくは\nないかい？\nそこの威勢のいいお姉さん。\nあたしゃ、バッジ集めにゃ\n興味はないが・・・\nあんたみたいな小娘に、\n大事なマント兄さんが\nやられたとあっちゃ\n黙ってかえすワケには\nいかないね。マント兄さんの\nカタキ、とらせてもらうよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 2, 3, 3],
+  "voice": [
+   "07-5 0D-9 09-7 02-A"
+  ],
+  "scripts": {
+   "8007876C": "f907050dfe05fe0dfefdfcf90d090cfe09fefdfcf909070bfe0afe09fefdfcf9020a0afe0dfe0dfefdff"
+  },
+  "records": "1d080300 1d0b0305 11020203 1f090308",
+  "refs": [
+   "80078B38"
+  ]
+ },
+ {
+  "id": "80078798",
+  "scene": "before the match: Blue Hanten Nee-san to Kazumi",
+  "speaker": "Blue Hanten Nee-san",
+  "jp": "青いはんてん・・・欲しくは\nないかい？そこのお兄さん。\nマント兄さんが言ってたよ。\nあんたとはいい勝負ができたっ\nてね。泣かせるじゃないか。\nいい男を困らせるなんて・・・\nついでにといっちゃ何だけど、\nあたしの相手もしとくれよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 1, 2],
+  "voice": [
+   "0B-E 04-D 0E-E 0C-3"
+  ],
+  "scripts": {
+   "800787A8": "f90b0e0dfe0dfefdfcf9040d0dfe0efe0dfefdfcf90e0e0efefdfcf90c030dfe0dfefdff"
+  },
+  "records": "11000200 280d0302 2a070305",
+  "refs": [
+   "80078B40"
+  ]
+ },
+ {
+  "id": "80078894",
+  "scene": "before the match: Kazumi to Haruto",
+  "speaker": "Kazumi",
+  "jp": "とうとう６つ集めたようだな。\n会長には悪いがそのバッジは\nこの俺、龍堂和御がいただく。\n俺はそのバッジで、「全国より\nぬき花子さんプロフィール付き\n写真集」をゲットするんだ。\nたとえ会長であろうと、手加減\nはしないぜ。\n覚悟しろよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "02-7 07-1 0A-2"
+  ],
+  "scripts": {
+   "8007889C": "f902070efe0efe0efefdfcf907010efe0efe0dfefdfcf90a020efe06fe06fefdff"
+  },
+  "records": "09030900",
+  "refs": [
+   "80078B48"
+  ]
+ },
+ {
+  "id": "800788C0",
+  "scene": "before the match: Kazumi to Mutsuki",
+  "speaker": "Kazumi",
+  "jp": "とうとう６つ集めたようだな。\n睦月、悪いがそのバッジは\nこの龍堂和御様がいただくぜ。\nおまえの努力は「全国よりぬき\n花子さんプロフィール付き写真\n集」を・・・\nゲットするのに、ありがたく\n使わせてもらおう。\n憑いてるね、ノッてるねの\nこの俺に勝てるかな？\n覚悟しろよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2, 3],
+  "voice": [
+   "02-C 09-8 0D-6 08-1"
+  ],
+  "scripts": {
+   "800788D0": "f9020c0efe0cfe0efefdfcf909080efe0efe06fefdfcf90d060dfe09fefdfcf908010cfe0afe06fefdff"
+  },
+  "records": "16070600 160d0308 25090206",
+  "refs": [
+   "80078B50"
+  ]
+ },
+ {
+  "id": "800787F4",
+  "scene": "before the match: Haruto to Kazumi",
+  "speaker": "Haruto",
+  "jp": "待っていたよ和御君。\n君の持っているバッジを残らず\n僕にゆずってくれないか？\n横取りなんて卑怯な手段だと\n思うけど、背に腹は代えられ\nない。\nバッジには僕のこれからの\n高校生活すべてがかかっている\nんだ。\n聖徒会脱会のために、\n悪いけど本気でやらせて\nもらうよ和御君！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 3],
+  "voice": [
+   "04-F 0A-9 0A-F 03-B"
+  ],
+  "scripts": {
+   "80078800": "f9040f0afe0efe0cfefdfcf90a090dfe0dfe03fefdfcf90a0f0cfe0efe03fefdfcf9030b0afe0bfe09fefdff"
+  },
+  "records": "25030600 29000606",
+  "refs": [
+   "80078B58"
+  ]
+ },
+ {
+  "id": "8007882C",
+  "scene": "before the match: Mutsuki to Haruto",
+  "speaker": "Mutsuki",
+  "jp": "ほーっほっほっ！\n待ちくたびれたわよ会長！\nようやく６つのバッジを運んで\n来てくれたようね。\n会長の善意はあたしのリゾート\n・パラダイス建設のために、あ\nりがたく使わせていただくわ。\n待っていて！マイ・スウィート\n・チェリー・ボーイズ！！\nさあ会長、バッジをお渡し！！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 2, 3, 3],
+  "voice": [
+   "07-A 0E-3 05-7 05-C"
+  ],
+  "scripts": {
+   "80078834": "f9070a08fe0cfefdfcf90e030efe09fefdfcf905070efe0efe0efefdfcf9050cfa010efe0cfe0efefdff"
+  },
+  "records": "0a000a00",
+  "refs": [
+   "80078B60"
+  ]
+ },
+ {
+  "id": "800787CC",
+  "scene": "before the match: Haruto to Mutsuki",
+  "speaker": "Haruto",
+  "jp": "朝比奈君、君が集めた６つの\nバッジを僕にゆずって欲しい。\nたとえ横取りという背徳をおか\nしても、僕にはなしとげたい\n望みがあるんだ。\n聖徒会脱会は目の前だ。\n悪いけど、たとえ君でも負ける\nわけにはいかないよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 3],
+  "voice": [
+   "07-6 09-0 04-8"
+  ],
+  "scripts": {
+   "800787D4": "f907060dfe0efefdfcf909000efe0dfe08fefdfcf904080bfe0efe0afefdff"
+  },
+  "records": "17030800",
+  "refs": [
+   "80078B68"
+  ]
+ },
+ {
+  "id": "80078860",
+  "scene": "before the match: Mutsuki to Kazumi",
+  "speaker": "Mutsuki",
+  "jp": "ほーっほっほっ！待ってたわよ\n和御！あたしのためにバッジを\n集めてくれてご苦労様。\nあんたの６つのバッジは、\nあ・た・く・しの完璧な\n美少年リゾート計画・・・\n題して「チェリー・ボーイ\nパレスＩＮ那須」の建設に\n使わせてもらうわ。\nスナオに渡さないと、\nケガするわよっ！観念おし！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3, 2],
+  "voice": [
+   "01-8 09-3 09-D 0C-C"
+  ],
+  "scripts": {
+   "80078868": "f901080efe0efe0bfefdfcf909030dfe0cfe0dfefdfcf9090d0cfe0cfe09fefdfcf90c0cfa010afe0dfefdff"
+  },
+  "records": "26030b00",
+  "refs": [
+   "80078B70"
+  ]
+ },
+ {
+  "id": "800788FC",
+  "scene": "before the match: Treasury Committee to Haruto",
+  "speaker": "Treasury Committee",
+  "jp": "わてらは宝物庫管理委員会で\nおま！\nすべての願いがかなうっちゅー\n宝物は、わてらが\n管理しまひょ。\nここから先は、会長はんといえ\nども通す訳にはいきまへん。\n激しい運動は、体にようないん\nやけど、宝物のためやったら\nわてら体張りまっせーーーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 2, 3],
+  "voice": [
+   "0F-1 1D-6 1D-5 05-9"
+  ],
+  "scripts": {
+   "8007890C": "f90f010dfe03fefdfcf91d060efe08fe07fefdfcf91d050efe0dfefdfcf905090efe0dfe0efefdff"
+  },
+  "records": "28000500 28050307 24090205",
+  "refs": [
+   "80078B78"
+  ]
+ },
+ {
+  "id": "80078934",
+  "scene": "before the match: Treasury Committee to Mutsuki",
+  "speaker": "Treasury Committee",
+  "jp": "わてらは宝物庫管理委員会で\nおま！\nすべての願いがかなうっちゅー\n宝物は、わてらが\n管理しまひょ。\n睦月はんには悪いんやけど、\nここから先は通しまへん。\n激しい運動は、体にようないん\nやけど、宝物のためやったら\nわてら体張りまっせーーーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 2, 3],
+  "voice": [
+   "0F-3 1D-2 1D-1 06-3"
+  ],
+  "scripts": {
+   "80078944": "f90f030dfe03fefdfcf91d020efe08fe07fefdfcf91d010dfe0cfefdfcf906030efe0dfe0efefdff"
+  },
+  "records": "28000500 28050307 240b0205",
+  "refs": [
+   "80078B80"
+  ]
+ },
+ {
+  "id": "8007896C",
+  "scene": "before the match: Treasury Committee to Kazumi",
+  "speaker": "Treasury Committee",
+  "jp": "わてらは宝物庫管理委員会で\nおま！\nすべての願いがかなうっちゅー\n宝物は、わてらが\n管理しまひょ。\n和御はんには悪いんやけど、\nここから先は通しまへん。\n激しい運動は、体にようないん\nやけど、宝物のためやったら\nわてら体張りまっせーーーっ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [2, 3, 2, 3],
+  "voice": [
+   "0F-2 1D-4 1D-3 06-2"
+  ],
+  "scripts": {
+   "8007897C": "f90f020dfe03fefdfcf91d040efe08fe07fefdfcf91d030dfe0cfefdfcf906020efe0dfe0efefdff"
+  },
+  "records": "28000500 28050307 240d0205",
+  "refs": [
+   "80078B88"
+  ]
+ },
+ {
+  "id": "800789A4",
+  "scene": "before the match: Yamiko to Haruto",
+  "speaker": "Yamiko",
+  "jp": "私の名前はやみ子。\n私のために、バッジを集めて\nきてくれるなんて悪いわね。\nお礼といっちゃ何だけど、\n私がそのバッジをどう使うか\n教えてあげるわ。\nそれは全世界の花子の抹殺！！\nさあ！そのバッジをこっちへ\nよこしなさい！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "06-6 09-E 07-4"
+  ],
+  "scripts": {
+   "800789AC": "f9060609fe0dfe0dfefdfcf9090e0cfe0dfe08fefdfcf907040efe0dfe07fefdff"
+  },
+  "records": "10000900",
+  "refs": [
+   "80078B90"
+  ]
+ },
+ {
+  "id": "800789D0",
+  "scene": "before the match: Yamiko to Mutsuki",
+  "speaker": "Yamiko",
+  "jp": "私の名前はやみ子。私のために\nバッジを集めてきてくれるなん\nて、ありがたくて涙が出るわ。\nそのバッジは、私が全世界の\n花子を消し飛ばすのに、\n使わせてもらうのよ。\nおとなしくバッジを渡せばよし\nさもなくば、痛い目を見る\nことになるわよ。朝比奈睦月！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "03-E 0B-8 04-0"
+  ],
+  "scripts": {
+   "800789DC": "f9030e0efe0efe0efefdfcf90b080dfe0bfe0afefdfcf904000efe0cfe0efefdff"
+  },
+  "records": "15000600 15060306",
+  "refs": [
+   "80078B98"
+  ]
+ },
+ {
+  "id": "80078A00",
+  "scene": "before the match: Yamiko to Kazumi",
+  "speaker": "Yamiko",
+  "jp": "太郎さん！・・・い、いえ和御\nさん。こんな所でお会いできる\nなんて偶然ですわね・・・ぽっ\n和御さんが集めて下さった\nそのバッジ、良ければやみ子に\n少しの間、貸して頂けません？\nこのバッジは和御さんを・・・\nいえいえとにかく花子をやっつ\nけるのに使うんです。お願い！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 3],
+  "voice": [
+   "01-B 06-7 04-1"
+  ],
+  "scripts": {
+   "80078A08": "f9010b0efe0efe0efefdfcf906070cfe0efe0efefdfcf904010efe0efe0efefdff"
+  },
+  "records": "23020900",
+  "refs": [
+   "80078BA0"
+  ]
+ },
+ {
+  "id": "80078A2C",
+  "scene": "before the match: the Chairman to Haruto",
+  "speaker": "the Chairman",
+  "jp": "ここまで来るとはでかしたぞ！\nさあ、最後のバッジは理事長\nであるわしがもっとる。\nすんなりくれてやってもいいが\nそれでは面白くない。\n青少年育成に試練はつきもの。\nさあ！わしを乗り越えてみよ！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 1],
+  "voice": [
+   "03-A 02-E 0C-5"
+  ],
+  "scripts": {
+   "80078A34": "f9030a0efe0dfe0bfefdfcf9020e0efe0afe0efefdfcfa00f90c050efefdff"
+  },
+  "records": "0b000700",
+  "refs": [
+   "80078BA8"
+  ]
+ },
+ {
+  "id": "80078A54",
+  "scene": "before the match: the Chairman to Mutsuki",
+  "speaker": "the Chairman",
+  "jp": "よくここまで来た。見事じゃぞ\n朝比奈君！最後のバッジは\nもちろんこのわしが持っとる。\nわしに勝つことが出来たらバッ\nジの他に、香港グルメツアー５\n日間の旅もつけちゃおうかの♥\nさあ、エンリョはいらんから\n本気でかかってきなさーい。",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "under": "。",
+  "boxes": [3, 3, 2],
+  "voice": [
+   "01-7 02-4 09-B"
+  ],
+  "scripts": {
+   "80078A60": "f901070efe0cfe0efefdfcf902040efe0efe0efefdfcfa00f9090b0dfe0dfefdff"
+  },
+  "records": "18000800 fc000d05",
+  "refs": [
+   "80078BB0"
+  ]
+ },
+ {
+  "id": "80078A84",
+  "scene": "before the match: the Chairman to Kazumi",
+  "speaker": "the Chairman",
+  "jp": "おおっわしの大好きな寺の息子\nが来たな。なんじゃ、今日は\n何も憑けとらんじゃないか。\n・・・つまらんのう。\n最後のバッジは、ホレ！ワシが\n持っとる。きらりーんとな。\nおっ！しかもこんな所に\n花子さんの生写真がっ！？\n欲しければ、実力で勝ち取る\nことじゃ。れっつ・ふぁいと！",
+  "en": "",
+  "notes": "",
+  "hint": "",
+  "boxes": [3, 3, 2, 2],
+  "voice": [
+   "02-5 01-F 0A-8 08-E"
+  ],
+  "scripts": {
+   "80078A8C": "f902050efe0dfe0dfefdfcf9010f0afe0efe0dfefdfcf90a080bfe0cfefdfcfa00f9080e0dfe0efefdff"
+  },
+  "records": "27030a00",
+  "refs": [
+   "80078BB8"
+  ]
+ }
+]

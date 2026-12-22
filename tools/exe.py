@@ -82,11 +82,15 @@ class Exe:
     def save(self, asm=True):
         self.path.write_bytes(self.data)
         if asm:
-            tool = next((ROOT / "tools/armips").rglob("armips*.exe"), None) or next((ROOT / "tools/armips").rglob("armips"))
-            r = subprocess.run([str(tool), str(ROOT / "tools/asm/text.asm"), "-erroronwarning", "-strequ", "EXE",
-                                str(self.path.resolve()), "-equ", "TEXT_CODE", hex(TEXT_CODE), "-equ", "TEXT_END",
-                                hex(TEXT_CODE + TEXT_SIZE), "-equ", "DEMO_PAUSE", str(DEMO_PAUSE),
-                                "-equ", "SHEET3", str(SHEET3)],
-                               capture_output=True, text=True, encoding="utf-8", errors="replace")
-            if r.returncode:
-                sys.exit(f"armips failed:\n{r.stdout}{r.stderr}")
+            assemble(self.path)
+
+
+def assemble(path):
+    """Write tools/asm/text.asm into the EXE image at path."""
+    tool = next((ROOT / "tools/armips").rglob("armips*.exe"), None) or next((ROOT / "tools/armips").rglob("armips"))
+    r = subprocess.run([str(tool), str(ROOT / "tools/asm/text.asm"), "-erroronwarning", "-strequ", "EXE",
+                        str(Path(path).resolve()), "-equ", "TEXT_CODE", hex(TEXT_CODE), "-equ", "TEXT_END",
+                        hex(TEXT_CODE + TEXT_SIZE), "-equ", "DEMO_PAUSE", str(DEMO_PAUSE), "-equ", "SHEET3", str(SHEET3)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode:
+        sys.exit(f"armips failed:\n{r.stdout}{r.stderr}")

@@ -38,7 +38,8 @@ DRAWN = "drawn.json"  # what an English build shows, line by line: copied beside
 
 
 def english(tree, marker=False, override=None):
-    """Put the text of script/ on the disc. marker: ids and filler instead (tools/marker.py); override: id -> text."""
+    """Put the text of script/ on the disc; the Exe with its write log. marker: ids and filler instead
+    (tools/marker.py); override: id -> text."""
     recon_check.unpack()  # the pristine tree the tools read
     override = dict(override or {})
     texts = [marker_.story_texts(), marker_.menu_texts()] if marker else [
@@ -62,6 +63,7 @@ def english(tree, marker=False, override=None):
     (tree.parent / DRAWN).write_text(json.dumps(drawn, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"letter cells used of {menus.CELLS}: " + ", ".join(f"{k} {n}" for k, n in used.items())
           + f"; {FREE_HI - exe.free} bytes free in the EXE")
+    return exe
 
 
 EDITS = [english]

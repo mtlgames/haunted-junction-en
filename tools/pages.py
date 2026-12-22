@@ -13,6 +13,8 @@ import functools
 import struct
 from pathlib import Path
 
+import numpy as np
+
 import krom
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -70,11 +72,18 @@ def page(a):
 
 @functools.cache
 def refs():
-    """Data addresses something points at: pointer words in the EXE, and lui+addiu or lui+load pairs in its code."""
-    e, out = exe(), collections.defaultdict(list)
-    for o in range(0x800, len(e) - 3, 4):
-        w = struct.unpack_from("<I", e, o)[0]
-        if DATA_LO <= w < DATA_HI:
+    """Data addresses something in the original EXE points at -> where."""
+    return find_refs(exe(), DATA_LO, DATA_HI)
+
+
+def find_refs(e, data_lo, data_hi):
+    """Addresses in data_lo..data_hi that something in the EXE image e points at -> [where]: pointer words, and
+    lui+addiu or lui+load pairs in its code."""
+    out = collections.defaultdict(list)
+    words = np.frombuffer(e, "<u4", len(e) // 4 - 0x200, 0x800)
+    for i in np.flatnonzero((words >= data_lo) & (words < data_hi) | (words >> 26 == 0x0F)).tolist():
+        o, w = 0x800 + 4 * i, int(words[i])
+        if data_lo <= w < data_hi:
             out[w].append(o + BASE)
         if w >> 26 == 0x0F:  # lui rt, hi
             rt, hi = w >> 16 & 31, w << 16 & 0xFFFFFFFF
@@ -85,7 +94,7 @@ def refs():
                 if x >> 26 in (0x09, 0x20, 0x21, 0x23, 0x24, 0x25) and x >> 21 & 31 == rt:  # addiu/load _, lo(rt)
                     lo = x & 0xFFFF
                     va = hi + (lo - 0x10000 if lo & 0x8000 else lo) & 0xFFFFFFFF
-                    if DATA_LO <= va < DATA_HI:
+                    if data_lo <= va < data_hi:
                         out[va].append(o + 4 * k + BASE)
                         if x >> 26 == 0x09:  # then addiu _, that register, small offset
                             for j in range(o + 4 * k + 4, min(o + 4 * k + 44, len(e) - 3), 4):

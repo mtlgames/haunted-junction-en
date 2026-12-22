@@ -28,6 +28,7 @@ main claims against the disc.
 | `tools/extract.py` | writes `script/`; `--check`: `script/` gives the original bytes back |
 | `tools/tex.py` | textures: list, PNG, sheet, the copies in the EXE |
 | `tools/gfx.py` | the redrawn graphics: `make` draws them, `view` shows before and after, `check`; the build inserts `gfx/*.png` |
+| `tools/insert_check.py` | the finished English disc read back: files and EXE bytes changed, stale pointers, every text's pixels |
 | `tools/debug/sprites.lua` | any sprite or sprite list on top of a running match: graphics that only a chain or a win shows |
 | `tools/mdis.py` | annotated disassembly -> `work/re/exe.asm` |
 | `tools/scenes.py` | every scene's steps with their pages and word lists (it follows tables for 16 entries, so "reached by no scene" is not proof) |

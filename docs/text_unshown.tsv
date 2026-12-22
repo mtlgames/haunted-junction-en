@@ -1,0 +1,4 @@
+# id	why no scene of the game shows it (textcover.py --waive)
+800654BC/0	drawn only by script byte FB 00, which no typing script contains (docs/re/text.md); seen whole in the viewer
+800654BC/1	drawn only by script byte FB 00, which no typing script contains (docs/re/text.md); seen whole in the viewer
+800654BC/2	drawn only by script byte FB 00, which no typing script contains (docs/re/text.md); seen whole in the viewer

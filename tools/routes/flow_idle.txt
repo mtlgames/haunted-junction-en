@@ -1,0 +1,5 @@
+# The title left alone, from the state tools/tour.py boots: what the game shows between its screens by itself (profiles,
+# demos, the opening again).
+100 -
+6 start
+16000 -

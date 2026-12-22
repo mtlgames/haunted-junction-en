@@ -1,0 +1,64 @@
+# A player's way through the options, from the state tools/tour.py boots (just before the opening crawl): title, main
+# menu, every controller type for both players, the how-to menu with the cursor on every line, and back to the title.
+100 -
+6 start
+900 -
+6 start
+300 -
+6 start
+400 -
+6 up
+60 -
+6 circle
+400 -
+# player 1: types B, C, D, E, A
+6 start
+120 -
+6 start
+120 -
+6 start
+120 -
+6 start
+120 -
+6 start
+120 -
+# player 2: the same
+6 select
+120 -
+6 start
+120 -
+6 start
+120 -
+6 start
+120 -
+6 start
+120 -
+6 start
+120 -
+# NEXT, then the how-to menu
+6 select
+120 -
+6 start
+400 -
+6 down
+60 -
+6 down
+60 -
+6 down
+60 -
+6 down
+60 -
+6 down
+60 -
+6 down
+60 -
+6 down
+60 -
+6 down
+60 -
+6 up
+60 -
+6 up
+60 -
+6 circle
+900 -

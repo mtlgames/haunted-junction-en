@@ -1,0 +1,14 @@
+# Beginner mode as a player starts it, from the state tools/tour.py boots, with a pause, then nobody plays.
+100 -
+6 start
+900 -
+6 start
+300 -
+6 start
+400 -
+6 circle
+1500 -
+6 start
+200 -
+6 start
+4000 -

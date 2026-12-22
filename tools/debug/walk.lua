@@ -12,7 +12,7 @@ local pad = PCSX.SIO0.slots[1].pads[1]
 local at, since, last, press, done = 0, 0, nil, nil, {}
 
 if EVERY then -- the opening scrolls: a shot every EVERY frames
-  L.on_frame(function(n) if n > 1600 and n % EVERY == 0 then L.shot(string.format("box_%06d.png", n)) end end)
+  L.on_frame(function(n) if n > (FROM or 1600) and n % EVERY == 0 then L.shot(string.format("box_%06d.png", n)) end end)
   return
 end
 

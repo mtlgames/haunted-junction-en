@@ -6,6 +6,7 @@ and blue text pixels, largest first; scenes over --most are listed as LOOK (exit
 (matches, demos): look at both shots with the skill's sheet.py --compare and rule them in KNOWN.
 """
 import argparse
+import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -15,7 +16,9 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 ORIGINAL = ROOT / "work/states/scenes"
-KNOWN = ("match_", "versus_match", "versus_win", "howto_demo", "opening_")  # play, demos and scrolling text
+KNOWN = ("match_", "versus_match", "versus_win", "howto_demo", "opening_",  # play, demos and scrolling text
+         "ending_after_3_",  # the portrait still slides in when the first, shorter English box is typed
+         "credits_21")       # the magazine's redrawn logo
 
 
 def text(im):
@@ -33,16 +36,33 @@ def share(job):
     return float((abs(a - b).max(axis=2)[keep] > 48).mean()) if keep.any() else 0.0
 
 
+def tour_pairs(folder):
+    """({scene: (original's shot, English shot)}, scenes the original has no shot of) from two tours."""
+    def shot(d):
+        boxes = re.findall(r"^BOX (\w+) frame", (d / "log.txt").read_text(encoding="utf-8"), re.M)
+        return d / (f"box_{boxes[0]}.png" if boxes else "final.png")
+    names = [ln.split("\t")[0] for ln in (ROOT / "tools/debug/scenes.tsv").read_text(encoding="utf-8").splitlines()
+             if ln and not ln.startswith("#")]
+    dirs = {n: (ROOT / "work/qa/run/jp" / n, folder / n) for n in names if (folder / n / "log.txt").exists()}
+    lost = [n for n, (jp, _) in dirs.items() if not (jp / "log.txt").exists()]
+    return {n: (shot(jp), shot(en)) for n, (jp, en) in dirs.items() if n not in lost}, lost
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("shots", nargs="?", default="work/states/marker")
     ap.add_argument("--most", type=float, default=0.12)
+    ap.add_argument("--tour", action="store_true", help="shots is a run folder of tools/tour.py; compare it with "
+                    "work/qa/run/jp: the last shot of a single screen, the first box of a dialogue")
     a = ap.parse_args()
-    names = sorted(p.stem for p in (ROOT / a.shots).glob("*.png"))
-    lost = [n for n in names if not (ORIGINAL / f"{n}.png").exists()]
-    names = [n for n in names if n not in lost]
+    if a.tour:
+        pairs, lost = tour_pairs(ROOT / a.shots)
+    else:
+        names = sorted(p.stem for p in (ROOT / a.shots).glob("*.png"))
+        lost = [n for n in names if not (ORIGINAL / f"{n}.png").exists()]
+        pairs = {n: (ORIGINAL / f"{n}.png", ROOT / a.shots / f"{n}.png") for n in names if n not in lost}
     with ProcessPoolExecutor(8) as ex:
-        got = dict(zip(names, ex.map(share, [(ORIGINAL / f"{n}.png", ROOT / a.shots / f"{n}.png") for n in names], chunksize=8)))
+        got = dict(zip(pairs, ex.map(share, pairs.values(), chunksize=8)))
     bad = [n for n in sorted(got, key=lambda n: -got[n]) if got[n] > a.most]
     look = [n for n in bad if not n.startswith(KNOWN)]
     print(f"same_art: {len(got)} scenes, {len(bad)} differ by more than {a.most:.0%}, {len(look)} of them not known to move; "

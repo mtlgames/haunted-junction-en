@@ -32,7 +32,7 @@ new u, v and w. Combo labels appear only in real matches, not in the how-to demo
 | 6 | CNFG/PAD2.TEX | 240x160 4bpp | cells 移動選択公転円拡大縮小右回り左自転上下 | option screen | done by the menu engine (`english.md`) |
 | 7 | TEX2/KANA.TEX | 256x256 4bpp | kana and kanji font | every menu and system message | done by the menu engine: a letter sheet |
 | 8 | 0x80088B80 | 256x96 4bpp | kana and 練習用個はじめて in the menu font (A-Z and digits are there) | main menu, mode menus | done by the menu engine: its kana cells are not drawn any more |
-| 9 | TEX2/CBA.TEX | 256x160 4bpp | バッジガード!, かくとく! | badge guard / badge won | done: "Badge", "Guarded!", "Won!" |
+| 9 | TEX2/CBA.TEX | 256x160 4bpp | バッジガード!, かくとく! | badge guard / badge won | done: "Badge", "Guard!" (it follows six badges too), "Won!" |
 | 10 | TEX2/CBA.TEX | same | にの君の, 鏡子ちゃんの, 巨人君の, 花子さんの, 赤マント仮面の, 理事長の, 青はんてん姐さんの | badge won | done: "Nino-kun's" and so on, in wider cells (`FRAMES` in `tools/gfx.py`); reads "Nino-kun's / Badge / Won!" |
 | 11 | TEX2/CBA.TEX | same | 聖 inside the badge | badge won | keep: emblem |
 | 12 | 0x800D7550 (P_KAO) | 256x240 4bpp | portrait names にの君 鏡子 巨人君 花子 赤マント 姐さん 和御 遥都 睦月 委員会 やみ子 理事長 | stages, beside VS | done, all 12; VS moved up where a name needs the whole width |

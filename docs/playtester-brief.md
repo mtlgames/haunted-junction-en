@@ -42,6 +42,10 @@ minute for its turn: do more in one call rather than many small ones, never star
   the count-down is over and the balls come in; it does nothing anywhere else. The next match of the same opponent starts by itself
   about 1100 frames later, so `"l2*10" "l2*10" "l2*10" --gap 1200 --every 200` clears an opponent from its first match,
   and the last frames show what follows. The score stays low: not a bug.
+- In 2P mode against the computer both L2 and R2 may end the round as player 1's win.
+- In a story, NO at a save prompt is `down circle`. The credits take about 5,500 frames; THE END waits for circle. The title
+  goes to a demo after about 700 idle frames.
+- Helper scripts go into your SESSION folder, not a shared one: testers running side by side overwrote each other's.
 - The game keeps English of its own (STAGE CLEAR, READY, STOCK, COUNT, NEXT, TRY AGAIN?), and the word 聖 stays as an
   emblem on the title logo and the badge message. Neither is a bug. Voices are Japanese.
 - The pad in port 2 is not connected; two-player modes against the computer work.

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started).
+- **Phase:** 9. Release: v1.0 is built and verified in `release/`, not published.
 - **Done:**
   - Phase 0, setup.
   - Phase 1, recon: `docs/re/` has the disc and EXE map, both text systems, the pointer formats, free space, the graphics survey (15 rows, 13 to redraw) and the English name sources. `tools/recon_check.py` checks the notes against the disc. No earlier patch was found.
@@ -16,13 +16,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 8, QA in the emulator (English disc sha1 d71756b2...): `tools/tour.py` ran 233 cases on it, none failed: every warp, five player routes, three stress saves, what follows game over, clear, save, load and unlock, and the hard-mode ending played through for each lead. 1,111 of the 1,114 texts were found on the screen pixel by pixel; the other 3 are the page nothing uses (`docs/text_unshown.tsv`). An independent reviewer judged the 379 sheets beside the original's: 371 `ok`. The last 8 were looked at zoomed or played normally and ruled no fault of the disc, with reasons (`work/qa/verdicts/recheck_1.tsv`, this machine only). The story pass ran again on the changed lines, all six chapters `ok`, `docs/polish.md` has nothing open. `tools/qa_check.py` proves it.
   - Phase 8 fixes: a voice actor's name in the credits ran under a portrait, the talk after one win ran into the badge message, one menu heading was off centre and two lost their period, "RedMantle" lacked its space, NEXT/EXIT keep the original's letters (`docs/decisions.md`, A11-A16), and the wording points of the story pass were applied.
   - The marker disc was checked again with the changed code: every step of `tools/marker_check.py` passed, but the last one (`tools/torture.py`) only after its own list of lines was corrected, so it was run by itself.
-- **Next:** phase 9, release: `tools/release.py` from the skill's `assets/release.py`, agent playtests on the release candidate (`references/emulator-qa.md` §Agent playtest), README with the base ROM hashes, zip. Never publish.
-- **For later phases:**
+  - Phase 9, release (English disc sha1 96a13237...): four agent playtests of the release candidate, three of them whole stories (Haruto easy, Mutsuki normal, Kazumi hard) from the character select to the title after the credits, one of menus, demos, beginner mode, 2P mode and saves. The one blocker they met was the win cheat's own fault (`tools/debug/result.lua`, repaired); of the wording points all but one are fixed (`docs/bugs.md`; A17-A19 in `docs/decisions.md`). After the fixes the story pass of the changed chapters, the whole tour and the review of the 44 sheets that changed were done again. `tools/release.py --version 1.0 --force` proves all of it: build, checks, patch (0.3 MB, gives the build back from a clean original, holds no original data), zip = patch + README with the font licences.
+- **Next:** nothing is left before publishing, which is the owner's step (`gh release create` with `release/Haunted_Junction_EN_v1.0.zip`; how: the skill's `references/pipeline.md` §Publish).
+- **Good to know:**
   - A changed text needs `batches.py chapters`, `tools/review.py --story`, `tools/build.py` and `tools/tour.py`, then reviews of the sheets that changed (AGENTS.md, QA). `build.py --qa ID=TEXT` tries one text.
-  - The story differs by difficulty. Easy skips the Treasury Committee and Yamiko, normal skips Yamiko, and each has its own ending. The tour played only the hard ending in one go; the playtesters should finish a story on easy and on normal.
-  - No case plays a whole story match by match, practice mode with two characters, or the full-auto demo; their texts are the same as in other scenes.
-  - Phase 9: the release must carry the licences of all five fonts, `fonts/*OFL.txt` (`docs/fonts.md`).
+  - The story differs by difficulty. Easy skips the Treasury Committee and Yamiko, normal skips Yamiko, and each has its own ending. The playtests finished one story on each.
+  - Nobody played with two pads, a whole story without the win cheat, or on a real console.
+  - Any change to the disc: tour, reviews and `release.py` again; a playtest runs on a copy in `work/play/rc/`.
   - Menu words 1, 3, 19, 38-50 and 65, the menu at 80079A64 and dialogue page 800654BC are in nothing the game draws: not translated, except the page.
   - 260 of the 476 voice clips play outside the dialogue boxes. Nobody has listened to them, so whether any says something that needs text is open.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing that stops work. Open to change at any time: 理事長 is "the Chairman" (some English sources say "principal"); "Blue Hanten Nee-san" is our own name for 青はんてん姐さん; eight staff names in the credits have no source for their reading and are best guesses (list: `glossary.md`, Credits). The agent's own choices are A1-A16 in `docs/decisions.md`.
+- **Waiting on the user:** nothing that stops work. Open to change at any time: 理事長 is "the Chairman" (some English sources say "principal"); "Blue Hanten Nee-san" is our own name for 青はんてん姐さん; eight staff names in the credits have no source for their reading and are best guesses (list: `glossary.md`, Credits). The agent's own choices are A1-A19 in `docs/decisions.md`.

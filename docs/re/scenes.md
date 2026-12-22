@@ -22,7 +22,7 @@ The debug tool built on this: `tools/debug/` (see the end).
 | 0C | options; the leftover sound test F_80031B5C runs there |
 | 0D, 0E | match setup and start |
 | 0F | all badges collected (texts at steps 5 and 15) -> 28 or 29 |
-| 17, 18 | player 1 / 2 wins a versus round -> 0E or 27 |
+| 17, 18 | a versus round won -> 0E or 27: 17 against player 2, 18 against the computer. The task that enters it is the winner, so both show player 1's win on task 0 (read in F_800185E0, which first clears all tasks, the match clock among them; seen in a playtest) |
 | 1A | talk before a match (box; step 4 = Hanako's extra call) |
 | 1B | credits: odd step 2n-1 draws page n |
 | 1C, 1D, 22 | boot; opening crawl; its second part |

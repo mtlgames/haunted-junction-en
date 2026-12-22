@@ -348,7 +348,8 @@ def cba():
     old = load("CBA")
     px = old.copy()
     green, purple, red, yellow, coral = 15, 14, 2, 13, 7
-    for box, word in [((64, 0, 96, 32), "Badge"), ((160, 0, 95, 32), "Guarded!"), ((64, 32, 96, 32), "Won!")]:
+    # "Badge" stands before one badge ("Won!") and before six ("Guard!", so not "Guarded!")
+    for box, word in [((64, 0, 96, 32), "Badge"), ((160, 0, 95, 32), "Guard!"), ((64, 32, 96, 32), "Won!")]:
         x, y, w, h = box
         rows = np.array(gradient(old, box, (0, green, purple)))
         c = letters(word, "Bangers-Regular", 24, w - 5, gap=1.5) > 0.5
@@ -360,7 +361,7 @@ def cba():
         yy, xx = np.nonzero(m)
         cell[yy, xx] = rows[yy]
         px[y:y + h, x:x + w] = cell
-    # names: yellow with a coral outline, the 's in the purple and green of the old の
+    # names: yellow with a coral outline, the 's too: in the purple and green of the old の it sank into the blue curtain
     px[32:64, 160:] = 0
     px[64:96, 32:] = 0
     px[96:] = 0
@@ -379,8 +380,7 @@ def cba():
                                      * c.shape[1] / natural)
                 own = m.copy()
                 own[:, :start] = own[:, stop:] = False
-                ink, edge = {"Red": (red, coral), "Blue": (purple, coral), "'s": (purple, green)}.get(
-                    part.strip(), (yellow, coral))
+                ink, edge = {"Red": (red, coral), "Blue": (purple, coral)}.get(part.strip(), (yellow, coral))
                 cell[grow(own, 1, False) & (cell == 0)] = edge
                 cell[own] = ink
                 start = stop

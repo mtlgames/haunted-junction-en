@@ -1,6 +1,6 @@
-# <Game title> English translation
+# Haunted Junction: Seitokai Badge o Oe! English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
+Unofficial English fan translation of **Haunted Junction: Seitokai Badge o Oe!** (PlayStation, MediaWorks, <year>): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -40,11 +40,11 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/haunted-junction-en
+cd haunted-junction-en
+# copy your dump to: rom/Haunted Junction - Seitokai Badge o Oe! (Japan).bin (and its .cue)
+#   (206218656 bytes, SHA-1 18b3f1a41ccbee199234e3d9d4a0aa5bb98a22c2; the build refuses any other dump, see rom.sha1)
+python -X utf8 tools/build.py                          # -> build/haunted_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +56,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is MediaWorks's and is included only so
+the translation can be checked against it. Haunted Junction is (c) its rights holders; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

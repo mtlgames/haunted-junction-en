@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/haunted_en.bin + .cue (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py`        -> build/haunted_en.bin + .cue (checks the dump against `rom.sha1` first; edits go in its `EDITS` list; `--identity`: byte-identical repack)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, run in parallel; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; original disc: `rom/Haunted Junction - Seitokai Badge o Oe! (Japan).cue`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/haunted_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 6500 --sheet` (ends by itself at the scene, `--var STAY=1` plays on; 195 scenes: `tools/debug/scenes.tsv`, how they work: `docs/re/scenes.md`; never ask the user to play to a scene)

@@ -41,9 +41,13 @@ OPPR07 801000F0, OPPR08 801013B0, OPPR09 80101EF0, OPPR0D 80102DF0, OPPR0E 80104
 ## Free space
 
 - **Disc:** 197 MB used, so files can grow freely when the image is rebuilt with `mkpsxiso`.
+- **Moved and grown files are safe.** With every .KNJ zero-padded to 0x8000 bytes, and so almost every file moved, the
+  title, a match, a match win and the opening gave the same final frame as the original, pixel for pixel. Talk scenes
+  can differ by one black row at the top of the portrait (x 16-111, y 0): that is timing, the original disc shows the
+  same row in many of its own talk scenes. **verified** (cold boots of 5 scenes).
 - **.KNJ files on disc:** a page record's line number is one byte and the load buffer is 0x8000 bytes (0x801D33F8, the
   converted pixels start right after it), so a file can grow from 16 lines to 68. The buffer size is read from the code
-  (**verified**); loading a longer file is **untested**.
+  and loading 0x8000-byte files works (**verified**); showing a line above 16 is **untested**.
 - **EXE:** no run of zeros is proven free; the long ones lie inside textures. The way to get space is the 126,720 bytes
   of embedded .KNJ (0x800E8270-0x80107170): point an entry of the name table at its disc path instead of 1 and its copy
   is unused. **guess**: needs a test that those scenes may read the CD at that moment.

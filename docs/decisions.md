@@ -15,7 +15,8 @@ D1-D8 are the owner's standing answers, given in the unattended run's prompt.
 | D5 | 2026-12-22 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards). The Japanese logo stays only if it has no official English version. |
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through every checkpoint. |
 | D7 | 2026-12-22 | Review agent for independent reviews | any `agent:model:effort` | `claude:claude-opus-5-6:high` since phase 6 (the harness's setting; it wins over this file); before that `antigravity:gemini-4-neon-high`. |
-| D8 | 2026-12-22 | Publishing | release, zip only | Stop at a built and verified release zip: never run `gh release create`, never change the repo's visibility. |
+| D8 | 2026-12-22 | Publishing | release, zip only | Stop at a built and verified release zip: never run `gh release create`, never change the repo's visibility. Replaced by D9. |
+| D9 | 2026-12-24 | Publishing v1.0 | publish, wait | The owner opened the human QA session, filed no reports, and asked to publish: repo public, release v1.0. Later releases still need the owner's word. |
 
 Made by the agent under D6 (pre-approved); the user can still change them.
 

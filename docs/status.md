@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: v1.0 is built and verified in `release/`, not published.
+- **Phase:** 9. Release: v1.0 is published (2026-12-24, https://github.com/mtlgames/haunted-junction-en/releases/tag/v1.0).
 - **Done:**
   - Phase 0, setup.
   - Phase 1, recon: `docs/re/` has the disc and EXE map, both text systems, the pointer formats, free space, the graphics survey (15 rows, 13 to redraw) and the English name sources. `tools/recon_check.py` checks the notes against the disc. No earlier patch was found.
@@ -17,7 +17,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 8 fixes: a voice actor's name in the credits ran under a portrait, the talk after one win ran into the badge message, one menu heading was off centre and two lost their period, "RedMantle" lacked its space, NEXT/EXIT keep the original's letters (`docs/decisions.md`, A11-A16), and the wording points of the story pass were applied.
   - The marker disc was checked again with the changed code: every step of `tools/marker_check.py` passed, but the last one (`tools/torture.py`) only after its own list of lines was corrected, so it was run by itself.
   - Phase 9, release (English disc sha1 96a13237...): four agent playtests of the release candidate, three of them whole stories (Haruto easy, Mutsuki normal, Kazumi hard) from the character select to the title after the credits, one of menus, demos, beginner mode, 2P mode and saves. The one blocker they met was the win cheat's own fault (`tools/debug/result.lua`, repaired); of the wording points all but one are fixed (`docs/bugs.md`; A17-A19 in `docs/decisions.md`). After the fixes the story pass of the changed chapters, the whole tour and the review of the 44 sheets that changed were done again. `tools/release.py --version 1.0 --force` proves all of it: build, checks, patch (0.3 MB, gives the build back from a clean original, holds no original data), zip = patch + README with the font licences.
-- **Next:** nothing is left before publishing, which is the owner's step (`gh release create` with `release/Haunted_Junction_EN_v1.0.zip`; how: the skill's `references/pipeline.md` §Publish).
+- **Next:** player reports (`gh issue list --label bug`). The owner's human QA session on 2026-12-24 filed no reports.
 - **Good to know:**
   - A changed text needs `batches.py chapters`, `tools/review.py --story`, `tools/build.py` and `tools/tour.py`, then reviews of the sheets that changed (AGENTS.md, QA). `build.py --qa ID=TEXT` tries one text.
   - The story differs by difficulty. Easy skips the Treasury Committee and Yamiko, normal skips Yamiko, and each has its own ending. The playtests finished one story on each.
